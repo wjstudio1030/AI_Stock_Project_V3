@@ -2,12 +2,12 @@
   "stock_id": "2330",
   "accuracy_pct": 60.0,
   "balanced_accuracy_pct": 62.29,
-  "log_loss": 0.6815,
+  "log_loss": 0.6845,
   "holdout_days": 60,
-  "train_samples": 1181,
-  "total_samples": 1241,
-  "train_through": "2026-08-28",
-  "holdout_start": "2026-08-31",
-  "holdout_end": "2026-11-26",
+  "train_samples": 1180,
+  "total_samples": 1240,
+  "train_through": "2026-08-31",
+  "holdout_start": "2026-09-01",
+  "holdout_end": "2026-11-27",
   "model_path": "/home/runner/work/AI_Stock_Project_V3/AI_Stock_Project_V3/data_db/models/xgb_2330.pkl"
 }

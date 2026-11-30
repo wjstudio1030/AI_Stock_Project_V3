@@ -1,99 +1,99 @@
 {
   "stock_id": "6669",
-  "overall_sentiment_score": 0.2,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.5,
+  "market_vibe_summary": "市場對緯穎的情緒呈現中性，近期有利多消息與短期調整的預期並存，投資者需謹慎觀察後市走向。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "《緯穎》盤中發出起漲訊號、盤後又入選「低檔長紅」 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎 - 兄弟繼續撐好 今天吃肉肉😊 - 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "標題表達了對緯穎的支持，暗示市場情緒較好，但未提供具體數據支持，情緒偏中性。"
     },
     {
       "id": 2,
-      "title": "緯穎從眾多 ODM 廠脫穎而出 早盤一度逼近漲停 - UDN",
+      "title": "緯穎、鴻海 四檔熱呼呼 - UDN",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "提到緯穎與其他熱門股票並列，顯示出市場對其的關注度，但未明確指出利多或利空，情緒中性。"
     },
     {
       "id": 3,
-      "title": "6669 緯穎- 今天終於大漲！2535買了就一直跌一直跌_還好沒有一直買- 股市爆料同學會 - CMoney",
+      "title": "緯穎（6669）跌停後又漲停－熱門話題｜股市爆料同學會 - CMoney",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "提到股價劇烈波動，顯示出市場的不穩定性，情緒偏中性。"
     },
     {
       "id": 4,
-      "title": "《台北股市》雙王撐盤 千金股健策、緯穎、昇達科突圍 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "緯穎 投信買盤承接 - 中時新聞網",
+      "score": 0.7,
+      "ai_comment": "投信買盤的承接被視為利多，顯示出機構對緯穎的信心，情緒偏正面。"
     },
     {
       "id": 5,
-      "title": "【即時新聞】緯穎(6669)大漲逾7%點燃行情！這「3檔概念股」大戶買盤同步卡位 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "AWS液冷機櫃商機升溫！緯穎放量大漲6.37% AI伺服器新戰線浮現 - 聚財網",
+      "score": 0.8,
+      "ai_comment": "報導提到新商機及股價上漲，情緒偏向利多。"
     },
     {
       "id": 6,
-      "title": "【即時新聞】緯穎有望納0056盤中飆漲逾7%，主力積極卡位還能追？ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎 - 短線已經超漲 下禮拜大盤大漲 依這隻尿性 準備補跌 - 股市爆料同學會 - CMoney",
+      "score": -0.5,
+      "ai_comment": "警告短線超漲，可能面臨調整，情緒偏向利空。"
     },
     {
       "id": 7,
-      "title": "【11/27 產業即時新聞】電子中游-EMS族群漲幅2.56%：緯穎大漲帶頭衝，AI伺服器供應鏈買盤回神 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 《緯穎》盤中發出起漲訊號、盤後又入選「低檔長紅」 - 股市爆料同學會 - CMoney",
+      "score": 0.6,
+      "ai_comment": "提到起漲訊號，顯示出市場對其的期待，情緒偏正面。"
     },
     {
       "id": 8,
-      "title": "【10:16 即時新聞】緯穎(6669)股價走強，AI伺服器成長動能受關注 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《緯穎》盤中發出起漲訊號、盤後又入選「低檔長紅」 - CMoney",
+      "score": 0.6,
+      "ai_comment": "同樣提到起漲訊號，情緒偏正面。"
     },
     {
       "id": 9,
-      "title": "6669 緯穎 - 0056換股揭曉在即！法人預測增刪名單出爐 緯穎、晶豪科入列... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 難得的連漲📈 - 股市爆料同學會 - CMoney",
+      "score": 0.7,
+      "ai_comment": "連漲的表現被視為利多，情緒偏正面。"
     },
     {
       "id": 10,
-      "title": "6669 緯穎- 明年雙題材ASIC加CPU放量今年2600左右 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "緯穎從眾多 ODM 廠脫穎而出 早盤一度逼近漲停 - udn",
+      "score": 0.7,
+      "ai_comment": "強調緯穎的競爭優勢，情緒偏正面。"
     },
     {
       "id": 11,
-      "title": "0056換股揭曉在即！法人預測增刪名單出爐 緯穎、晶豪科入列 - Yahoo新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "緯穎從眾多 ODM 廠脫穎而出 早盤一度逼近漲停 - UDN",
+      "score": 0.7,
+      "ai_comment": "重複強調其優勢，情緒偏正面。"
     },
     {
       "id": 12,
-      "title": "0056換股揭曉在即！法人預測增刪名單出爐緯穎、晶豪科入列| 財經 - Newtalk新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎 - 0056換股揭曉在即！法人預測增刪名單出爐 緯穎、晶豪科入列... - 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "提到法人預測，情緒中性，需觀察後續影響。"
     },
     {
       "id": 13,
-      "title": "【11:20 即時新聞】緯穎(6669)亮燈漲停，盤中買盤聚焦AI伺服器成長動能 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 明年雙題材ASIC加CPU放量今年2600左右 - 股市爆料同學會 - CMoney",
+      "score": 0.6,
+      "ai_comment": "提到未來的成長題材，情緒偏正面。"
     },
     {
       "id": 14,
-      "title": "【即時新聞】緯穎(6669)伺服器需求強勢，GPU新平台預計明年上半年放量！ - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "0056換股揭曉在即！法人預測增刪名單出爐 緯穎、晶豪科入列 - Yahoo新聞",
+      "score": 0.5,
+      "ai_comment": "同樣提到法人預測，情緒中性。"
     },
     {
       "id": 15,
-      "title": "【即時新聞】緯穎(6669)伺服器需求強勢，GPU新平台預計明年上半年放量！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "0056換股揭曉在即！法人預測增刪名單出爐緯穎、晶豪科入列| 財經 - Newtalk新聞",
+      "score": 0.5,
+      "ai_comment": "重複法人預測，情緒中性。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-11-28T03:46:32.161950+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-11-30T20:35:49.713864+00:00"
 }
