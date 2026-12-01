@@ -1,99 +1,99 @@
 {
   "stock_id": "3017",
-  "overall_sentiment_score": 0.23,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.7,
+  "market_vibe_summary": "市場對奇鋐的情緒偏向正面，主要受到AI散熱需求增長及獲利成長的推動，短期內預期將持續受到關注。",
   "article_analysis": [
     {
       "id": 1,
       "title": "3017 奇鋐- 《奇鋐》盤中發出起漲訊號、盤後又入選「近5日強勢股」 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "此標題顯示奇鋐在市場上表現強勁，盤中起漲訊號及入選強勢股，對短期股價有正面影響。"
     },
     {
       "id": 2,
       "title": "討論牆 | 盤中速報 - 奇鋐(3017)大漲7.03%，報2285元 - LINE TODAY",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.9,
+      "ai_comment": "大漲7.03%顯示市場對奇鋐的需求強勁，短期內股價上漲的動能強。"
     },
     {
       "id": 3,
       "title": "Vera Rubin遞延也不怕？「奇鋐小金雞」水冷升級潮撐營運 第四季可望賺進2個股本 - FTNN新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "提到水冷升級潮及預期獲利，顯示公司未來營運前景樂觀，對股價有正面影響。"
     },
     {
       "id": 4,
       "title": "3017 奇鋐 - 奇鋐目前3020元，我會把這裡視為短線重要壓力區，不宜追價。... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.3,
+      "ai_comment": "雖然有壓力區的警告，但整體情緒仍偏向正面，需注意短期波動。"
     },
     {
       "id": 5,
       "title": "3017 奇鋐 - 2026/11/27 ➡️ 奇鋐籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "籌碼分析提供參考，情緒中性，未來走勢仍需觀察。"
     },
     {
       "id": 6,
       "title": "【00403A】11/27 操作日報｜減碼聯鈞，資金轉向穎崴與奇鋐 - CMoney投資網誌",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "資金轉向奇鋐顯示市場對其信心，對股價有支持作用。"
     },
     {
       "id": 7,
       "title": "【12:06 即時新聞】奇鋐(3017)盤中續揚，市場聚焦AI散熱與獲利成長 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "聚焦AI散熱及獲利成長，顯示市場對奇鋐的期待，短期內有利多情緒。"
     },
     {
       "id": 8,
       "title": "【12:06 即時新聞】奇鋐(3017)盤中續揚，市場聚焦AI散熱與獲利成長 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "重複強調AI散熱與獲利成長，情緒持續正面。"
     },
     {
       "id": 9,
       "title": "奇鋐（3017）做什麼？前三季EPS 73.86 元賺贏去年，從電腦風扇到AI伺服器液冷廠的轉型｜股市話題 - 永豐金證券",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "EPS成長及轉型成功，顯示公司基本面穩健，對未來股價有正面影響。"
     },
     {
       "id": 10,
       "title": "奇鋐、南亞 認購火熱 | 權證特區 | 證券 - 經濟日報",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "認購熱潮顯示市場對奇鋐的信心，短期內有助於股價表現。"
     },
     {
       "id": 11,
       "title": "低軌衛星起飛！「這檔」累漲近40%牽17檔漲停 華通、國巨、奇鋐、穩懋、昇達科都亮燈 - FTNN新聞",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "與其他股票一起漲停，顯示市場熱度，對奇鋐有正面影響。"
     },
     {
       "id": 12,
       "title": "低軌衛星起飛！「這檔」累漲近40%牽17檔漲停 華通、國巨、奇鋐、穩懋、昇達科都亮燈 - FTNN 新聞網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "同上，市場熱度持續，對奇鋐有利。"
     },
     {
       "id": 13,
       "title": "AI電源散熱8雄全面反攻！奇鋐、健策雙漲停 台達電大漲逾6% - 聚財網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.9,
+      "ai_comment": "全面反攻的情況下，奇鋐的表現尤為突出，短期內情緒極為正面。"
     },
     {
       "id": 14,
-      "title": "焦點股》奇鋐：明年AI業務正向 股價強攻漲停 - 自由財經",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "焦點股》奇鋐：明年AI業務正向 股價強攻漲停 - 自由時報",
+      "score": 0.9,
+      "ai_comment": "明年業務展望正向，股價強攻，顯示市場對未來的信心。"
     },
     {
       "id": 15,
-      "title": "焦點股》奇鋐：明年AI業務正向 股價強攻漲停 - 自由時報",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "焦點股》奇鋐：明年AI業務正向 股價強攻漲停 - 自由財經",
+      "score": 0.9,
+      "ai_comment": "重複強調未來展望，情緒持續正面。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-11-30T20:34:23.789219+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-01T04:59:42.444518+00:00"
 }
