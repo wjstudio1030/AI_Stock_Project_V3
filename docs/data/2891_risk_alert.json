@@ -1,12 +1,12 @@
 {
   "stock_id": "2891",
   "stock": "2891 中信金",
-  "observation_date": "2026-11-30",
-  "close": 68.8,
-  "foreign_z": 1.646,
-  "total_institutional_z": -1.776,
+  "observation_date": "2026-12-01",
+  "close": 67.7,
+  "foreign_z": 0.528,
+  "total_institutional_z": -1.609,
   "news_sentiment_score": 0.7,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-01T05:02:23.158410+00:00"
+  "generated_at": "2026-12-01T10:26:24.830865+00:00"
 }

@@ -1,8 +1,8 @@
 {
   "stock": "1303 南亞",
   "stock_id": "1303",
-  "date": "2026-11-30",
-  "current_price": 259.0,
+  "date": "2026-12-01",
+  "current_price": 267.0,
   "wave_start": {
     "date": "2026-06-10",
     "price": 94.8
@@ -11,7 +11,7 @@
     "date": "2026-10-14",
     "price": 349.0
   },
-  "wave_summary": "波段由 94.80 上升至 349.00，目前收盤 259.00。",
+  "wave_summary": "波段由 94.80 上升至 349.00，目前收盤 267.00。",
   "grid_defense_lines": {
     "level_382": "251.90 元",
     "level_500": "221.90 元",
@@ -25,7 +25,7 @@
   "hit_level": "none",
   "strike_status": "尚未抵達回吐防線",
   "ai_execution_order": "價格尚未回吐至防線，維持觀望，禁止因短線上漲追價。",
-  "xgb_up_probability": 65.5,
+  "xgb_up_probability": 47.5,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-01T05:01:00.341763+00:00"
+  "generated_at": "2026-12-01T10:24:59.085648+00:00"
 }
