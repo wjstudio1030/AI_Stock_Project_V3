@@ -4,9 +4,9 @@
   "observation_date": "2026-12-01",
   "close": 4160.0,
   "foreign_z": 1.096,
-  "total_institutional_z": 1.293,
-  "news_sentiment_score": 1.0,
+  "total_institutional_z": 1.29,
+  "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-01T10:26:24.780323+00:00"
+  "generated_at": "2026-12-02T05:01:00.008311+00:00"
 }
