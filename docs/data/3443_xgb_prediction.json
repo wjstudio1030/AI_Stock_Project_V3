@@ -2,8 +2,8 @@
   "stock_id": "3443",
   "observation_date": "2026-12-02",
   "close": 6380.0,
-  "up_probability": 61.4,
-  "down_probability": 38.6,
+  "up_probability": 65.7,
+  "down_probability": 34.3,
   "model_validation": {
     "accuracy_pct": 48.33,
     "balanced_accuracy_pct": 48.55,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-01"
   },
   "model_trained_through": "2026-12-01",
-  "generated_at": "2026-12-02T12:37:40.462003+00:00",
+  "generated_at": "2026-12-02T17:09:32.926959+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 53.0474,
     "2.技術_KD值(D)": 34.8698,
@@ -24,7 +24,7 @@
     "4.技術_近3日動能%": 25.3438,
     "5.籌碼_外資買賣超(張)": 202.0,
     "6.籌碼_投信買賣超(張)": 313.0,
-    "7.散戶_融資增減(張)": 0.0,
+    "7.散戶_融資增減(張)": -0.206,
     "8.籌碼_大戶代理分數": 64.05,
     "9.產業_DRAM現貨單日漲跌%": 0.0,
     "10.大戶代理資料可用": 1.0,

@@ -1,99 +1,99 @@
 {
   "stock_id": "2317",
-  "overall_sentiment_score": 0.1,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.2,
+  "market_vibe_summary": "市場對鴻海的情緒偏向負面，受到駭客事件影響，但仍有部分正面消息支持未來成長。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "2317 鴻海 - 今日會有六題不同同學的問題短影音請多支持觀看感恩互相- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "【即時新聞】鴻海有望成SpaceX獨家組裝夥伴，大摩看好給優於大盤評等與310元目標價！ - CMoney投資網誌",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示鴻海在高科技領域的潛力，可能提升市場信心。"
     },
     {
       "id": 2,
-      "title": "2317 鴻海 - 榮創車用/感測產品放量，挹注2027新動能- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "傳遭新駭客組織竊走55GB敏感資訊 鴻海回應了 - Yahoo新聞",
+      "score": -1,
+      "ai_comment": "此消息為利空，駭客事件可能影響公司形象及客戶信任。"
     },
     {
       "id": 3,
-      "title": "輝達GTC DC聚焦貨櫃式AI運算與資安，鴻海積極量產DSX POD-財經焦點情報站 - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應 - ETtoday財經雲",
+      "score": -1,
+      "ai_comment": "同樣為利空，駭客勒索事件可能對公司運營造成壓力。"
     },
     {
       "id": 4,
-      "title": "2317 鴻海 - 有同學問到00919要什麼時候買- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海成輝達AI工廠首家製造夥伴！明年EPS有多補？法人最新目標價曝光 - 三立新聞",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示鴻海在AI領域的合作機會，可能帶來未來收益增長。"
     },
     {
       "id": 5,
-      "title": "2317 鴻海 - 12/2「特選臺灣上市上櫃科技高息成長指數」納威健、文曄等/刪鴻海、廣達等- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊 - 自由財經",
+      "score": -1,
+      "ai_comment": "再次強調駭客事件的影響，對市場情緒造成壓力。"
     },
     {
       "id": 6,
-      "title": "2317 鴻海 - 布局AI工廠獨家釋單鴻海(經濟日報，無內文) - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊 - 自由時報",
+      "score": -1,
+      "ai_comment": "重複駭客事件的報導，持續影響市場信心。"
     },
     {
       "id": 7,
-      "title": "2317 鴻海 - A-Lin才被爆「鴻海出600萬找她唱尾牙」 再傳喜訊接棒張惠妹！ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 今日會有六題不同同學的問題短影音請多支持觀看感恩互相- 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題無明確情緒影響，僅為社群互動。"
     },
     {
       "id": 8,
-      "title": "2317 鴻海 - 鴻海收購Sony 半導體旗下車用相機模組事業，深化日系車廠供應鏈關係- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 榮創車用/感測產品放量，挹注2027新動能- 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示鴻海在車用市場的潛力，可能支持未來成長。"
     },
     {
       "id": 9,
-      "title": "2317 鴻海 - 《鴻海》三大法人買超4,420 張，AI 盤中同步發出起漲訊號- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "輝達GTC DC聚焦貨櫃式AI運算與資安，鴻海積極量產DSX POD-財經焦點情報站 - CMoney投資網誌",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示鴻海在AI運算及資安領域的積極布局。"
     },
     {
       "id": 10,
-      "title": "2317 鴻海 - 輝達布局AI 工廠力推貨櫃式運算系統DSX POD 獨家釋單鴻海- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 有同學問到00919要什麼時候買- 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題無明確情緒影響，僅為社群互動。"
     },
     {
       "id": 11,
-      "title": "討論牆| 鉅亨速報- Factset 最新調查：鴻海(2317-TW)EPS預估上修至18.22元，預估目標價為340.79元 - LINE TODAY",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - A-Lin才被爆「鴻海出600萬找她唱尾牙」 再傳喜訊接棒張惠妹！ - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題無明確情緒影響，僅為娛樂性報導。"
     },
     {
       "id": 12,
-      "title": "個股：鴻海(2317)12/3-12/11參與投資人說明會 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 鴻海收購Sony 半導體旗下車用相機模組事業，深化日系車廠供應鏈關係- 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示鴻海在半導體及車用市場的擴張潛力。"
     },
     {
       "id": 13,
-      "title": "年底集團股目標價一次看！法人喊「這被動元件大廠」600元、明年EPS估暴增91％ 鴻海上看345元、潛在漲幅逾5成 - FTNN新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 《鴻海》三大法人買超4,420 張，AI 盤中同步發出起漲訊號- 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示法人對鴻海的信心，可能支持股價上漲。"
     },
     {
       "id": 14,
-      "title": "鴻海擴大越南布局 擬斥25.7億元取得北寧土地使用權 - 鉅亨網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "討論牆| 鉅亨速報- Factset 最新調查：鴻海(2317-TW)EPS預估上修至18.22元，預估目標價為340.79元 - LINE TODAY",
+      "score": 1,
+      "ai_comment": "此消息為利多，顯示分析師對鴻海未來表現的樂觀預期。"
     },
     {
       "id": 15,
-      "title": "2317 鴻海 - GTC DC 來了！輝達壓軸盛會定錨AI 市況傳推貨櫃式運算系統鴻海進補- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "個股：鴻海(2317)12/3-12/11參與投資人說明會 - 富聯網",
+      "score": 0,
+      "ai_comment": "此標題無明確情緒影響，僅為公告性質。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-02T12:38:40.254576+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-02T17:10:34.178540+00:00"
 }
