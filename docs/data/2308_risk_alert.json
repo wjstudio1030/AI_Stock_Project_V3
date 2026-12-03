@@ -5,8 +5,8 @@
   "close": 1235.0,
   "foreign_z": 1.406,
   "total_institutional_z": 1.445,
-  "news_sentiment_score": 0.9,
+  "news_sentiment_score": 1.0,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-03T16:57:50.094267+00:00"
+  "generated_at": "2026-12-03T21:24:32.728017+00:00"
 }

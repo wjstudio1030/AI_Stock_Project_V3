@@ -1,99 +1,99 @@
 {
   "stock_id": "2383",
-  "overall_sentiment_score": 0.23,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 1.0,
+  "market_vibe_summary": "市場對台光電的情緒極為正面，因為多篇報導指出其股價大幅上漲，並且受到法人買超的支持，顯示出強勁的市場需求和投資者信心。",
   "article_analysis": [
     {
       "id": 1,
       "title": "【最新消息】台光電、南亞領軍CCL族群走強，5檔全漲3檔漲停-起漲K線 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導指出台光電及其他CCL族群股票表現強勁，顯示出市場對該族群的信心，對台光電未來表現持正面看法。"
     },
     {
       "id": 2,
       "title": "PCB族群滿面紅光！CCL廠3檔亮燈「台光電大漲415元」 富喬帶量漲停、敬鵬、金居、楠梓電全跟進 - FTNN新聞",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導強調台光電股價大幅上漲，並且與其他公司一起漲停，顯示出市場對其未來成長的期待。"
     },
     {
       "id": 3,
       "title": "2383 台光電- 今天來講一下CCL(銅箔基板)三雄 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "文章分析了台光電在CCL市場的地位，雖然沒有明確的利多消息，但仍顯示出其在行業中的重要性。"
     },
     {
       "id": 4,
       "title": "三大法人買賣超 – 外資買超(2308)台達電、(2603)長榮，投信買超(2383)台光電、(2313)華通，法人合計買超526.47億元 - 永豐金證券",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "法人買超的數據顯示出投資者對台光電的信心，這對股價未來走勢是正面的支持。"
     },
     {
       "id": 5,
       "title": "輝達、SpaceX 推「太空運算平台」 外資點名看好 台光電飆漲停表態 | 經濟日報 - LINE TODAY",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導提到外資對台光電的看好，並且股價漲停，顯示出市場對其未來發展的樂觀預期。"
     },
     {
       "id": 6,
       "title": "台光電、欣興漲停開趴、南電景碩也逼亮燈…ABF有利多、PCB概念股買誰？法人喊這2檔EPS估增2倍 - 今周刊",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導中提到的EPS預估增長，顯示出市場對台光電未來獲利的期待，對股價有正面影響。"
     },
     {
       "id": 7,
       "title": "台光電(2383) - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導未提供具體的利多或利空信息，對市場情緒影響有限。"
     },
     {
       "id": 8,
       "title": "《熱門族群》AI太空紅不讓！昇達科、台光電掛紅燈領飛 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "報導提到台光電在熱門族群中的表現，雖然沒有具體的利多消息，但顯示出其在市場中的關注度。"
     },
     {
       "id": 9,
       "title": "盤中速報 - 台光電(2383)股價拉至漲停，漲停價4595.0元，成交3,384張 - TradingView",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "股價漲停的消息顯示出市場對台光電的強烈買盤，對未來股價走勢持正面看法。"
     },
     {
       "id": 10,
       "title": "焦點股：台光電(2383)高階CCL需求續強，股價彈升挑戰季線 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導指出高階CCL需求持續增強，這對台光電的未來基本面是利多消息。"
     },
     {
       "id": 11,
       "title": "2383 台光電- 12/3主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導未提供具體的利多或利空信息，對市場情緒影響有限。"
     },
     {
       "id": 12,
       "title": "三大法人買賣超 – 外資買超(2330)台積電、(2603)長榮，投信買超(2383)台光電、(2313)華通，法人合計賣超10.61億元 - 永豐金證券",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "雖然台光電受到投信買超，但整體法人賣超的情況可能對市場情緒有一定影響。"
     },
     {
       "id": 13,
       "title": "個股：台光電(2383)12/3受邀參加國泰證券舉辦之法人說明會 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導未提供具體的利多或利空信息，對市場情緒影響有限。"
     },
     {
       "id": 14,
       "title": "個股：台光電(2383)12/2受邀參加統一證券舉辦之法人說明會 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導未提供具體的利多或利空信息，對市場情緒影響有限。"
     },
     {
       "id": 15,
       "title": "個股：台光電(2383)12/2受邀參加元大證券舉辦之法人說明會 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導未提供具體的利多或利空信息，對市場情緒影響有限。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-03T16:53:00.082569+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-03T21:20:30.386258+00:00"
 }
