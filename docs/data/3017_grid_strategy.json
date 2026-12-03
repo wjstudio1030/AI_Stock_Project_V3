@@ -1,8 +1,8 @@
 {
   "stock": "3017 奇鋐",
   "stock_id": "3017",
-  "date": "2026-12-02",
-  "current_price": 2830.0,
+  "date": "2026-12-03",
+  "current_price": 3045.0,
   "wave_start": {
     "date": "2026-07-29",
     "price": 2095.0
@@ -11,7 +11,7 @@
     "date": "2026-10-06",
     "price": 3685.0
   },
-  "wave_summary": "波段由 2095.00 上升至 3685.00，目前收盤 2830.00。",
+  "wave_summary": "波段由 2095.00 上升至 3685.00，目前收盤 3045.00。",
   "grid_defense_lines": {
     "level_382": "3077.62 元",
     "level_500": "2890.00 元",
@@ -22,10 +22,10 @@
     "level_500_price": 2890.0,
     "level_618_price": 2702.38
   },
-  "hit_level": "level_500",
-  "strike_status": "進入 50.0% 中期防線",
+  "hit_level": "level_382",
+  "strike_status": "進入 38.2% 第一防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 48.7,
+  "xgb_up_probability": 49.6,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-02T17:15:38.331760+00:00"
+  "generated_at": "2026-12-03T09:28:20.666106+00:00"
 }

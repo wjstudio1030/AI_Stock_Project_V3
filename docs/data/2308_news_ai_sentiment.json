@@ -1,99 +1,63 @@
 {
   "stock_id": "2308",
-  "overall_sentiment_score": 0.1,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 1.0,
+  "market_vibe_summary": "市場對台達電的情緒極為正面，連續多篇報導指出其股價漲停，並受到外資大買的推動，顯示出強勁的市場需求與投資者信心。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "2308 台達電- 回顧，巴菲特今年的感恩節信件😊 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "永豐台指期貨評論：台達電、台光電亮燈漲停！大盤大漲791點、站上42,000點 - 富聯網",
+      "score": 1,
+      "ai_comment": "報導提到台達電漲停，並且大盤表現強勁，顯示出市場對其的高度認可。"
     },
     {
       "id": 2,
-      "title": "2308 台達電 - 這支賠26%，為何我還沒停損？ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "外資大買363億點火！台達電、PCB雙雄漲停 領軍上市櫃逾2000家收紅 - 三立新聞",
+      "score": 1,
+      "ai_comment": "外資的強勁買盤對台達電的股價形成了正面推動，顯示出市場對其未來表現的信心。"
     },
     {
       "id": 3,
-      "title": "【即時新聞】台達電受惠輝達AI工廠加速落地，10月營收逾746億創新高！ - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台股終場大漲791點收復42,000點，台達電盤中直奔漲停-財經焦點情報站 - CMoney投資網",
+      "score": 1,
+      "ai_comment": "報導強調台達電的漲停，並且與大盤的強勁表現相呼應，顯示出市場的樂觀情緒。"
     },
     {
       "id": 4,
-      "title": "輝達電源、BBU概念股7檔全倒！台達電失守1200元 新盛力殺逾5%、順達跌破200元 - FTNN新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
+      "score": 1,
+      "ai_comment": "提到AI需求的增長對台達電的正面影響，顯示出其在新興市場中的潛力。"
     },
     {
       "id": 5,
-      "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "盤後分析：台股開低走高收漲1.92%，台達電、被動元件與矽光子掀漲停潮 - 富聯網",
+      "score": 1,
+      "ai_comment": "報導中提到台達電的漲停潮，顯示出其在市場中的強勁表現。"
     },
     {
       "id": 6,
-      "title": "1,115點漲幅全沒了！台股極限洗盤兇手抓到了鴻海、廣達、台達電全翻黑「4大低基期題材股」成避風港- 上市櫃 - 旺得富理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台達電領軍漲停！美系外資看好AI伺服器布局　電源族群5檔亮燈 - ETtoday財經雲",
+      "score": 1,
+      "ai_comment": "外資對台達電的看好進一步強化了市場對其未來的信心。"
     },
     {
       "id": 7,
-      "title": "台達電Q4營收估雙位數季增，明年關注HVDC進展 - MoneyDJ",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 8,
-      "title": "谷歌是客戶？Vicor簽AI供電授權、台達電官司未解-新聞內容-基金 - MoneyDJ",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2308 台達電- 💬台達電漲停原因曝光！AI電源散熱引爆行情，高階玻纖布缺貨... - 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "報導分析了漲停的原因，顯示出市場對其產品需求的強勁預期。"
     },
     {
       "id": 9,
-      "title": "谷歌是客戶？Vicor簽AI供電授權、台達電官司未解- 新聞 - MoneyDJ",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台達電強攻漲停收1235元！買盤瘋搶近2萬張 - 自由財經",
+      "score": 1,
+      "ai_comment": "報導中提到的買盤熱潮顯示出投資者對台達電的強烈興趣。"
     },
     {
       "id": 10,
-      "title": "台股跳水跌22點！「股后」重返8千後急殺逾6% 鴻海小跌0.22%、世芯、台達電齊挫3% - FTNN新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 11,
-      "title": "台達電、上銀 權證認購熱 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 12,
-      "title": "台達電 本公司代子公司Delta International Holding LimitedB.V.公告決議召集115年股東常會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 13,
-      "title": "台達電 本公司代子公司Delta International Holding LimitedB.V.公告115年股東常會重要決議事項 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 14,
-      "title": "緯穎、台達電 AI成長動能爆發 - 中時新聞網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 15,
-      "title": "緯穎、台達電AI成長動能爆發- 日報 - 工商時報",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台達電強攻漲停收1235元！買盤瘋搶近2萬張 - 自由時報",
+      "score": 1,
+      "ai_comment": "同樣的報導強調了買盤的熱情，進一步支持了市場對台達電的正面情緒。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-02T17:10:54.239725+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-03T09:23:40.563410+00:00"
 }
