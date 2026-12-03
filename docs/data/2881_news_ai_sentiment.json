@@ -1,99 +1,99 @@
 {
   "stock_id": "2881",
-  "overall_sentiment_score": 0.8,
-  "market_vibe_summary": "整體市場對富邦金的情緒偏向正面，獲利增長和高殖利率預期吸引了投資者的注意。",
+  "overall_sentiment_score": 0.1,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "【即時新聞】富邦金前三季獲利飆增40%！OCI資本利得豐厚，法人估殖利率逾5% - CMoney",
-      "score": 0.9,
-      "ai_comment": "獲利大幅增長和高殖利率預期，對股價有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "【即時新聞】富邦金前三季獲利飆增40%！OCI資本利得豐厚，法人估殖利率逾5% - CMoney投資網誌",
-      "score": 0.9,
-      "ai_comment": "重複的正面消息強化市場信心，預期股價上漲。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
-      "title": "富邦金控CDP氣候變遷評比連三年獲最高A級肯定 雙軌深化氣候行動 - UDN",
-      "score": 0.7,
-      "ai_comment": "環保表現獲得肯定，提升公司形象，對長期發展有利。"
+      "title": "富邦金控 CDP 氣候變遷評比連三年獲最高 A 級肯定 雙軌深化氣候行動 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
-      "title": "富邦金控CDP氣候變遷評比連三年獲最高A級肯定 連續七年維持領導等級 - UDN",
-      "score": 0.7,
-      "ai_comment": "持續的環保表現有助於吸引ESG投資者，正面影響。"
+      "title": "富邦金控CDP氣候變遷評比連三年獲最高A級肯定 雙軌深化氣候行動 - UDN",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
-      "title": "富邦金法說》人壽操盤績效破表，前3季台股報酬近54%！金控股利發放會創高？總座給答案| 今周刊 - LINE TODAY",
-      "score": 0.8,
-      "ai_comment": "強勁的績效和股利預期，將吸引更多投資者。"
+      "title": "富邦金控CDP氣候變遷評比連三年獲最高A級肯定 連續七年維持領導等級 - UDN",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
-      "title": "股市漲、OCI 股票資本利得豐厚 法人估富邦金殖利率逾5% - UDN",
-      "score": 0.9,
-      "ai_comment": "高殖利率預期和資本利得的正面消息，將推動股價上升。"
+      "title": "富邦金控CDP氣候變遷評比連三年獲最高A級肯定 連續七年維持領導等級 - 經濟日報",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
-      "title": "【即時新聞】富邦金(2881)前三季大賺逾千億！這「3檔概念股」短線爆量遭調節？ - CMoney",
-      "score": 0.6,
-      "ai_comment": "雖然獲利表現良好，但提到短線調節可能引發市場擔憂。"
+      "title": "富邦金法說》人壽操盤績效破表，前3季台股報酬近54%！金控股利發放會創高？總座給答案| 今周刊 - LINE TODAY",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
-      "title": "【即時新聞】富邦金(2881)前三季大賺逾千億！這「3檔概念股」短線爆量遭調節？ - CMoney",
-      "score": 0.6,
-      "ai_comment": "重複的消息，短線調整可能影響短期情緒。"
+      "title": "股市漲、OCI 股票資本利得豐厚 法人估富邦金殖利率逾5% - 經濟日報",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
-      "title": "【即時新聞】富邦金(2881)前三季大賺逾千億！這「3檔概念股」短線爆量遭調節？ - CMoney投資網誌",
-      "score": 0.6,
-      "ai_comment": "雖然獲利表現強勁，但短線調整的提及可能影響市場情緒。"
+      "title": "股市漲、OCI 股票資本利得豐厚 法人估富邦金殖利率逾5% - UDN",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
-      "title": "富邦金（2881）2027 年配息看什麼？富邦人壽上繳是關鍵 - 口袋證券",
-      "score": 0.7,
-      "ai_comment": "對未來配息的關注，可能吸引長期投資者。"
+      "title": "【即時新聞】富邦金(2881)前三季大賺逾千億！這「3檔概念股」短線爆量遭調節？ - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "〈台股盤前要聞〉富邦金前三季獲利1272億元股利政策不變、00878換股三進二出 - 鉅亨網",
-      "score": 0.8,
-      "ai_comment": "穩定的股利政策對投資者信心有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "富邦金按讚 AI 產業 明年營運樂觀 配息率四至五成 - CMoney",
-      "score": 0.8,
-      "ai_comment": "對AI產業的樂觀展望和高配息率預期，將吸引投資者。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
-      "title": "《富邦金》12/2 誰在大買？【摩根大通】買超 2,373 張居冠 - CMoney",
-      "score": 0.9,
-      "ai_comment": "大機構的買入行為顯示市場對富邦金的信心。"
+      "title": "富邦金調整後淨值114.8元，該怎麼看 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "〈富邦金法說〉台股投報率飆53%！富邦人壽：AI中長期審慎樂觀動態調整股債｜新聞快訊｜豐雲學堂 - 永豐金證券",
-      "score": 0.7,
-      "ai_comment": "對未來的審慎樂觀展望，可能吸引長期投資者。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "2881 富邦金- 以基因定序破解未知感染導入全台50 家醫院！亞洲準譯12 月登錄興櫃- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "此消息較為中性，對股價影響有限。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-03T09:24:37.687002+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-03T16:52:04.478922+00:00"
 }

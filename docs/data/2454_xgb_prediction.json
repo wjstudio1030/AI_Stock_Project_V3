@@ -2,8 +2,8 @@
   "stock_id": "2454",
   "observation_date": "2026-12-03",
   "close": 3995.0,
-  "up_probability": 49.3,
-  "down_probability": 50.7,
+  "up_probability": 44.5,
+  "down_probability": 55.5,
   "model_validation": {
     "accuracy_pct": 55.0,
     "balanced_accuracy_pct": 54.71,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-02"
   },
   "model_trained_through": "2026-12-02",
-  "generated_at": "2026-12-03T09:22:28.149184+00:00",
+  "generated_at": "2026-12-03T16:49:46.514323+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 68.0717,
     "2.技術_KD值(D)": 63.7741,
@@ -24,7 +24,7 @@
     "4.技術_近3日動能%": 0.0,
     "5.籌碼_外資買賣超(張)": 143.0,
     "6.籌碼_投信買賣超(張)": -44.0,
-    "7.散戶_融資增減(張)": 0.0,
+    "7.散戶_融資增減(張)": 0.368,
     "8.籌碼_大戶代理分數": 39.75,
     "9.產業_DRAM現貨單日漲跌%": 0.0,
     "10.大戶代理資料可用": 1.0,
