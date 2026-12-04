@@ -1,99 +1,99 @@
 {
   "stock_id": "3711",
-  "overall_sentiment_score": 0.1,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.5,
+  "market_vibe_summary": "市場情緒偏向中性，近期有正面消息但也有回落現象，外資動向成為關鍵指標。",
   "article_analysis": [
     {
       "id": 1,
       "title": "日月光投控：日月光半導體製造11/3~12/4向巨漢取得廠務設備及工程，計約3.36億 - 台視全球資訊網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "此消息顯示公司在擴張及投資上有進展，對基本面有正面影響，但金額相對較小，影響有限。"
     },
     {
       "id": 2,
       "title": "3711 日月光投控- 當沖完整教學（上篇）｜想做好當沖，這10個核心觀念一定要學會- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "此為教學文章，對股價影響不大，情緒中性。"
     },
     {
       "id": 3,
       "title": "日月光投控：ASE Singapore 8/24~12/4取得供營業用之機器設備一批，計約3405萬美元 - 台視全球資訊網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "類似於第一則消息，顯示公司在設備投資上持續進行，對未來營運有正面影響。"
     },
     {
       "id": 4,
       "title": "日月光投控早盤衝高後回落 外資終止連25賣 | NOWNEWS今日新聞 - LINE TODAY",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "早盤衝高後回落顯示市場情緒不穩，外資終止賣出可能是短期利多，但回落情況仍需關注。"
     },
     {
       "id": 5,
       "title": "日月光投控早盤衝高後回落 外資終止連25賣 - Yahoo新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "與前一則相似，市場情緒顯示出不確定性，需觀察後續走勢。"
     },
     {
       "id": 6,
       "title": "日月光投控早盤強彈逾5%後回落！外資終止連25賣、三大法人轉買 - NOWnews今日新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "強彈後回落顯示短期內有波動，外資轉買可能帶來支撐，情緒偏向正面。"
     },
     {
       "id": 7,
       "title": "焦點股》日月光投控：資金歸隊 大漲超過半根停板 - 聚財網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "資金回流顯示市場對該股的信心回升，短期內可能有利多影響。"
     },
     {
       "id": 8,
       "title": "焦點股》日月光投控：資金歸隊 大漲超過半根停板 - 自由財經",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "重複前一則，顯示市場情緒積極，對股價有正面影響。"
     },
     {
       "id": 9,
       "title": "日月光投控10月營收月增0.6% - 聚財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "小幅增長顯示公司營運穩定，對基本面有正面影響，但增幅不大。"
     },
     {
       "id": 10,
       "title": "3711 日月光投控- 12/4 談主-今天已現執行換股交易，微調而已買入封測與探針... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "此為市場討論，對股價影響不明顯，情緒中性。"
     },
     {
       "id": 11,
       "title": "日月光投控 3711 2026Q4 CPO說明會重點：2027年CPO營收逾5億美元！何時放量？ - StockFeel 股感",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "未來營收預期強勁，對基本面有正面影響，市場情緒樂觀。"
     },
     {
       "id": 12,
       "title": "3711 日月光投控- 日月光法人估明年EPS 33.32 元、成長約五成七- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "法人預測EPS大幅成長，顯示市場對未來表現的信心，情緒偏向正面。"
     },
     {
       "id": 13,
       "title": "日月光投控：日月光半導體製造6/25~12/2取得供營業用機器設備一批，計約10億元 - 台視全球資訊網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "大型設備投資顯示公司擴張意圖，對基本面有正面影響。"
     },
     {
       "id": 14,
       "title": "币安合约将上线联发科、鸿海、日月光投控TradFi永续合约 - TradingView",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "新合約上線可能吸引更多投資者，對市場情緒有正面影響。"
     },
     {
       "id": 15,
       "title": "3711 日月光投控- 高檔震盪別自己嚇自己，明天這幾道防線很關鍵！ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "此為市場分析，情緒中性，需觀察後續走勢。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-04T16:22:30.852834+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-04T22:11:03.793647+00:00"
 }
