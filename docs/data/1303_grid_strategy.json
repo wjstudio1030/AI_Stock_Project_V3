@@ -1,31 +1,31 @@
 {
   "stock": "1303 南亞",
   "stock_id": "1303",
-  "date": "2026-12-03",
-  "current_price": 274.5,
+  "date": "2026-12-04",
+  "current_price": 263.0,
   "wave_start": {
-    "date": "2026-06-11",
-    "price": 96.9
+    "date": "2026-06-12",
+    "price": 106.5
   },
   "wave_peak": {
     "date": "2026-10-14",
     "price": 349.0
   },
-  "wave_summary": "波段由 96.90 上升至 349.00，目前收盤 274.50。",
+  "wave_summary": "波段由 106.50 上升至 349.00，目前收盤 263.00。",
   "grid_defense_lines": {
-    "level_382": "252.70 元",
-    "level_500": "222.95 元",
-    "level_618": "193.20 元"
+    "level_382": "256.37 元",
+    "level_500": "227.75 元",
+    "level_618": "199.13 元"
   },
   "grid_prices": {
-    "level_382_price": 252.7,
-    "level_500_price": 222.95,
-    "level_618_price": 193.2
+    "level_382_price": 256.37,
+    "level_500_price": 227.75,
+    "level_618_price": 199.13
   },
   "hit_level": "none",
   "strike_status": "尚未抵達回吐防線",
   "ai_execution_order": "價格尚未回吐至防線，維持觀望，禁止因短線上漲追價。",
-  "xgb_up_probability": 35.1,
+  "xgb_up_probability": 38.4,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-03T21:22:58.011677+00:00"
+  "generated_at": "2026-12-04T10:59:24.182687+00:00"
 }

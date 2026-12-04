@@ -1,12 +1,12 @@
 {
   "stock_id": "2308",
   "stock": "2308 台達電",
-  "observation_date": "2026-12-03",
-  "close": 1235.0,
-  "foreign_z": 1.406,
-  "total_institutional_z": 1.445,
-  "news_sentiment_score": 1.0,
+  "observation_date": "2026-12-04",
+  "close": 1200.0,
+  "foreign_z": -0.282,
+  "total_institutional_z": -0.154,
+  "news_sentiment_score": 0.1,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-03T21:24:32.728017+00:00"
+  "generated_at": "2026-12-04T11:00:45.914568+00:00"
 }
