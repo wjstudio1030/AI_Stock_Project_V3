@@ -1,8 +1,8 @@
 {
   "stock_id": "3017",
-  "accuracy_pct": 48.33,
-  "balanced_accuracy_pct": 50.67,
-  "log_loss": 0.7071,
+  "accuracy_pct": 50.0,
+  "balanced_accuracy_pct": 52.19,
+  "log_loss": 0.7077,
   "holdout_days": 60,
   "train_samples": 1133,
   "total_samples": 1193,

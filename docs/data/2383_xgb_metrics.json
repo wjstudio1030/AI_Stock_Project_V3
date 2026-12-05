@@ -1,8 +1,8 @@
 {
   "stock_id": "2383",
-  "accuracy_pct": 45.0,
-  "balanced_accuracy_pct": 45.88,
-  "log_loss": 0.7189,
+  "accuracy_pct": 46.67,
+  "balanced_accuracy_pct": 47.5,
+  "log_loss": 0.7132,
   "holdout_days": 60,
   "train_samples": 1133,
   "total_samples": 1193,
