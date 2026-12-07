@@ -1,12 +1,12 @@
 {
   "stock_id": "3711",
   "stock": "3711 日月光投控",
-  "observation_date": "2026-12-04",
-  "close": 579.0,
-  "foreign_z": -0.134,
-  "total_institutional_z": -0.105,
-  "news_sentiment_score": 0.5,
+  "observation_date": "2026-12-07",
+  "close": 542.0,
+  "foreign_z": 0.378,
+  "total_institutional_z": 0.065,
+  "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-05T03:20:49.042868+00:00"
+  "generated_at": "2026-12-07T21:07:44.918712+00:00"
 }

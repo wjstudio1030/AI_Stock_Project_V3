@@ -1,12 +1,12 @@
 {
   "stock_id": "3037",
   "stock": "3037 欣興",
-  "observation_date": "2026-12-04",
-  "close": 788.0,
-  "foreign_z": -0.078,
-  "total_institutional_z": -0.925,
+  "observation_date": "2026-12-07",
+  "close": 710.0,
+  "foreign_z": -0.338,
+  "total_institutional_z": -0.6,
   "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-05T03:20:50.105001+00:00"
+  "generated_at": "2026-12-07T21:07:47.872159+00:00"
 }
