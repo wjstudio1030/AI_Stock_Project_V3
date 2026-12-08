@@ -1,99 +1,99 @@
 {
   "stock_id": "6669",
-  "overall_sentiment_score": 0.1,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.2,
+  "market_vibe_summary": "市場對緯穎的短期展望偏向正面，受到外資買超及公司獲獎消息的支持，但也有部分負面消息影響情緒。",
   "article_analysis": [
     {
       "id": 1,
       "title": "三大法人買賣超 – 外資買超(6669)緯穎、(3443)創意，投信買超(6213)聯茂、(2357)華碩，法人合計賣超207.31億元 - 永豐金證券",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "外資對緯穎的買超顯示出一定的市場信心，對股價有正面影響，但整體法人賣超情況需注意。"
     },
     {
       "id": 2,
       "title": "《台北股市》美系外資評ODM與品牌廠展望 鴻海、緯穎、緯創列買進 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "外資對緯穎的正面評價可能提升市場信心，利於短期股價表現。"
     },
     {
       "id": 3,
       "title": "討論牆 | 盤中速報 - 緯穎(6669)大漲7.07%，報2800元 - LINE TODAY",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "股價大漲顯示市場情緒高漲，短期內可能吸引更多投資者關注。"
     },
     {
       "id": 4,
       "title": "6669 緯穎- 全球規模最大、純雲端資料中心伺服器代工廠- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "強調公司在市場中的地位，對未來展望有正面影響。"
     },
     {
       "id": 5,
       "title": "6669 緯穎- 科技管理學會36周年年會陳適安、洪麗寗、蔡力行獲科技管理獎- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.4,
+      "ai_comment": "獲獎消息有助於提升公司形象，對股價有一定支持。"
     },
     {
       "id": 6,
       "title": "6669 緯穎- 科技管理學會36周年年會陳適安、洪麗寗、蔡力行獲科技管理獎- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.4,
+      "ai_comment": "重複的獲獎消息，持平影響。"
     },
     {
       "id": 7,
       "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能 - 鉅亨網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.3,
+      "ai_comment": "整櫃代工比重下降可能影響未來營收，需密切關注。"
     },
     {
       "id": 8,
       "title": "緯穎整櫃代工比重降至8% 緯創仍加碼墨西哥伺服器產能 - 優分析 UAnalyze",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.3,
+      "ai_comment": "同上，對未來營運模式的改變需謹慎評估。"
     },
     {
       "id": 9,
       "title": "6669 緯穎- 《緯穎》12/4 誰在倒貨？【統一】賣超940 張居冠 - 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "賣超情況可能影響市場情緒，需注意資金流向。"
     },
     {
       "id": 10,
       "title": "6669 緯穎- 【00981A】12/04 操作日報｜趁大跌新建倉光寶科- 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.2,
+      "ai_comment": "提及大跌可能引發投資者擔憂，需警惕市場波動。"
     },
     {
       "id": 11,
       "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元 - TradingView",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "對外投資的擴張顯示公司未來成長潛力，對股價有正面影響。"
     },
     {
       "id": 12,
       "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元 - 鉅亨網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "同上，持平影響。"
     },
     {
       "id": 13,
       "title": "6669 緯穎 - 跌就是繼續補 有本事 跌多點😎 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "市場情緒不佳，可能影響短期投資者信心。"
     },
     {
       "id": 14,
-      "title": "鴻海、廣達、緯穎營運模式將改變！法人揭AI代工廠「自救」新招：營收成長恐不再是關鍵- 上市櫃 - 旺得富理財網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎 - 前天1600掛大量賣單 我就說會破底 有人不信 現在虧爛了... - 股市爆料同學會 - CMoney",
+      "score": -0.6,
+      "ai_comment": "負面情緒強烈，可能影響市場對股價的預期。"
     },
     {
       "id": 15,
-      "title": "6669 緯穎- 【12/03盤後】09:27 發出起漲訊號的《緯穎》，收盤 +5.47% - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海、廣達、緯穎營運模式將改變！法人揭AI代工廠「自救」新招：營收成長恐不再是關鍵- 上市櫃 - 旺得富理財網",
+      "score": -0.4,
+      "ai_comment": "營運模式改變可能帶來不確定性，需謹慎觀察。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-07T21:06:06.469074+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-08T03:50:16.771571+00:00"
 }

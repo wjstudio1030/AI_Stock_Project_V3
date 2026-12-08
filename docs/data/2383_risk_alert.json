@@ -5,10 +5,8 @@
   "close": 4025.0,
   "foreign_z": -0.497,
   "total_institutional_z": -0.799,
-  "news_sentiment_score": -1.0,
-  "triggered": true,
-  "alerts": [
-    "新聞情緒偏極端負面（-1.00）"
-  ],
-  "generated_at": "2026-12-07T21:07:47.363301+00:00"
+  "news_sentiment_score": -0.4,
+  "triggered": false,
+  "alerts": [],
+  "generated_at": "2026-12-08T03:51:40.792661+00:00"
 }
