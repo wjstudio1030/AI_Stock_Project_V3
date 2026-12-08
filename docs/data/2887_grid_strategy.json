@@ -1,17 +1,17 @@
 {
   "stock": "2887 台新新光金",
   "stock_id": "2887",
-  "date": "2026-12-07",
-  "current_price": 31.85,
+  "date": "2026-12-08",
+  "current_price": 32.0,
   "wave_start": {
-    "date": "2026-06-15",
+    "date": "2026-06-24",
     "price": 31.6
   },
   "wave_peak": {
     "date": "2026-09-16",
     "price": 44.4
   },
-  "wave_summary": "波段由 31.60 上升至 44.40，目前收盤 31.85。",
+  "wave_summary": "波段由 31.60 上升至 44.40，目前收盤 32.00。",
   "grid_defense_lines": {
     "level_382": "39.51 元",
     "level_500": "38.00 元",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 43.1,
+  "xgb_up_probability": 38.6,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-08T03:50:17.568115+00:00"
+  "generated_at": "2026-12-08T07:27:30.178713+00:00"
 }

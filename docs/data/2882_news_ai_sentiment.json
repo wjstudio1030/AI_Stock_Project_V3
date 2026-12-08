@@ -1,99 +1,99 @@
 {
   "stock_id": "2882",
-  "overall_sentiment_score": -0.1,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": -0.3,
+  "market_vibe_summary": "市場對國泰金的情緒偏向負面，受到外資賣超及EPS下修影響，雖然有外資買超的消息，但整體賣壓仍然較大。",
   "article_analysis": [
     {
       "id": 1,
       "title": "聯準會升息就該買金融股？分析師直言「大錯特錯」 富邦金、國泰金恐面臨1大壓力- 上市櫃 - 旺得富理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.6,
+      "ai_comment": "分析師對金融股的看法偏向悲觀，指出國泰金可能面臨壓力，對短期基本面影響負面。"
     },
     {
       "id": 2,
       "title": "外資上週轉買289億！ 國泰金買超8萬張 「這檔」被砍22萬張最慘 - 東森電視",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.4,
+      "ai_comment": "雖然國泰金有外資買超，但整體市場情緒仍受賣壓影響，需謹慎看待。"
     },
     {
       "id": 3,
       "title": "《金融股》國泰金控勇奪CDP 3A大滿貫 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "獲得CDP 3A評級是正面消息，顯示公司在永續發展方面的努力，但需與其他負面消息綜合考量。"
     },
     {
       "id": 4,
       "title": "《台北股市》投信04日賣超股：國泰金、金像電、鴻海 - 富聯網",
       "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "投信賣超的消息對市場情緒造成壓力，顯示短期內投資者信心不足。"
     },
     {
       "id": 5,
       "title": "《集中市場券商賣超前30名 3-2》台玻(-1823)、國泰金(-1796) - 富聯網",
       "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "賣超數據顯示國泰金受到較大賣壓，對短期基本面影響負面。"
     },
     {
       "id": 6,
       "title": "〈財經週報-財經焦點〉國泰金控氣候與自然治理再突破 拿CDP「3A」最高評級 - 自由時報",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "再次強調永續發展的成就，對品牌形象有正面影響，但需注意市場反應。"
     },
     {
       "id": 7,
       "title": "國泰金奪CDP 「3A」評級 躋身全球前39家永續標竿企業 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "正面評級提升了國泰金的市場形象，但需與其他負面因素綜合考量。"
     },
     {
       "id": 8,
       "title": "跌破百元照樣挺！國泰金EPS預估下修至8.55元仍獲外資167億力挺奪買超王「這檔」明年股利有望超越2.5元成焦點 - FTNN新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.3,
+      "ai_comment": "EPS下修對基本面影響負面，但外資的支持可能緩解部分賣壓。"
     },
     {
       "id": 9,
       "title": "《國泰金》12/4 誰在倒貨？【康和】賣超 4,111 張居冠 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "賣超的情況顯示市場信心不足，對短期股價造成壓力。"
     },
     {
       "id": 10,
       "title": "國泰金跌破百元！投信連11賣狂倒19.82萬張 39萬股東心碎 - 自由時報",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.7,
+      "ai_comment": "連續賣超的情況對市場情緒造成重大打擊，顯示投資者信心低迷。"
     },
     {
       "id": 11,
       "title": "國泰金跌破百元！投信連11賣狂倒19.82萬張 39萬股東心碎 - 自由財經",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.7,
+      "ai_comment": "重複的負面消息加劇了市場的悲觀情緒，對股價影響顯著。"
     },
     {
       "id": 12,
       "title": "討論牆| 鉅亨速報- Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.55元，預估目標價為122元 - LINE TODAY",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "EPS下修影響基本面，雖然目標價仍高，但短期內信心受到打擊。"
     },
     {
       "id": 13,
       "title": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.55元，預估目標價為122元 - TradingView",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "重複的EPS下修消息加強了市場的負面情緒。"
     },
     {
       "id": 14,
       "title": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.55元，預估目標價為122元 - TradingView",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "重複的EPS下修消息加強了市場的負面情緒。"
     },
     {
       "id": 15,
       "title": "《外資》買超股：國泰金、鴻海、長榮 - 富聯網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.4,
+      "ai_comment": "外資的買超行為雖然是正面，但需與賣超情況綜合考量。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-08T03:47:31.549149+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-08T07:24:24.221450+00:00"
 }

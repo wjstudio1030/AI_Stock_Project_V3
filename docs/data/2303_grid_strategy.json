@@ -1,8 +1,8 @@
 {
   "stock": "2303 聯電",
   "stock_id": "2303",
-  "date": "2026-12-07",
-  "current_price": 87.1,
+  "date": "2026-12-08",
+  "current_price": 88.9,
   "wave_start": {
     "date": "2026-07-29",
     "price": 102.5
@@ -11,7 +11,7 @@
     "date": "2026-10-01",
     "price": 161.5
   },
-  "wave_summary": "波段由 102.50 上升至 161.50，目前收盤 87.10。",
+  "wave_summary": "波段由 102.50 上升至 161.50，目前收盤 88.90。",
   "grid_defense_lines": {
     "level_382": "138.96 元",
     "level_500": "132.00 元",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 48.6,
+  "xgb_up_probability": 59.1,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-08T03:50:17.513229+00:00"
+  "generated_at": "2026-12-08T07:27:30.152219+00:00"
 }
