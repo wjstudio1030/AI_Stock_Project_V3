@@ -3,10 +3,10 @@
   "stock": "3443 創意",
   "observation_date": "2026-12-08",
   "close": 6390.0,
-  "foreign_z": 1.904,
-  "total_institutional_z": 2.036,
-  "news_sentiment_score": 0.7,
+  "foreign_z": -0.615,
+  "total_institutional_z": -0.469,
+  "news_sentiment_score": 0.8,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-08T07:28:58.227283+00:00"
+  "generated_at": "2026-12-08T19:50:46.640732+00:00"
 }

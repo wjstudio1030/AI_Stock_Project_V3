@@ -3,10 +3,10 @@
   "stock": "2303 聯電",
   "observation_date": "2026-12-08",
   "close": 88.9,
-  "foreign_z": 0.773,
-  "total_institutional_z": 0.532,
-  "news_sentiment_score": 0.5,
+  "foreign_z": 0.351,
+  "total_institutional_z": 0.398,
+  "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-08T07:28:58.217684+00:00"
+  "generated_at": "2026-12-08T19:50:46.628933+00:00"
 }

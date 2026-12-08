@@ -3,12 +3,10 @@
   "stock": "3037 欣興",
   "observation_date": "2026-12-08",
   "close": 677.0,
-  "foreign_z": -0.338,
-  "total_institutional_z": -0.6,
-  "news_sentiment_score": -0.6,
-  "triggered": true,
-  "alerts": [
-    "新聞情緒偏極端負面（-0.60）"
-  ],
-  "generated_at": "2026-12-08T07:28:57.593410+00:00"
+  "foreign_z": 0.521,
+  "total_institutional_z": -0.2,
+  "news_sentiment_score": 0.8,
+  "triggered": false,
+  "alerts": [],
+  "generated_at": "2026-12-08T19:50:46.616683+00:00"
 }

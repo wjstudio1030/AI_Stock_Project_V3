@@ -3,10 +3,10 @@
   "stock": "2408 南亞科",
   "observation_date": "2026-12-08",
   "close": 328.5,
-  "foreign_z": 0.026,
-  "total_institutional_z": 0.107,
+  "foreign_z": -0.152,
+  "total_institutional_z": -0.078,
   "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-08T07:28:57.588509+00:00"
+  "generated_at": "2026-12-08T19:50:46.610149+00:00"
 }
