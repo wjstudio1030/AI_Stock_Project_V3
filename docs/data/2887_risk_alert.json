@@ -1,12 +1,12 @@
 {
   "stock_id": "2887",
   "stock": "2887 台新新光金",
-  "observation_date": "2026-12-08",
-  "close": 32.0,
-  "foreign_z": -0.124,
-  "total_institutional_z": -0.177,
-  "news_sentiment_score": -0.3,
+  "observation_date": "2026-12-09",
+  "close": 31.75,
+  "foreign_z": -0.043,
+  "total_institutional_z": -0.033,
+  "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-09T06:24:54.147119+00:00"
+  "generated_at": "2026-12-09T22:49:48.674650+00:00"
 }
