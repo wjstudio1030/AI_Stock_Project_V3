@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 52.7,
+  "xgb_up_probability": 53.8,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-08T19:49:10.409250+00:00"
+  "generated_at": "2026-12-09T01:01:13.541052+00:00"
 }
