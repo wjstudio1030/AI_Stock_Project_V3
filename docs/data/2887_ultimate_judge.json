@@ -1,11 +1,11 @@
 {
   "stock_id": "2887",
-  "observation_date": "2026-12-09",
-  "ultimate_up_probability": 48.8,
-  "ultimate_down_probability": 51.2,
-  "adjustment_logic": "XGBoost 基準 44.8%；新聞調整 -1.0%；網格調整 +5.0%；風險警報調整 +0.0%",
+  "observation_date": "2026-12-10",
+  "ultimate_up_probability": 50.5,
+  "ultimate_down_probability": 49.5,
+  "adjustment_logic": "XGBoost 基準 46.5%；新聞調整 -1.0%；網格調整 +5.0%；風險警報調整 +0.0%",
   "components": {
-    "xgb_base_probability": 44.8,
+    "xgb_base_probability": 46.5,
     "news_sentiment_score": -0.2,
     "news_adjustment": -1.0,
     "grid_hit_level": "level_618",
@@ -14,5 +14,5 @@
     "risk_cap_applied": false
   },
   "calculation_method": "deterministic_weighted_fusion_v1",
-  "generated_at": "2026-12-10T05:19:53.058793+00:00"
+  "generated_at": "2026-12-10T10:12:57.828105+00:00"
 }

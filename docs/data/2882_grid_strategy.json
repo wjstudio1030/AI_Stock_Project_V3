@@ -1,8 +1,8 @@
 {
   "stock": "2882 國泰金",
   "stock_id": "2882",
-  "date": "2026-12-09",
-  "current_price": 93.6,
+  "date": "2026-12-10",
+  "current_price": 95.6,
   "wave_start": {
     "date": "2026-07-06",
     "price": 93.4
@@ -11,7 +11,7 @@
     "date": "2026-10-29",
     "price": 116.5
   },
-  "wave_summary": "波段由 93.40 上升至 116.50，目前收盤 93.60。",
+  "wave_summary": "波段由 93.40 上升至 116.50，目前收盤 95.60。",
   "grid_defense_lines": {
     "level_382": "107.68 元",
     "level_500": "104.95 元",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 59.8,
+  "xgb_up_probability": 48.3,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-10T05:18:33.868130+00:00"
+  "generated_at": "2026-12-10T10:11:35.005636+00:00"
 }

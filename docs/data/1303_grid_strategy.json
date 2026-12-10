@@ -1,31 +1,31 @@
 {
   "stock": "1303 南亞",
   "stock_id": "1303",
-  "date": "2026-12-09",
-  "current_price": 239.0,
+  "date": "2026-12-10",
+  "current_price": 247.0,
   "wave_start": {
-    "date": "2026-06-17",
-    "price": 126.5
+    "date": "2026-06-18",
+    "price": 139.0
   },
   "wave_peak": {
     "date": "2026-10-14",
     "price": 349.0
   },
-  "wave_summary": "波段由 126.50 上升至 349.00，目前收盤 239.00。",
+  "wave_summary": "波段由 139.00 上升至 349.00，目前收盤 247.00。",
   "grid_defense_lines": {
-    "level_382": "264.00 元",
-    "level_500": "237.75 元",
-    "level_618": "211.50 元"
+    "level_382": "268.78 元",
+    "level_500": "244.00 元",
+    "level_618": "219.22 元"
   },
   "grid_prices": {
-    "level_382_price": 264.0,
-    "level_500_price": 237.75,
-    "level_618_price": 211.5
+    "level_382_price": 268.78,
+    "level_500_price": 244.0,
+    "level_618_price": 219.22
   },
   "hit_level": "level_382",
   "strike_status": "進入 38.2% 第一防線",
-  "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 51.6,
+  "ai_execution_order": "已進入防線且量化機率偏多，只能分批、小部位承接並設定停損。",
+  "xgb_up_probability": 61.7,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-10T05:18:33.852752+00:00"
+  "generated_at": "2026-12-10T10:11:34.988178+00:00"
 }
