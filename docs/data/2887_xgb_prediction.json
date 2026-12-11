@@ -2,12 +2,12 @@
   "stock_id": "2887",
   "observation_date": "2026-12-10",
   "close": 32.1,
-  "up_probability": 46.5,
-  "down_probability": 53.5,
+  "up_probability": 49.9,
+  "down_probability": 50.1,
   "model_validation": {
     "accuracy_pct": 38.33,
     "balanced_accuracy_pct": 41.77,
-    "log_loss": 0.8253,
+    "log_loss": 0.8184,
     "holdout_days": 60,
     "train_samples": 1131,
     "total_samples": 1191,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-09"
   },
   "model_trained_through": "2026-12-09",
-  "generated_at": "2026-12-10T10:06:23.147295+00:00",
+  "generated_at": "2026-12-11T00:34:09.389245+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 20.9323,
     "2.技術_KD值(D)": 25.4256,
@@ -24,7 +24,7 @@
     "4.技術_近3日動能%": 0.7849,
     "5.籌碼_外資買賣超(張)": 4157.0,
     "6.籌碼_投信買賣超(張)": 1109.0,
-    "7.散戶_融資增減(張)": 0.0,
+    "7.散戶_融資增減(張)": -0.069,
     "8.籌碼_大戶代理分數": 24.87,
     "9.產業_DRAM現貨單日漲跌%": 0.0,
     "10.大戶代理資料可用": 1.0,
