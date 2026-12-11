@@ -1,8 +1,8 @@
 {
   "stock": "2412 中華電",
   "stock_id": "2412",
-  "date": "2026-12-10",
-  "current_price": 169.0,
+  "date": "2026-12-11",
+  "current_price": 168.5,
   "wave_start": {
     "date": "2026-07-14",
     "price": 133.0
@@ -11,7 +11,7 @@
     "date": "2026-12-10",
     "price": 169.0
   },
-  "wave_summary": "波段由 133.00 上升至 169.00，目前收盤 169.00。",
+  "wave_summary": "波段由 133.00 上升至 169.00，目前收盤 168.50。",
   "grid_defense_lines": {
     "level_382": "155.25 元",
     "level_500": "151.00 元",
@@ -25,7 +25,7 @@
   "hit_level": "none",
   "strike_status": "尚未抵達回吐防線",
   "ai_execution_order": "價格尚未回吐至防線，維持觀望，禁止因短線上漲追價。",
-  "xgb_up_probability": 49.4,
+  "xgb_up_probability": 46.9,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-11T00:38:28.533667+00:00"
+  "generated_at": "2026-12-11T07:21:23.050400+00:00"
 }

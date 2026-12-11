@@ -1,12 +1,12 @@
 {
   "stock_id": "6669",
   "stock": "6669 緯穎",
-  "observation_date": "2026-12-10",
-  "close": 1480.0,
+  "observation_date": "2026-12-11",
+  "close": 1400.0,
   "foreign_z": -0.423,
   "total_institutional_z": -0.24,
-  "news_sentiment_score": 0.7,
+  "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-11T00:39:55.589228+00:00"
+  "generated_at": "2026-12-11T07:22:48.082031+00:00"
 }
