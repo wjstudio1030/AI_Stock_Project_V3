@@ -3,10 +3,10 @@
   "stock": "2382 廣達",
   "observation_date": "2026-12-11",
   "close": 261.5,
-  "foreign_z": 0.474,
-  "total_institutional_z": 0.168,
-  "news_sentiment_score": 0.2,
+  "foreign_z": 0.356,
+  "total_institutional_z": 0.525,
+  "news_sentiment_score": 0.3,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-11T07:22:48.060660+00:00"
+  "generated_at": "2026-12-11T11:23:23.896879+00:00"
 }

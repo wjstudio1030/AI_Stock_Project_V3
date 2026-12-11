@@ -3,12 +3,12 @@
   "stock": "2454 聯發科",
   "observation_date": "2026-12-11",
   "close": 3485.0,
-  "foreign_z": 1.333,
-  "total_institutional_z": 1.257,
+  "foreign_z": -0.182,
+  "total_institutional_z": -0.654,
   "news_sentiment_score": -1.0,
   "triggered": true,
   "alerts": [
     "新聞情緒偏極端負面（-1.00）"
   ],
-  "generated_at": "2026-12-11T07:22:45.733089+00:00"
+  "generated_at": "2026-12-11T11:23:16.217036+00:00"
 }

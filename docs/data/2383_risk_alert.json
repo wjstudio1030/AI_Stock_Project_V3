@@ -3,12 +3,10 @@
   "stock": "2383 台光電",
   "observation_date": "2026-12-11",
   "close": 3590.0,
-  "foreign_z": -0.517,
-  "total_institutional_z": -0.615,
-  "news_sentiment_score": -1.0,
-  "triggered": true,
-  "alerts": [
-    "新聞情緒偏極端負面（-1.00）"
-  ],
-  "generated_at": "2026-12-11T07:22:46.908979+00:00"
+  "foreign_z": 0.998,
+  "total_institutional_z": 0.78,
+  "news_sentiment_score": -0.3,
+  "triggered": false,
+  "alerts": [],
+  "generated_at": "2026-12-11T11:23:17.378675+00:00"
 }

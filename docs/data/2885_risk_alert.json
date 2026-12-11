@@ -3,10 +3,10 @@
   "stock": "2885 元大金",
   "observation_date": "2026-12-11",
   "close": 59.4,
-  "foreign_z": -0.154,
-  "total_institutional_z": -0.14,
-  "news_sentiment_score": 0.2,
+  "foreign_z": -0.612,
+  "total_institutional_z": -0.438,
+  "news_sentiment_score": 0.8,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-11T07:22:48.074617+00:00"
+  "generated_at": "2026-12-11T11:23:24.457092+00:00"
 }

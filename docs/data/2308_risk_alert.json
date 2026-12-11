@@ -3,12 +3,12 @@
   "stock": "2308 台達電",
   "observation_date": "2026-12-11",
   "close": 955.0,
-  "foreign_z": 0.587,
-  "total_institutional_z": 0.122,
+  "foreign_z": 0.217,
+  "total_institutional_z": -0.583,
   "news_sentiment_score": -1.0,
   "triggered": true,
   "alerts": [
     "新聞情緒偏極端負面（-1.00）"
   ],
-  "generated_at": "2026-12-11T07:22:46.314202+00:00"
+  "generated_at": "2026-12-11T11:23:16.761740+00:00"
 }

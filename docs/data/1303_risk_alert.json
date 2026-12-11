@@ -3,10 +3,10 @@
   "stock": "1303 南亞",
   "observation_date": "2026-12-11",
   "close": 222.5,
-  "foreign_z": 0.272,
-  "total_institutional_z": -0.053,
-  "news_sentiment_score": 0.2,
+  "foreign_z": -0.377,
+  "total_institutional_z": -1.081,
+  "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-11T07:22:46.884299+00:00"
+  "generated_at": "2026-12-11T11:23:17.340971+00:00"
 }
