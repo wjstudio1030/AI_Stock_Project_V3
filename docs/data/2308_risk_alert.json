@@ -4,11 +4,11 @@
   "observation_date": "2026-12-15",
   "close": 919.0,
   "foreign_z": 1.017,
-  "total_institutional_z": 0.292,
+  "total_institutional_z": 0.295,
   "news_sentiment_score": -1.0,
   "triggered": true,
   "alerts": [
     "新聞情緒偏極端負面（-1.00）"
   ],
-  "generated_at": "2026-12-15T11:44:21.390372+00:00"
+  "generated_at": "2026-12-15T16:00:20.352600+00:00"
 }
