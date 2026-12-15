@@ -1,8 +1,8 @@
 {
   "stock": "2885 元大金",
   "stock_id": "2885",
-  "date": "2026-12-14",
-  "current_price": 58.0,
+  "date": "2026-12-15",
+  "current_price": 55.0,
   "wave_start": {
     "date": "2026-07-21",
     "price": 61.3
@@ -11,7 +11,7 @@
     "date": "2026-10-29",
     "price": 73.4
   },
-  "wave_summary": "波段由 61.30 上升至 73.40，目前收盤 58.00。",
+  "wave_summary": "波段由 61.30 上升至 73.40，目前收盤 55.00。",
   "grid_defense_lines": {
     "level_382": "68.78 元",
     "level_500": "67.35 元",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "已進入防線且量化機率偏多，只能分批、小部位承接並設定停損。",
-  "xgb_up_probability": 60.2,
+  "xgb_up_probability": 69.0,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-15T04:05:11.223506+00:00"
+  "generated_at": "2026-12-15T11:43:09.984898+00:00"
 }

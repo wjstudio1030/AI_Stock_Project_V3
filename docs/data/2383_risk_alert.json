@@ -1,12 +1,12 @@
 {
   "stock_id": "2383",
   "stock": "2383 台光電",
-  "observation_date": "2026-12-14",
-  "close": 3660.0,
-  "foreign_z": 1.163,
-  "total_institutional_z": 1.33,
-  "news_sentiment_score": -0.2,
+  "observation_date": "2026-12-15",
+  "close": 3550.0,
+  "foreign_z": 0.491,
+  "total_institutional_z": 0.232,
+  "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-15T04:06:29.543273+00:00"
+  "generated_at": "2026-12-15T11:44:22.621316+00:00"
 }
