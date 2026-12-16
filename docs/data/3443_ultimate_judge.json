@@ -1,11 +1,11 @@
 {
   "stock_id": "3443",
   "observation_date": "2026-12-16",
-  "ultimate_up_probability": 66.1,
-  "ultimate_down_probability": 33.9,
-  "adjustment_logic": "XGBoost 基準 63.1%；新聞調整 +5.0%；網格調整 -2.0%；風險警報調整 +0.0%",
+  "ultimate_up_probability": 68.3,
+  "ultimate_down_probability": 31.7,
+  "adjustment_logic": "XGBoost 基準 65.3%；新聞調整 +5.0%；網格調整 -2.0%；風險警報調整 +0.0%",
   "components": {
-    "xgb_base_probability": 63.1,
+    "xgb_base_probability": 65.3,
     "news_sentiment_score": 1.0,
     "news_adjustment": 5.0,
     "grid_hit_level": "none",
@@ -14,5 +14,5 @@
     "risk_cap_applied": false
   },
   "calculation_method": "deterministic_weighted_fusion_v1",
-  "generated_at": "2026-12-16T09:48:00.026600+00:00"
+  "generated_at": "2026-12-16T18:23:45.414125+00:00"
 }
