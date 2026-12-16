@@ -1,31 +1,31 @@
 {
   "stock": "2887 台新新光金",
   "stock_id": "2887",
-  "date": "2026-12-15",
-  "current_price": 29.25,
+  "date": "2026-12-16",
+  "current_price": 29.35,
   "wave_start": {
-    "date": "2026-06-24",
-    "price": 31.6
+    "date": "2026-06-25",
+    "price": 31.85
   },
   "wave_peak": {
     "date": "2026-09-16",
     "price": 44.4
   },
-  "wave_summary": "波段由 31.60 上升至 44.40，目前收盤 29.25。",
+  "wave_summary": "波段由 31.85 上升至 44.40，目前收盤 29.35。",
   "grid_defense_lines": {
-    "level_382": "39.51 元",
-    "level_500": "38.00 元",
-    "level_618": "36.49 元"
+    "level_382": "39.61 元",
+    "level_500": "38.12 元",
+    "level_618": "36.64 元"
   },
   "grid_prices": {
-    "level_382_price": 39.51,
-    "level_500_price": 38.0,
-    "level_618_price": 36.49
+    "level_382_price": 39.61,
+    "level_500_price": 38.12,
+    "level_618_price": 36.64
   },
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 38.1,
+  "xgb_up_probability": 57.4,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-16T03:11:53.253959+00:00"
+  "generated_at": "2026-12-16T07:13:27.566441+00:00"
 }

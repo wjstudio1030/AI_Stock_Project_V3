@@ -1,12 +1,12 @@
 {
   "stock_id": "3017",
   "stock": "3017 奇鋐",
-  "observation_date": "2026-12-15",
-  "close": 2205.0,
+  "observation_date": "2026-12-16",
+  "close": 2360.0,
   "foreign_z": 1.58,
   "total_institutional_z": -0.262,
   "news_sentiment_score": 0.5,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-16T03:13:06.210999+00:00"
+  "generated_at": "2026-12-16T07:14:44.870906+00:00"
 }
