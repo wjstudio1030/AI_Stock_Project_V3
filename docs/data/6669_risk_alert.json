@@ -3,10 +3,10 @@
   "stock": "6669 緯穎",
   "observation_date": "2026-12-16",
   "close": 1505.0,
-  "foreign_z": 0.01,
-  "total_institutional_z": 0.753,
-  "news_sentiment_score": 1.0,
+  "foreign_z": -2.114,
+  "total_institutional_z": 0.495,
+  "news_sentiment_score": 0.8,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-16T07:14:44.897624+00:00"
+  "generated_at": "2026-12-16T09:47:59.916264+00:00"
 }

@@ -3,10 +3,10 @@
   "stock": "2881 富邦金",
   "observation_date": "2026-12-16",
   "close": 122.5,
-  "foreign_z": -0.126,
-  "total_institutional_z": -0.082,
+  "foreign_z": 0.056,
+  "total_institutional_z": 1.698,
   "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-16T07:14:44.021770+00:00"
+  "generated_at": "2026-12-16T09:47:59.195576+00:00"
 }

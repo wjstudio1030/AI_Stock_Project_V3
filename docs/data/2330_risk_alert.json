@@ -1,12 +1,12 @@
 {
   "stock_id": "2330",
   "stock": "2330 台積電",
-  "observation_date": "2026-12-15",
-  "close": 2000.0,
-  "foreign_z": -0.282,
-  "total_institutional_z": -0.576,
-  "news_sentiment_score": 0.2,
+  "observation_date": "2026-12-16",
+  "close": 2020.0,
+  "foreign_z": 0.424,
+  "total_institutional_z": 0.615,
+  "news_sentiment_score": 0.5,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-16T07:14:43.962995+00:00"
+  "generated_at": "2026-12-16T09:47:59.149098+00:00"
 }
