@@ -1,7 +1,7 @@
 {
   "stock": "2891 中信金",
   "stock_id": "2891",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "current_price": 54.6,
   "wave_start": {
     "date": "2026-07-20",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 37.6,
+  "xgb_up_probability": 36.5,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-17T02:06:16.451171+00:00"
+  "generated_at": "2026-12-17T14:41:24.379856+00:00"
 }

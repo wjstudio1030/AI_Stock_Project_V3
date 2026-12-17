@@ -1,12 +1,12 @@
 {
   "stock_id": "2882",
   "stock": "2882 國泰金",
-  "observation_date": "2026-12-16",
-  "close": 90.8,
-  "foreign_z": -0.626,
-  "total_institutional_z": -0.546,
+  "observation_date": "2026-12-17",
+  "close": 94.5,
+  "foreign_z": 0.007,
+  "total_institutional_z": 0.416,
   "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-17T02:07:35.633778+00:00"
+  "generated_at": "2026-12-17T14:42:41.213140+00:00"
 }
