@@ -1,99 +1,99 @@
 {
   "stock_id": "6669",
-  "overall_sentiment_score": 0.23,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.8,
+  "market_vibe_summary": "整體市場對緯穎的情緒偏向正面，法人持續買超，且獲利預期上升，顯示市場對其未來表現持樂觀態度。",
   "article_analysis": [
     {
       "id": 1,
       "title": "6669 緯穎- 金母連2天回頭加持- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "該標題暗示金母的支持，對股價有正面影響。"
     },
     {
       "id": 2,
       "title": "三大法人買賣超 – 外資買超(2454)聯發科、(3661)世芯-KY，投信買超(6669)緯穎、(3443)創意，法人合計買超129.5億元 - 永豐金證券",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.9,
+      "ai_comment": "法人買超顯示市場對緯穎的信心，對股價有利。"
     },
     {
       "id": 3,
       "title": "3036 文曄- 【00992A】12/17 操作日報｜經理人重手加碼緯穎，新建倉文曄- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "經理人加碼顯示對緯穎的信心，對股價有正面影響。"
     },
     {
       "id": 4,
       "title": "【00992A】12/17 操作日報｜經理人重手加碼緯穎，新建倉文曄 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "重手加碼再次強調市場對緯穎的樂觀情緒。"
     },
     {
       "id": 5,
       "title": "【即時新聞】緯穎(6669)最新獲利上看224元，投信卡位還能追？ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.9,
+      "ai_comment": "獲利預期上升，顯示市場對未來表現的樂觀。"
     },
     {
       "id": 6,
       "title": "6669 緯穎 - 漲不停ya - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "該標題表達了股價上漲的趨勢，對市場情緒有正面影響。"
     },
     {
       "id": 7,
       "title": "大摩砍緯穎目標價515元仍喊買！金像電2028年EPS估飆93.41元亞馬遜新晶片效能暴增至10倍 - FTNN 新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "雖然目標價被下調，但仍維持買入評級，顯示對未來的信心。"
     },
     {
       "id": 8,
       "title": "瑤池金母不愛緯創了？00981A兩天砍掉86％持股反手加碼緯穎逾11億 - 基金 - 中時新聞網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "雖然有負面資訊，但反手加碼顯示對緯穎的信心，整體情緒偏正面。"
     },
     {
       "id": 9,
       "title": "瑤池金母不愛緯創了？00981A兩天砍掉86％持股反手加碼緯穎逾11億 - 基金 - 旺得富理財網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "同上，反手加碼顯示市場對緯穎的信心。"
     },
     {
       "id": 10,
       "title": "法人按讚 金像電、緯穎權證夯 - 中時新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "法人對緯穎的支持顯示市場情緒正面。"
     },
     {
       "id": 11,
       "title": "鴻海、廣達、緯穎、技嘉、英業達5大伺服器股獲利比一比 法人看好這2檔 - Yahoo新聞",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "法人看好緯穎，顯示市場對其未來表現的信心。"
     },
     {
       "id": 12,
       "title": "鴻海、廣達、緯穎、技嘉、英業達5大伺服器股獲利比一比 法人看好這2檔 - 三立新聞",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "同上，法人看好緯穎的表現。"
     },
     {
       "id": 13,
       "title": "鴻海、廣達、緯穎目標價誰最猛？5大AI伺服器股法人「只買這2檔」 冠軍明年EPS估飆224元 - FTNN 新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.9,
+      "ai_comment": "高EPS預期顯示市場對緯穎的樂觀情緒。"
     },
     {
       "id": 14,
       "title": "1表看》鴻海、廣達、緯穎、技嘉…5大伺服器股明年獲利誰最猛？法人5選2揭「大者恆大」趨勢 - 上市櫃 - 旺得富理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "法人選擇緯穎顯示其在市場中的競爭力。"
     },
     {
       "id": 15,
       "title": "全民權證／緯穎 挑價內外20％ - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "雖然提到挑價，但整體情緒仍偏向正面。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-17T14:41:23.754024+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-17T19:21:01.788485+00:00"
 }
