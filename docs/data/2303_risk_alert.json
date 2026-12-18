@@ -1,12 +1,12 @@
 {
   "stock_id": "2303",
   "stock": "2303 聯電",
-  "observation_date": "2026-12-17",
-  "close": 86.1,
-  "foreign_z": 0.261,
-  "total_institutional_z": 0.321,
-  "news_sentiment_score": 0.6,
+  "observation_date": "2026-12-18",
+  "close": 86.0,
+  "foreign_z": -0.86,
+  "total_institutional_z": 0.219,
+  "news_sentiment_score": 0.5,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-18T01:13:08.087984+00:00"
+  "generated_at": "2026-12-18T14:26:45.830333+00:00"
 }

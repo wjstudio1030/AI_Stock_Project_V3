@@ -1,12 +1,12 @@
 {
   "stock_id": "2412",
   "stock": "2412 中華電",
-  "observation_date": "2026-12-17",
-  "close": 171.0,
-  "foreign_z": -0.022,
-  "total_institutional_z": -0.711,
-  "news_sentiment_score": 0.7,
+  "observation_date": "2026-12-18",
+  "close": 172.5,
+  "foreign_z": 0.087,
+  "total_institutional_z": -0.551,
+  "news_sentiment_score": 0.5,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-18T01:13:08.081479+00:00"
+  "generated_at": "2026-12-18T14:26:45.819760+00:00"
 }

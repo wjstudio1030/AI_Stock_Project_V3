@@ -1,12 +1,14 @@
 {
   "stock_id": "2382",
   "stock": "2382 廣達",
-  "observation_date": "2026-12-17",
-  "close": 270.5,
-  "foreign_z": 0.097,
-  "total_institutional_z": 0.431,
+  "observation_date": "2026-12-18",
+  "close": 281.0,
+  "foreign_z": -4.407,
+  "total_institutional_z": 1.23,
   "news_sentiment_score": 0.7,
-  "triggered": false,
-  "alerts": [],
-  "generated_at": "2026-12-18T01:13:08.105784+00:00"
+  "triggered": true,
+  "alerts": [
+    "外資賣超達自身近60日極端值（z=-4.41）"
+  ],
+  "generated_at": "2026-12-18T14:26:45.858286+00:00"
 }
