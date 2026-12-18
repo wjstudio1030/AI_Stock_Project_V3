@@ -1,8 +1,8 @@
 {
   "stock_id": "6669",
-  "accuracy_pct": 50.0,
-  "balanced_accuracy_pct": 54.17,
-  "log_loss": 0.7509,
+  "accuracy_pct": 48.33,
+  "balanced_accuracy_pct": 52.08,
+  "log_loss": 0.7508,
   "holdout_days": 60,
   "train_samples": 1132,
   "total_samples": 1192,

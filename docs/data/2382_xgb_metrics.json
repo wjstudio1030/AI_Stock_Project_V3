@@ -2,7 +2,7 @@
   "stock_id": "2382",
   "accuracy_pct": 53.33,
   "balanced_accuracy_pct": 58.37,
-  "log_loss": 0.6973,
+  "log_loss": 0.6958,
   "holdout_days": 60,
   "train_samples": 1132,
   "total_samples": 1192,

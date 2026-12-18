@@ -1,8 +1,8 @@
 {
   "stock_id": "3443",
-  "accuracy_pct": 56.67,
-  "balanced_accuracy_pct": 57.81,
-  "log_loss": 0.6914,
+  "accuracy_pct": 58.33,
+  "balanced_accuracy_pct": 59.38,
+  "log_loss": 0.6953,
   "holdout_days": 60,
   "train_samples": 1132,
   "total_samples": 1192,

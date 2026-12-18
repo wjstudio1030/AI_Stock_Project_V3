@@ -2,12 +2,12 @@
   "stock_id": "3711",
   "observation_date": "2026-12-17",
   "close": 534.0,
-  "up_probability": 47.3,
-  "down_probability": 52.7,
+  "up_probability": 47.4,
+  "down_probability": 52.6,
   "model_validation": {
     "accuracy_pct": 48.33,
     "balanced_accuracy_pct": 47.66,
-    "log_loss": 0.7512,
+    "log_loss": 0.7529,
     "holdout_days": 60,
     "train_samples": 1132,
     "total_samples": 1192,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-16"
   },
   "model_trained_through": "2026-12-16",
-  "generated_at": "2026-12-17T19:14:59.762380+00:00",
+  "generated_at": "2026-12-18T01:07:29.530506+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 38.1544,
     "2.技術_KD值(D)": 29.2155,
