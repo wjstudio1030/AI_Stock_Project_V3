@@ -1,99 +1,99 @@
 {
   "stock_id": "2303",
-  "overall_sentiment_score": 0.13,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.5,
+  "market_vibe_summary": "市場對聯電的短期前景持中性態度，雖然有些正面消息，但也伴隨著市場的不確定性和波動性。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "2303 聯電 - 週線大漲1622 點，下週緊盯這「三條多空生死線」 - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 2025 12 18收盤價 50.3 - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題僅提供收盤價資訊，無法判斷情緒。"
     },
     {
       "id": 2,
-      "title": "2303 聯電 - 美伊戰爭，油價大漲，美國國債40兆美元，美國11月cpi 3... - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 週線大漲1622 點，下週緊盯這「三條多空生死線」 - 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "提到週線大漲，顯示出市場對聯電的短期看漲情緒。"
     },
     {
       "id": 3,
-      "title": "2303 聯電 - 禮拜五衝高回落、晚上又有美股四巫日！週末固定做的3個減壓動作- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 美伊戰爭，油價大漲，美國國債40兆美元，美國11月cpi 3... - 股市爆料同學會 - CMoney",
+      "score": -1,
+      "ai_comment": "此標題涉及地緣政治和經濟不確定性，可能對市場情緒造成負面影響。"
     },
     {
       "id": 4,
-      "title": "2303 聯電 - 漲、跌都會被罵爛- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 禮拜五衝高回落、晚上又有美股四巫日！週末固定做的3個減壓動作- 股市爆料同學會 - CMoney",
+      "score": -1,
+      "ai_comment": "提到股市波動和回落，顯示出市場情緒的不穩定。"
     },
     {
       "id": 5,
-      "title": "2303 聯電 - 6770力積電｜跳空衝高遇壓、回吐前兩日部分漲幅- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "聯電（2303）75.3反彈碰月線－熱門話題｜股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "反彈的消息顯示出市場對聯電的支持，情緒偏向正面。"
     },
     {
       "id": 6,
-      "title": "【即時新聞】聯電受惠美股半導體族群反攻，ADR勁揚逾7%帶動盤中股價走揚！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "聯電（2303）1389億擴產並取得IP－熱門話題｜股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "擴產和取得IP的消息對基本面有利，情緒正面。"
     },
     {
       "id": 7,
-      "title": "聯電(2303)砸近1389億元擴產，利用率撐得起新增折舊嗎？-柏宇 KD 獲利模式 - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 漲、跌都會被罵爛- 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題反映出市場的兩極化情緒，無法明確判斷。"
     },
     {
       "id": 8,
-      "title": "2303 聯電 - 聚和未來一定是3倍券🚀💰🥰 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 6770力積電｜跳空衝高遇壓、回吐前兩日部分漲幅- 股市爆料同學會 - CMoney",
+      "score": -1,
+      "ai_comment": "提到回吐漲幅，顯示出市場情緒的負面影響。"
     },
     {
       "id": 9,
-      "title": "聯電（2303）2027 年均價估增 10%，轉單與 94% 產能利用率怎麼看？ - 口袋證券",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - 大盤當沖比居高不下- 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題僅提供市場交易行為資訊，無法判斷情緒。"
     },
     {
       "id": 10,
-      "title": "【即時新聞】永豐金證券公布馬年百大熱門股，聯電(2303)榮登第3名展現高人氣！ - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "【即時新聞】聯電受惠美股半導體族群反攻，ADR勁揚逾7%帶動盤中股價走揚！ - CMoney投資網誌",
+      "score": 1,
+      "ai_comment": "受惠於美股反攻的消息對聯電的短期情緒有正面影響。"
     },
     {
       "id": 11,
       "title": "聯電不只吃成熟製程！矽光子、FOPLP商機齊發 法人估2027年EPS最高7.93元 - FTNN 新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "未來EPS預估上升的消息對基本面有利，情緒正面。"
     },
     {
       "id": 12,
       "title": "晶圓代工／聯電看好明年報價世界先進量產先扛新廠成本| 優分析 - LINE TODAY",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "對明年報價的看好顯示出市場的正面預期。"
     },
     {
       "id": 13,
       "title": "聯電、世界、力積電...成熟製程3雄誰最有競爭優勢？3家投顧3理由撿它有「光」看漲93％ - 上市櫃 - 旺得富理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "對聯電競爭優勢的看法顯示出市場的正面情緒。"
     },
     {
       "id": 14,
-      "title": "2303 聯電 - To Me, 台股50000點❗️❗️❗️ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "晶圓代工／聯電看好明年報價 世界先進量產先扛新廠成本 - 優分析 UAnalyze",
+      "score": 1,
+      "ai_comment": "再次強調對報價的看好，情緒正面。"
     },
     {
       "id": 15,
-      "title": "董事會：聯電(2303)通過資本預算案1389.26億元，供產能建置需求 - 富聯網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2303 聯電 - To Me, 台股50000點❗️❗️❗️ - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題表達個人看法，無法明確判斷情緒。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-18T19:17:16.412276+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-19T01:02:56.478647+00:00"
 }

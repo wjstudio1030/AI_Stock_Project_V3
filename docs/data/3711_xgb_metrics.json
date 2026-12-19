@@ -1,8 +1,8 @@
 {
   "stock_id": "3711",
-  "accuracy_pct": 51.67,
-  "balanced_accuracy_pct": 51.67,
-  "log_loss": 0.7429,
+  "accuracy_pct": 48.33,
+  "balanced_accuracy_pct": 48.33,
+  "log_loss": 0.7467,
   "holdout_days": 60,
   "train_samples": 1133,
   "total_samples": 1193,

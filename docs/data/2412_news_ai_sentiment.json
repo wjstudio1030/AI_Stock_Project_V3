@@ -1,99 +1,99 @@
 {
   "stock_id": "2412",
-  "overall_sentiment_score": 0.13,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 1.0,
+  "market_vibe_summary": "整體市場對中華電的情緒偏向正面，尤其是AI應用及合作項目的推進，顯示出未來成長潛力。",
   "article_analysis": [
     {
       "id": 1,
       "title": "2412 中華電- 大大寬頻每股53.17元掛牌上市要成為AI 應用的最後一哩路- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "此新聞強調中華電在AI應用上的重要性，對未來發展持正面看法。"
     },
     {
       "id": 2,
       "title": "中華電目標價看多少？ - CMoney",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "此標題未明確表達情緒，可能包含市場對中華電未來表現的不同預期。"
     },
     {
       "id": 3,
       "title": "2412 中華電- 蘆洲第2座運動中心落成啟用試營運免費- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "此新聞對中華電的影響較小，主要是地方性活動，情緒中性。"
     },
     {
       "id": 4,
       "title": "中華電攜北榮成立AI研創中心，推動醫療AI應用落地 - 台視全球資訊網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "此新聞顯示中華電在醫療AI領域的積極布局，對未來成長潛力持正面看法。"
     },
     {
       "id": 5,
       "title": "智慧醫療再升級！中華電信與北榮合作打造「全人健康 AI 研創中心」 - 經濟日報",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "強調中華電在智慧醫療領域的創新合作，對未來發展持正面看法。"
     },
     {
       "id": 6,
       "title": "2080元台積電竟比172元中華電便宜？億元教授示警「它已不是防禦股」：小心賺了股息、賠掉2成價差 - 今周刊",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -1,
+      "ai_comment": "此新聞對中華電的評價偏負面，提醒投資者需謹慎，可能影響市場信心。"
     },
     {
       "id": 7,
       "title": "2412 中華電- 童子賢警告「十年內」沒普及AI，就是二流國家- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "此標題帶有警告意味，對中華電的影響不明確，情緒中性。"
     },
     {
       "id": 8,
       "title": "《中華電》三大法人買超 1,148 張，AI 盤中同步發出起漲訊號 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "法人買超顯示市場對中華電的信心，情緒偏正面。"
     },
     {
       "id": 9,
       "title": "【即時新聞】中華電策略投資大大寬頻展現綜效，擴展AI算力與雲端業務！ - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "強調中華電的策略投資及業務擴展，對未來成長持正面看法。"
     },
     {
       "id": 10,
       "title": "【即時新聞】中華電策略投資大大寬頻展現綜效，擴展AI算力與雲端業務！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "重複前一則新聞，情緒持正面。"
     },
     {
       "id": 11,
-      "title": "【即時新聞】台股賣壓重挫之際！中華電發揮避險優勢逆勢上漲2%創下172.5元天價 - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《中華電》12/16 誰在大買？【美林】買超 2,492 張居冠 - CMoney",
+      "score": 1,
+      "ai_comment": "法人買超顯示市場對中華電的信心，情緒偏正面。"
     },
     {
       "id": 12,
-      "title": "2412 中華電- 2026數位韌性論壇》交通部科技及資訊司長呂文玉：讓交通變聰明提升國家競爭力- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "【即時新聞】台股賣壓重挫之際！中華電發揮避險優勢逆勢上漲2%創下172.5元天價 - CMoney投資網誌",
+      "score": 1,
+      "ai_comment": "中華電在市場賣壓中逆勢上漲，顯示其避險特性，情緒偏正面。"
     },
     {
       "id": 13,
-      "title": "2412 中華電- 2026數位韌性論壇》政院政委季連成：擬妥韌性劇本防中由演轉戰- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2412 中華電- 2026數位韌性論壇》交通部科技及資訊司長呂文玉：讓交通變聰明提升國家競爭力- 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "此新聞對中華電的影響較小，主要是論壇活動，情緒中性。"
     },
     {
       "id": 14,
-      "title": "《中華電》三大法人買超 8,035 張，AI 盤中同步發出起漲訊號 - CMoney",
+      "title": "2412 中華電- 2026數位韌性論壇》政院政委季連成：擬妥韌性劇本防中由演轉戰- 股市爆料同學會 - CMoney",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "此新聞對中華電的影響較小，主要是論壇活動，情緒中性。"
     },
     {
       "id": 15,
-      "title": "【即時新聞】中華電深耕OTT市場佈局國際，投資影視作品揚威海外獲金馬肯定！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《中華電》三大法人買超 8,035 張，AI 盤中同步發出起漲訊號 - CMoney",
+      "score": 1,
+      "ai_comment": "法人買超顯示市場對中華電的信心，情緒偏正面。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-18T19:16:56.357245+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-19T01:02:43.215797+00:00"
 }
