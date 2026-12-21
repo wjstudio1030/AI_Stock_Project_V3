@@ -1,13 +1,13 @@
 {
   "stock_id": "2308",
   "accuracy_pct": 46.67,
-  "balanced_accuracy_pct": 49.77,
-  "log_loss": 0.7454,
+  "balanced_accuracy_pct": 50.23,
+  "log_loss": 0.7363,
   "holdout_days": 60,
-  "train_samples": 1181,
-  "total_samples": 1241,
-  "train_through": "2026-09-18",
-  "holdout_start": "2026-09-21",
-  "holdout_end": "2026-12-17",
+  "train_samples": 1180,
+  "total_samples": 1240,
+  "train_through": "2026-09-21",
+  "holdout_start": "2026-09-22",
+  "holdout_end": "2026-12-18",
   "model_path": "/home/runner/work/AI_Stock_Project_V3/AI_Stock_Project_V3/data_db/models/xgb_2308.pkl"
 }

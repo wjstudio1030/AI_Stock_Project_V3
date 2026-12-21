@@ -1,31 +1,31 @@
 {
   "stock": "6669 緯穎",
   "stock_id": "6669",
-  "date": "2026-12-18",
-  "current_price": 1600.0,
+  "date": "2026-12-21",
+  "current_price": 1675.0,
   "wave_start": {
-    "date": "2026-06-29",
-    "price": 4580.0
+    "date": "2026-07-17",
+    "price": 4620.0
   },
   "wave_peak": {
     "date": "2026-09-01",
     "price": 7800.0
   },
-  "wave_summary": "波段由 4580.00 上升至 7800.00，目前收盤 1600.00。",
+  "wave_summary": "波段由 4620.00 上升至 7800.00，目前收盤 1675.00。",
   "grid_defense_lines": {
-    "level_382": "6569.96 元",
-    "level_500": "6190.00 元",
-    "level_618": "5810.04 元"
+    "level_382": "6585.24 元",
+    "level_500": "6210.00 元",
+    "level_618": "5834.76 元"
   },
   "grid_prices": {
-    "level_382_price": 6569.96,
-    "level_500_price": 6190.0,
-    "level_618_price": 5810.04
+    "level_382_price": 6585.24,
+    "level_500_price": 6210.0,
+    "level_618_price": 5834.76
   },
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
-  "ai_execution_order": "已進入防線且量化機率偏多，只能分批、小部位承接並設定停損。",
-  "xgb_up_probability": 65.2,
+  "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
+  "xgb_up_probability": 53.7,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-19T01:04:18.896317+00:00"
+  "generated_at": "2026-12-21T17:13:18.514701+00:00"
 }
