@@ -1,99 +1,99 @@
 {
   "stock_id": "1303",
-  "overall_sentiment_score": 0.7,
-  "market_vibe_summary": "整體市場對南亞的情緒偏向正面，受到外資買盤及法人看好未來EPS成長的影響，短期內有助於股價表現。",
+  "overall_sentiment_score": 0.17,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "1303 南亞 - 被ETF 錯殺的股票- 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "此標題暗示南亞可能受到市場誤解，情緒偏向負面，但未必影響基本面。"
+      "title": "啟動AI大布局塑膠股翻身 喊買南亞這個價 - Yahoo新聞",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
-      "title": "啟動AI大布局塑膠股翻身 喊買南亞這個價 - Yahoo新聞",
-      "score": 0.8,
-      "ai_comment": "此標題表達對南亞的強烈買入建議，情緒正面，顯示市場對其未來表現的信心。"
+      "title": "南亞AI訂單要爆發了？CCL新增30萬張產能 法人估明年EPS飆28.88元「目標價曝光」 - FTNN 新聞網",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
-      "title": "南亞AI訂單要爆發了？CCL新增30萬張產能 法人估明年EPS飆28.88元「目標價曝光」 - FTNN 新聞網",
-      "score": 0.9,
-      "ai_comment": "標題提到法人對EPS的高預期，顯示出強烈的正面情緒，預示未來成長潛力。"
+      "title": "法人喊價250元、看好明年EPS年增近9成！南亞兩大ASIC客戶出貨放量添動能投信卻大賣約57.6億元 - FTNN 新聞網",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
-      "title": "法人喊價250元、看好明年EPS年增近9成！南亞兩大ASIC客戶出貨放量添動能投信卻大賣約57.6億元 - FTNN 新聞網",
-      "score": 0.5,
-      "ai_comment": "雖然法人看好未來表現，但投信大賣可能影響短期情緒，整體仍偏向正面。"
+      "title": "1303 南亞 - 🥰週二台玻啟碁合勤控南亞新漢神達所羅門國巨華經資通大銀仁寶- 股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
-      "title": "1303 南亞 - 🥰週二台玻啟碁合勤控南亞新漢神達所羅門國巨華經資通大銀仁寶- 股市爆料同學會 - CMoney",
-      "score": 0.4,
-      "ai_comment": "標題中提到的其他公司可能影響南亞的市場情緒，整體情緒偏中性。"
+      "title": "【即時新聞】南亞名列台股成交值前20大，受惠資金回流權值股，帶動股價表現強勢 - CMoney投資網誌",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
-      "title": "【即時新聞】南亞名列台股成交值前20大，受惠資金回流權值股，帶動股價表現強勢 - CMoney投資網誌",
-      "score": 0.7,
-      "ai_comment": "成交值上升顯示市場對南亞的關注度提高，情緒正面。"
+      "title": "南亞（1303）外資買賣方向反覆－熱門話題｜股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
-      "title": "南亞（1303）外資買賣方向反覆－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.2,
-      "ai_comment": "外資買賣方向不明可能造成市場不安，情緒偏中性。"
+      "title": "【即時新聞】台股大漲逾千點南亞上漲助攻！內資啟動年底作帳行情，挑戰4萬3大關 - CMoney投資網誌",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
-      "title": "【即時新聞】台股大漲逾千點南亞上漲助攻！內資啟動年底作帳行情，挑戰4萬3大關 - CMoney投資網誌",
-      "score": 0.9,
-      "ai_comment": "南亞在大盤上漲中表現良好，顯示出強烈的正面情緒。"
+      "title": "【即時新聞】南亞發揮權值股穩盤助攻台股大漲近580點，塑化類股表現強勢居前 - CMoney投資網誌",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
-      "title": "【即時新聞】南亞發揮權值股穩盤助攻台股大漲近580點，塑化類股表現強勢居前 - CMoney投資網誌",
-      "score": 0.8,
-      "ai_comment": "南亞作為權值股的表現強勁，情緒正面。"
+      "title": "1303 南亞 - 本土金控系首評南亞給250｜今日3份研報- 股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
-      "title": "1303 南亞 - 本土金控系首評南亞給250｜今日3份研報- 股市爆料同學會 - CMoney",
-      "score": 0.6,
-      "ai_comment": "金控系的評價提升了市場對南亞的信心，情緒偏正面。"
+      "title": "2大CSP狂加ASIC訂單！南亞大漲6.59%炸4.7萬張 「最新目標價」曝光、EPS上看29元 - Yahoo股市",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
-      "title": "1303 南亞 - 🥰籌碼火熱股；台玻啟碁合勤控南亞新漢神達所羅門國巨華經資- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "籌碼活絡顯示市場對南亞的關注，情緒偏中性。"
+      "title": "1303 南亞 - 被ETF 錯殺的股票- 股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
-      "title": "1303 南亞 - 週一漲停秀一下！ - 股市爆料同學會 - CMoney",
-      "score": 0.9,
-      "ai_comment": "漲停的表現顯示出強烈的市場信心，情緒正面。"
+      "title": "1303 南亞 - 🥰籌碼火熱股；台玻啟碁合勤控南亞新漢神達所羅門國巨華經資- 股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
-      "title": "1303 南亞 - 等待南亞明年1月波段攻漲行情- 股市爆料同學會 - CMoney",
-      "score": 0.4,
-      "ai_comment": "市場對未來的期待情緒偏正面，但仍需觀察。"
+      "title": "1303 南亞 - 週一漲停秀一下！ - 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "1303 南亞 - 概搜外資&amp;投信自6/22~10/12止；股價：145.5~3... - 股市爆料同學會 - CMoney",
-      "score": 0.3,
-      "ai_comment": "資訊較為中性，未能明確影響情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "南亞（1303）250億公司債怎麼看－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.2,
-      "ai_comment": "公司債的討論可能引起市場關注，但情緒偏中性。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-21T17:09:28.694116+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-21T22:15:31.948295+00:00"
 }

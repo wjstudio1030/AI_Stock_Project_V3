@@ -1,99 +1,99 @@
 {
   "stock_id": "2882",
-  "overall_sentiment_score": 1.0,
-  "market_vibe_summary": "近期國泰金面臨資安攻擊事件，但公司成功阻擋攻擊且未造成財損，股價反而上漲，顯示市場對其韌性有信心。",
+  "overall_sentiment_score": 0.1,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "《國泰金》12/21 誰在大買？【統一】買超 5,848 張居冠 - CMoney",
-      "score": 1,
-      "ai_comment": "此新聞顯示市場對國泰金的買盤強勁，對未來股價有正面影響。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "2882 國泰金- 國泰世華網銀與智能助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩- 股市爆料同學會 - CMoney",
-      "score": -1,
-      "ai_comment": "雖然無個資外洩，但資安攻擊的消息仍可能影響市場信心，短期內可能造成負面情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "【即時新聞】國泰世華銀行成功阻擋網銀資安攻擊，國泰金股價逆勢上漲逾2%展現韌性！ - CMoney投資網誌",
-      "score": 1,
-      "ai_comment": "成功阻擋攻擊且股價上漲顯示市場對國泰金的信心，對未來基本面有正面影響。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "2882 國泰金- 銀行 App 又遭駭客攻擊？國泰世華銀回應：營運與資安不受影響- 股市爆料同學會 - CMoney",
-      "score": -1,
-      "ai_comment": "儘管營運不受影響，但持續的攻擊消息可能會影響投資者情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "重訊滅火奏效？國泰世華銀驚傳遭駭 國泰金稱成功阻擋攻擊、股價反漲逾3% - Newtalk新聞",
-      "score": 1,
-      "ai_comment": "重訊有效安撫市場情緒，股價反彈顯示投資者信心回升。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "國泰世華銀驚傳遭駭！存戶收到異常驗證簡訊 國泰金重訊揭影響、股價反漲逾3% - Newtalk新聞",
-      "score": 1,
-      "ai_comment": "雖然有異常簡訊，但重訊表明無財損，股價反彈顯示市場信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "國泰世華爆資安異常！成功阻擋攻擊 國泰金不跌反漲逾2% - LINE TODAY",
-      "score": 1,
-      "ai_comment": "成功阻擋攻擊且股價上漲顯示市場對國泰金的信心，未來基本面看好。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "國泰金盤前發重訊證實國泰世華網銀12月20日遭駭，成功攔截無財損-財經焦點情報站 - CMoney投資網誌",
-      "score": 1,
-      "ai_comment": "重訊內容正面，顯示公司應對能力強，對未來基本面有利。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "駭客闖不進！國泰世華拉下2道鐵閘 國泰金重訊曝零財損零個資外洩卻留3大問號 - 鏡報",
-      "score": 0,
-      "ai_comment": "雖然無財損，但留有疑問可能影響市場情緒，需觀察後續發展。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "駭客闖不進！國泰世華拉下2道鐵閘 國泰金重訊曝零財損零個資外洩卻留3大問號 - 鏡週刊Mirror Media",
-      "score": 0,
-      "ai_comment": "同上，雖然防禦成功，但疑問可能影響市場信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "2026台北金融科技展 大秀 AI 軟實力／國泰金打造科技日常 - CMoney",
-      "score": 1,
-      "ai_comment": "展現公司在科技上的實力，對未來發展有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "〈國泰金經濟調查〉景氣樂觀情緒降溫 逾半民眾估年終獎金領1至3個月｜新聞快訊｜豐雲學堂 - 永豐金證券",
-      "score": -1,
-      "ai_comment": "經濟信心下降可能對國泰金的業務造成影響，需密切關注。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "2882 國泰金- 12月國民經濟信心調查：股市風險偏好下降- 股市爆料同學會 - CMoney",
-      "score": -1,
-      "ai_comment": "風險偏好下降可能影響投資者對國泰金的信心，短期內需謹慎。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "國泰金 獲利動能強勁 - 中時新聞網",
-      "score": 1,
-      "ai_comment": "獲利動能強勁對未來基本面有正面影響，市場預期可能上升。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "國泰金(2882) 今日股價與討論 - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "此標題無明確情緒，僅為市場討論，影響有限。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-21T17:10:02.316665+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-21T22:16:11.625017+00:00"
 }

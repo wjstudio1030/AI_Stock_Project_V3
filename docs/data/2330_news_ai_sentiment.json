@@ -1,99 +1,99 @@
 {
   "stock_id": "2330",
-  "overall_sentiment_score": 0.2,
-  "market_vibe_summary": "市場對台積電的情緒偏向中性，存在一些利空與利多的消息，但整體影響有限。",
+  "overall_sentiment_score": 0.03,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "【即時新聞】台積電(2330)產能上看22萬片，小摩微幅下修CoWoS需求預估！ - CMoney投資網誌",
-      "score": -0.3,
-      "ai_comment": "小摩下修需求預估可能對市場信心造成壓力，雖然產能上升，但需求的減少可能影響未來營收預期。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "2330 台積電 - 美股早盤／費半逆勢下挫、Anthropic首入納指股價摔8% - 股市爆料同學會 - CMoney",
-      "score": -0.2,
-      "ai_comment": "美股半導體指數下挫可能影響投資者對台積電的信心，短期內可能造成股價壓力。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "2330 台積電 - 晶片設備供應鏈陷缺料困境！關鍵零組件高度仰賴日商，台廠該如何突圍？ - 股市爆料同學會 - CMoney",
-      "score": -0.4,
-      "ai_comment": "供應鏈問題可能影響生產效率，對未來的營運造成挑戰，這是利空消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "2330 台積電 - 台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 股市爆料同學會 - CMoney",
-      "score": 0.3,
-      "ai_comment": "毛利率挑戰56%顯示出公司在成本控制上的努力，若成功將對股價形成支持。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "Threads掀開卡話題！萊爾富羊年發財卡100元試手氣 台積電股票、萬元現金成焦點 - CMoney",
-      "score": 0.1,
-      "ai_comment": "這則消息對台積電的影響較小，主要是話題性，未必能反映基本面變化。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "2330 台積電 - 115/12/21盤後- 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "此消息無法提供具體的情緒或市場影響，屬於中性。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "〈台幣〉外資回來了！狂掃台股472億點火台積電 台幣急升收33.032元 - CMoney",
-      "score": 0.4,
-      "ai_comment": "外資回流對台積電是一個正面信號，顯示市場對其未來表現的信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "2330 台積電 - AI 晶片出口管制史上最嚴，台積電是贏家、還是鴻海先挨打- 股市爆料同學會 - CMoney",
-      "score": 0.2,
-      "ai_comment": "雖然出口管制可能帶來挑戰，但台積電被視為贏家，這對其長期發展是正面的。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "《證交所》今日單一證券鉅額成交股票：台積電、研華、達欣工 - 富聯網",
-      "score": 0,
-      "ai_comment": "成交量的增加顯示市場活躍，但無法直接反映情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(6669)緯穎、(2382)廣達，法人合計買超602.88億元 - 永豐金證券",
       "score": 0.5,
-      "ai_comment": "外資買超顯示出對台積電的信心，可能對股價形成支撐。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "台積電股東人數創新高、大戶持股卻持續下降！專家揭「背後原因」 - Yahoo股市",
-      "score": -0.3,
-      "ai_comment": "股東人數增加但大戶持股下降可能反映出市場信心的分歧，這是利空信號。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "【即時新聞】台積電外資持股比重重挫降至67.39%探21年新低，引發市場多空激烈論戰 - CMoney投資網誌",
-      "score": -0.4,
-      "ai_comment": "外資持股比重下降可能引發市場對未來表現的擔憂，這是明顯的利空消息。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "【即時新聞】台積電股價力守平盤之上！法人點名看好先進製程長線佈局契機 - CMoney投資網誌",
-      "score": 0.3,
-      "ai_comment": "股價能守平盤顯示出一定的市場支持，法人看好未來發展是正面因素。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "2330 台積電 - https://youtu.be/8D50gBPUPwI?s... - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "此消息無法提供具體的情緒或市場影響，屬於中性。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "2330 台積電 - 看戲- 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "此消息無法提供具體的情緒或市場影響，屬於中性。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-21T17:08:07.582064+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-21T22:14:01.794805+00:00"
 }
