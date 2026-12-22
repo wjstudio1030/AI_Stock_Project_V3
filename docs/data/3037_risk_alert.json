@@ -1,12 +1,15 @@
 {
   "stock_id": "3037",
   "stock": "3037 欣興",
-  "observation_date": "2026-12-21",
-  "close": 651.0,
-  "foreign_z": 0.338,
-  "total_institutional_z": 0.473,
-  "news_sentiment_score": 0.3,
-  "triggered": false,
-  "alerts": [],
-  "generated_at": "2026-12-22T03:05:08.081654+00:00"
+  "observation_date": "2026-12-22",
+  "close": 586.0,
+  "foreign_z": -1.545,
+  "total_institutional_z": -2.719,
+  "news_sentiment_score": -1.0,
+  "triggered": true,
+  "alerts": [
+    "三大法人合計賣超達自身近60日極端值（z=-2.72）",
+    "新聞情緒偏極端負面（-1.00）"
+  ],
+  "generated_at": "2026-12-22T15:23:56.967482+00:00"
 }
