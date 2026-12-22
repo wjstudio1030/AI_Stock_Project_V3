@@ -1,99 +1,99 @@
 {
   "stock_id": "3017",
-  "overall_sentiment_score": 0.07,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.2,
+  "market_vibe_summary": "市場對奇鋐的情緒偏向負面，近期有多篇報導指出其股價表現不佳，且法人賣超情況引發擔憂，但也有部分報導提到營收成長及外部利好消息，整體情緒較為混雜。",
   "article_analysis": [
     {
       "id": 1,
       "title": "3017 奇鋐 - 2026/12/21 ➡️ 奇鋐籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導未提供明確的利好或利空資訊，僅為籌碼分析，情緒中立。"
     },
     {
       "id": 2,
       "title": "3017 奇鋐- 抗漲領跌正常發揮- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -1,
+      "ai_comment": "報導指出奇鋐在市場中的表現不佳，情緒偏向負面。"
     },
     {
       "id": 3,
       "title": "3017 奇鋐- 領跌羊又率先下跌- 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -1,
+      "ai_comment": "該報導強調奇鋐的股價下跌，情緒明顯負面。"
     },
     {
       "id": 4,
       "title": "散熱股兩樣情？奇鋐、富世達庫存悄升高…健策為何跌下來法人搶著買？散熱黑馬這樣挑！ - 優分析 UAnalyze",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "報導提到庫存上升，對奇鋐的基本面可能有負面影響，但同時也提到市場的選擇，情緒中立。"
     },
     {
       "id": 5,
       "title": "存股2年想改玩波段！他鎖定台達電、奇鋐猶豫進場時機 網曝差異揭關鍵買點 - FTNN 新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "該報導提到投資者對奇鋐的猶豫，情緒中立。"
     },
     {
       "id": 6,
       "title": "3017 奇鋐 - 2026/12/11 → 2026/12/18 ➡️ 奇鋐... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "報導為時間序列分析，未提供具體情緒指標，情緒中立。"
     },
     {
       "id": 7,
       "title": "3017 奇鋐- 《奇鋐》AI 盤中發出轉弱訊號，三大法人卻買超168 張 - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "報導提到AI發出轉弱訊號，但法人仍有買超，情緒中立。"
     },
     {
       "id": 8,
       "title": "奇鋐11月營收241.31 億元 - 聚財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導提到營收成長，對基本面有正面影響，情緒偏向正面。"
     },
     {
       "id": 9,
       "title": "低軌衛星股漲飛天！指標股齊揚「兆赫、穩懋、啟碁全亮燈」 台燿止跌彈漲停、奇鋐噴逾9% - FTNN 新聞網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導提到奇鋐股價上漲，情緒偏向正面。"
     },
     {
       "id": 10,
       "title": "【最新消息】健策、雙鴻、奇鋐同步領漲！「10檔散熱零組件概念股」強勢上攻！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導提到奇鋐與其他股同步領漲，情緒偏向正面。"
     },
     {
       "id": 11,
       "title": "奇鋐:奇鋐科技提醒投資人慎防投資詐騙 - 鉅亨網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -1,
+      "ai_comment": "報導提到投資詐騙的警告，情緒偏向負面。"
     },
     {
       "id": 12,
       "title": "SpaceX大單加持！「這低軌衛星」前三季EPS達1股本挾騰輝漲停 群創飆近9%、奇鋐攻7% - FTNN 新聞網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "報導提到外部利好消息，情緒偏向正面。"
     },
     {
       "id": 13,
       "title": "奇鋐（3017）3百多倍CP值－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "報導為熱門話題，未提供具體情緒指標，情緒中立。"
     },
     {
       "id": 14,
-      "title": "3017 奇鋐- 挖靠今日投信首次大賣阿奇- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "散熱股又有大消息？花旗喊買奇鋐、雙鴻 目標價齊升逾14% - 經濟日報",
+      "score": 1,
+      "ai_comment": "報導提到花旗的買入建議，情緒偏向正面。"
     },
     {
       "id": 15,
-      "title": "雙鴻明年獲利估狂增56％、奇鋐連5月刷新歷史！散熱雙雄單月吸金283億輝達、ASIC雙引擎全開 - Yahoo股市",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3017 奇鋐- 挖靠今日投信首次大賣阿奇- 股市爆料同學會 - CMoney",
+      "score": -1,
+      "ai_comment": "報導提到投信賣超，情緒偏向負面。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-21T22:18:27.836005+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-22T03:02:40.761761+00:00"
 }
