@@ -1,65 +1,65 @@
 {
   "stock_id": "2330",
-  "overall_sentiment_score": -0.13,
+  "overall_sentiment_score": -0.2,
   "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "2330 台積電 - 輝達盤前重挫5%！美國會通過對中晶片管制法案全球半導體股掀賣壓- 股市爆料同學會 - CMoney",
+      "title": "2330 台積電 - 《台積電》三大法人賣超5,482 張，AI 盤中同步發出轉弱訊號- 股市爆料同學會 - CMoney",
       "score": -0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
-      "title": "2330 台積電 - 外資賣158億，空單卻補2,322口｜12/22夜盤- 股市爆料同學會 - CMoney",
-      "score": 0.0,
+      "title": "2330 台積電 - 22-Dec.-2026 當日個股 – 三大法人合計賣超... - 股市爆料同學會 - CMoney",
+      "score": -0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
-      "title": "台股再失守3萬9關卡！台積電淪外資提款機失血142億 聯電成賣超王遭暴砍2.5萬張 - FTNN 新聞網",
+      "title": "2330 台積電 - 廢半重挫，真的廢了- 股市爆料同學會 - CMoney",
       "score": -0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
-      "title": "2330 台積電 - 大盤殺卻有49檔漲停！外資空單還縮手，今天這盤到底在演哪齣？ - 股市爆料同學會 - CMoney",
-      "score": 0.5,
+      "title": "2330 台積電 - 輝達盤前重挫5%！美國會通過對中晶片管制法案全球半導體股掀賣壓- 股市爆料同學會 - CMoney",
+      "score": -0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
-      "title": "2330 台積電 - 🌟12/22追蹤個股重點分析🧐(+藥華藥電訪memo) - 股市爆料同學會 - CMoney",
+      "title": "2330 台積電 - 外資賣158億，空單卻補2,322口｜12/22夜盤- 股市爆料同學會 - CMoney",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
-      "title": "2330 台積電 - 台股全市場ETF明年登場？台積電仍占4成，跟0050差在哪- 股市爆料同學會 - CMoney",
-      "score": 0.0,
+      "title": "台股再失守3萬9關卡！台積電淪外資提款機失血142億 聯電成賣超王遭暴砍2.5萬張 - FTNN 新聞網",
+      "score": -0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
-      "title": "2330 台積電 - 美國晶片管制，溢出利多- 股市爆料同學會 - CMoney",
-      "score": 0.0,
+      "title": "2330 台積電 - 大盤殺卻有49檔漲停！外資空單還縮手，今天這盤到底在演哪齣？ - 股市爆料同學會 - CMoney",
+      "score": 0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
-      "title": "台積電砍到上榜！外資提款台股158億　進出前10大曝光 - ETtoday財經雲",
+      "title": "2330 台積電 - 🌟12/22追蹤個股重點分析🧐(+藥華藥電訪memo) - 股市爆料同學會 - CMoney",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
-      "title": "【即時新聞】台積電盤中下跌60元至2135元，領跌壓盤導致台股大盤失守月線 - CMoney投資網誌",
-      "score": -0.5,
+      "title": "2330 台積電 - 台股全市場ETF明年登場？台積電仍占4成，跟0050差在哪- 股市爆料同學會 - CMoney",
+      "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
-      "title": "2330 台積電 - 中國囤積343 台浸沒式DUV 曝光機！ASML 維修服務若斷，36 個月產線停擺- 股市爆料同學會 - CMoney",
+      "title": "2330 台積電 - 美國晶片管制，溢出利多- 股市爆料同學會 - CMoney",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
@@ -95,5 +95,5 @@
     }
   ],
   "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-22T15:17:22.110823+00:00"
+  "generated_at": "2026-12-22T20:32:21.306913+00:00"
 }

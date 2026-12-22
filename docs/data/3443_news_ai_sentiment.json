@@ -1,99 +1,99 @@
 {
   "stock_id": "3443",
-  "overall_sentiment_score": 0.5,
-  "market_vibe_summary": "市場對創意的前景持中立態度，雖然有法人支持和EPS上修的正面消息，但也存在市場情緒不穩定的負面報導。",
+  "overall_sentiment_score": 0.1,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "3443 創意 - 2027～2030 實體 AI 趨勢研究｜第二篇(個人推演) - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "該文章探討未來AI趨勢，對創意的長期發展持正面看法，但缺乏具體數據支持，情緒偏中立。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "3443 創意 - 2027～2030 年實體AI 趨勢研究｜第二篇- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "與前一篇相似，提供未來展望但無具體利好消息，情緒中立。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "3443 創意 - ASIC比GPU更有性價比三雄誰最先創新高?! - 股市爆料同學會 - CMoney",
       "score": 0.5,
-      "ai_comment": "討論ASIC的性價比，對創意的競爭力有正面影響，但未明確指出創意的優勢，情緒中立。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "3443 創意 - 洗量 - 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "提到洗量現象，暗示市場可能存在不穩定情緒，對股價有負面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "ASIC前景俏 法人挺創意、世芯 - 中時新聞網",
-      "score": 1,
-      "ai_comment": "法人支持創意，對未來前景持正面看法，情緒偏向利多。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "ASIC前景俏法人挺創意、世芯- 日報 - 工商時報",
-      "score": 1,
-      "ai_comment": "再次強調法人支持，對創意的前景持樂觀態度，情緒偏向利多。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "ASIC性價比取勝！世芯-KY、創意目標價還在上升 - 中天新聞網",
-      "score": 1,
-      "ai_comment": "提到目標價上升，對創意的市場預期持正面看法，情緒偏向利多。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "3443 創意 - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "該文章為綜合性報導，未提供明確的情緒指標，情緒中立。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "3443 創意 - 《創意》AI 盤中發出轉弱訊號，三大法人卻買超44 張 - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "雖然有法人買超，但盤中轉弱訊號可能影響市場情緒，情緒中立。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "美中晶片戰1月恐擴大？CSP大廠自救狂搶客製化！聯發科、創意、世芯誰最補？萬鈞：這波空頭唯一亮點是它！ - 優分析 UAnalyze",
-      "score": 0,
-      "ai_comment": "提到晶片戰的潛在影響，對創意的情緒不明，偏向中立。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "鉅亨速報 - Factset 最新調查：創意(3443-TW)EPS預估上修至52.79元，預估目標價為6494元 - TradingView",
-      "score": 1,
-      "ai_comment": "EPS上修及目標價上升，對創意的基本面持正面影響，情緒偏向利多。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "3443 創意 - 創意、世芯（下）CXL 4.0 會帶來新設計案嗎？ - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "討論未來設計案的可能性，情緒中立。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "3443 創意 - 加油繼續殺- 股市爆料同學會 - CMoney",
-      "score": -1,
-      "ai_comment": "該標題表達負面情緒，暗示市場對創意的看法不佳，情緒偏向利空。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "3443 創意 - 價差你賺了嗎？ - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "該文章未提供明確的情緒指標，情緒中立。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "3443 創意 - 論壇特殊風氣，喊空創意很多，喊多世芯很多- 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "提到市場對創意的負面情緒，可能影響投資者信心，情緒偏向利空。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-22T15:21:30.886739+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-22T20:37:22.103703+00:00"
 }

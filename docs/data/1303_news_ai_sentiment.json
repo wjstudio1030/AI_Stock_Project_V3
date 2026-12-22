@@ -1,99 +1,99 @@
 {
   "stock_id": "1303",
-  "overall_sentiment_score": 0.2,
-  "market_vibe_summary": "市場對南亞的情緒偏向負面，儘管有些報導提到外資買超，但整體股價回檔及法人調節的消息影響了市場信心。",
+  "overall_sentiment_score": 0.07,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "目標價250元！南亞上AI高速運算商機獲力挺「這檔金融」遭0056換股剔除仍獲外資狂掃38萬張奪冠 - FTNN 新聞網",
-      "score": 0.5,
-      "ai_comment": "報導提到南亞在AI高速運算商機上獲得支持，並且外資持續買進，這對股價有一定的正面影響，但需注意整體市場情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "南亞、台塑化、台塑、台化…台塑四寶股價回檔選誰？一票外資選它「目標價曝光」，連外資都連3天買超 - 今周刊",
-      "score": 0.4,
-      "ai_comment": "外資持續買超南亞，並且提到目標價，顯示出一定的信心，但股價回檔的情況仍需關注。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
-      "title": "【即時新聞】南亞隨台股重挫853點承壓！營收創高仍遭法人調節，最新股價與財報解析 - CMoney投資網",
-      "score": -0.6,
-      "ai_comment": "報導指出南亞在大盤重挫下股價承壓，法人調節影響了市場信心，這對短期基本面造成負面影響。"
+      "title": "【即時新聞】南亞隨台股重挫853點承壓！營收創高仍遭法人調節，最新股價與財報解析 - CMoney投資網誌",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
-      "title": "【即時新聞】南亞擠進台股成交值前十大榜單，受大盤重挫影響股價跌破200元！ - CMoney投資網",
+      "title": "【即時新聞】南亞擠進台股成交值前十大榜單，受大盤重挫影響股價跌破200元！ - CMoney投資網誌",
       "score": -0.5,
-      "ai_comment": "股價跌破200元且受到大盤影響，顯示出市場情緒不佳，對短期基本面有負面影響。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "1303 南亞 - 投信又賣23000 - 股市爆料同學會 - CMoney",
-      "score": -0.7,
-      "ai_comment": "投信賣出23000張，顯示出資金流出，對市場信心造成進一步打擊。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "1303 南亞 - 明天漲定了～ - 股市爆料同學會 - CMoney",
-      "score": 0.3,
-      "ai_comment": "雖然有樂觀預測，但缺乏實質支持，市場情緒仍然偏向保守。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "1303 南亞 - M789產能大升！拼CCL 擴產！ - 股市爆料同學會 - CMoney",
-      "score": 0.4,
-      "ai_comment": "產能擴張的消息對基本面有正面影響，但需考慮整體市場情緒。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "焦點股》南亞：土洋對決 作帳行情變結帳 - 聚財網",
-      "score": -0.5,
-      "ai_comment": "報導提到作帳行情變結帳，顯示出市場情緒轉向負面，對股價影響不利。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "焦點股》南亞：土洋對決 作帳行情變結帳 - 自由時報",
-      "score": -0.5,
-      "ai_comment": "同上，重複報導進一步強化市場的負面情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "焦點股》南亞：土洋對決 作帳行情變結帳 - 自由時報",
-      "score": -0.5,
-      "ai_comment": "同上，持續的負面情緒影響市場信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "南亞目標價506元還不是外資最愛！花旗升評台塑四寶2檔 獨推「這檔」殖利率高達9.4％ - FTNN 新聞網",
-      "score": 0.2,
-      "ai_comment": "雖然有目標價的提升，但外資對其他股票的偏好可能影響南亞的市場表現。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "《外資》買超股：群創、南亞、華南金 - 富聯網",
-      "score": 0.3,
-      "ai_comment": "外資買超的消息對短期基本面有正面影響，但需注意整體市場情緒。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
-      "title": "討論牆 | 盤中速報 - 南亞(1303)大跌7.11%，報183元 - LINE TODAY",
-      "score": -0.8,
-      "ai_comment": "大幅下跌顯示出市場情緒極度悲觀，對短期基本面造成重大影響。"
+      "title": "1303 南亞 - 保底900元≠股價一定到900 - 股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "1303 南亞 - 被ETF 錯殺的股票- 股市爆料同學會 - CMoney",
-      "score": 0.1,
-      "ai_comment": "雖然提到被錯殺，但整體情緒仍然偏向負面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "1303 南亞 - 🥰籌碼火熱股；台玻啟碁合勤控南亞新漢神達所羅門國巨華經資- 股市爆料同學會 - CMoney",
-      "score": 0.2,
-      "ai_comment": "籌碼火熱的消息對基本面有一定的正面影響，但需考慮整體市場情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-22T15:18:40.042797+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-22T20:34:01.577915+00:00"
 }

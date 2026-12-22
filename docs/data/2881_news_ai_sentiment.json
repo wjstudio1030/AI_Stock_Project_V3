@@ -1,99 +1,99 @@
 {
   "stock_id": "2881",
-  "overall_sentiment_score": 0.5,
-  "market_vibe_summary": "富邦金近期的新聞多集中在其永續行動及社會責任方面，顯示出公司在這些領域的積極表現，對於品牌形象有正面影響。然而，市場上也有關於股東賣超的消息，可能影響短期內的股價表現。",
+  "overall_sentiment_score": -0.07,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "永續行動獲肯定！富邦金控旗下基金會及子公司勇奪金鵰影展一金二銀 - CMoney",
-      "score": 1,
-      "ai_comment": "該新聞強調富邦金在永續發展方面的成就，對公司形象及未來發展有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "永續行動獲肯定！富邦金控旗下基金會及子公司勇奪金鵰影展一金二銀| 金融要聞| 產經 - UDN",
-      "score": 1,
-      "ai_comment": "同樣的報導重申了富邦金在社會責任上的努力，增強市場對其品牌的信任。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "永續行動獲肯定！富邦金控旗下基金會及子公司勇奪金鵰影展一金二銀 - UDN",
-      "score": 1,
-      "ai_comment": "重複的正面報導，進一步強化了富邦金在永續發展上的形象。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "富邦金控旗下基金會及子公司勇奪金鵰影展1金2銀 - 中央社 CNA",
-      "score": 1,
-      "ai_comment": "再次強調富邦金的社會責任及永續行動，對公司形象有利。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "《金融股》富邦金擬發債64億元 - 富聯網",
-      "score": 0,
-      "ai_comment": "發債計畫可能被視為資金需求的信號，對市場情緒影響中性。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "2881 富邦金- 富邦投信攜手羅東聖母醫院寒冬送暖傳愛偏鄉落實永續公益行動- 股市爆料同學會 - CMoney",
-      "score": 1,
-      "ai_comment": "該新聞報導富邦金的公益行動，進一步提升其社會形象。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "富邦金（2881）低檔反彈看支撐－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "市場對於股價反彈的期待，顯示出一定的信心，但仍需觀察後續表現。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "富邦金控力挺臺北馬拉松 601位員工投入賽事志工服務 - 中央社 CNA",
-      "score": 1,
-      "ai_comment": "富邦金的員工參與社會活動，增強了品牌形象及社會責任感。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "《富邦金》12/21 誰在倒貨？【國票-敦北法人】賣超 6,931 張居冠 - CMoney",
-      "score": -1,
-      "ai_comment": "賣超的消息可能引發市場對股價的擔憂，對短期情緒有負面影響。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "〈財經週報-財經焦點〉練金融肌力 富邦金開AI訓練館 - 自由財經",
-      "score": 1,
-      "ai_comment": "富邦金在技術創新方面的努力，顯示出其未來發展潛力。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "富邦金控力挺台北馬拉松 601位員工投入賽事志工服務 - CMoney",
-      "score": 1,
-      "ai_comment": "再次強調富邦金的社會責任，對品牌形象有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "富邦金控力挺台北馬拉松 601位員工投入賽事志工服務 - UDN",
-      "score": 1,
-      "ai_comment": "重複的正面報導，進一步強化了富邦金在社會責任上的形象。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "富邦金 站穩周線之上 - 中時新聞網",
-      "score": 0.5,
-      "ai_comment": "該報導顯示出股價的穩定性，對市場情緒有一定的支持。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "富邦金（2881）股利滾存長期投資－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 1,
-      "ai_comment": "股利滾存的消息對長期投資者來說是正面的，顯示出公司的穩健經營。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "《富邦金》12/18 誰在倒貨？【兆豐】賣超 4,999 張居冠 - CMoney",
-      "score": -1,
-      "ai_comment": "再次提到賣超的情況，可能對市場情緒造成壓力。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-22T15:18:55.170460+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-22T20:34:21.633834+00:00"
 }
