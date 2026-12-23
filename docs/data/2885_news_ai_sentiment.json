@@ -1,99 +1,99 @@
 {
   "stock_id": "2885",
-  "overall_sentiment_score": 0.03,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.5,
+  "market_vibe_summary": "市場對元大金的情緒偏向中性，雖然有一些正面消息，但也伴隨著獲利下滑的擔憂。",
   "article_analysis": [
     {
       "id": 1,
       "title": "元大金 2026-12-22 法說會 - BigGo 財經",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "法說會通常會提供未來展望，但目前無具體利多或利空消息，情緒中性。"
     },
     {
       "id": 2,
       "title": "2885 元大金- 元大金重返60！ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "標題暗示股價回升，對市場情緒有正面影響。"
     },
     {
       "id": 3,
       "title": "2885 元大金- Fintech Taipei 2026元大金控集團秀創新力啟動智慧金融新未來- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "展示創新能力，對未來發展有正面影響。"
     },
     {
       "id": 4,
       "title": "2885 元大金 - 金控獲利創高 配息有底氣！市場預期配發率達64% 元大寶寶... - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "獲利創高及配息預期提升市場信心，情緒偏向正面。"
     },
     {
       "id": 5,
       "title": "元大金(2885) 今日股價與討論 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "無明確利多或利空消息，情緒中性。"
     },
     {
       "id": 6,
       "title": "2885 元大金- 【12/18盤後】09:00 發出起漲訊號的《元大金》，收盤 +1.92% - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "股價上漲及起漲訊號對市場情緒有正面影響。"
     },
     {
       "id": 7,
       "title": "元大金:元大金控代子公司元大銀行公告向元大證券取得使用權資產(調整機房位置) - 鉅亨網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "消息中性，無明顯影響。"
     },
     {
       "id": 8,
-      "title": "元大金（2885）連跌後已破前低－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2885 元大金- 元大金（2885）連跌後已破前低－熱門話題｜股市爆料同學會 - CMoney",
+      "score": -1,
+      "ai_comment": "連跌及破前低對市場情緒造成負面影響。"
     },
     {
       "id": 9,
       "title": "2885 元大金- 台北金融科技展登場元大金集結旗下六公司秀AI 成果 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 1,
+      "ai_comment": "展示AI成果，對未來發展有正面影響。"
     },
     {
       "id": 10,
-      "title": "元大金 元大金控代子公司元大銀行公告將委由台灣國際商業機器股份有限公司（IBM）建置「新外幣存匯核心系統」。 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2885 元大金- 台北金融科技展登場元大金集結旗下六公司秀AI 成果 - 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "重複消息，正面影響持續。"
     },
     {
       "id": 11,
-      "title": "2885 元大金- 元大金今年也才11月表現不好而已吧！超跌後終將迎來大漲！ - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "元大金 元大金控代子公司元大銀行公告將委由台灣國際商業機器股份有限公司（IBM）建置「新外幣存匯核心系統」。 - CMoney",
+      "score": 0,
+      "ai_comment": "中性消息，無明顯影響。"
     },
     {
       "id": 12,
-      "title": "13家金控獲利出爐，前11月EPS賺逾3元有4家，富邦金國泰金、元大金中信金…僅1家年增衰退，存股前必看 - 今周刊",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2885 元大金- 元大金今年也才11月表現不好而已吧！超跌後終將迎來大漲！ - 股市爆料同學會 - CMoney",
+      "score": 1,
+      "ai_comment": "對未來反彈的期待，情緒偏向正面。"
     },
     {
       "id": 13,
-      "title": "元大金（2885）11月獲利成績單－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "13家金控獲利出爐，前11月EPS賺逾3元有4家，富邦金國泰金、元大金中信金…僅1家年增衰退，存股前必看 - 今周刊",
+      "score": -1,
+      "ai_comment": "獲利衰退的消息對市場情緒造成負面影響。"
     },
     {
       "id": 14,
-      "title": "元大金11月營收118.60億元年減7.36% 1—11月達1784.13億元 - 鉅亨網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "元大金（2885）11月獲利成績單－熱門話題｜股市爆料同學會 - CMoney",
+      "score": -1,
+      "ai_comment": "獲利成績不佳，對市場情緒造成負面影響。"
     },
     {
       "id": 15,
-      "title": "台股殺到3萬4…存金融股領息好了國泰金、兆豐金、元大金、中信金…法人1理由「6選2」 - 上市櫃 - 旺得富理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "元大金11月營收118.60億元年減7.36% 1—11月達1784.13億元 - 鉅亨網",
+      "score": -1,
+      "ai_comment": "營收下滑的消息對市場情緒造成負面影響。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-22T20:38:22.255032+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-23T01:59:30.684816+00:00"
 }

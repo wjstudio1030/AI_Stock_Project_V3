@@ -1,99 +1,99 @@
 {
   "stock_id": "2887",
-  "overall_sentiment_score": 0.0,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.2,
+  "market_vibe_summary": "市場對於台新新光金的情緒偏向中性，雖然有法人買超的消息，但也有外資賣超的情況，整體表現不明顯。",
   "article_analysis": [
     {
       "id": 1,
       "title": "台新投顧全數股份予台新新光金控，把「孫公司」升格成「子公司」 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "此消息顯示公司結構調整，可能對未來業務發展有正面影響，但短期內影響有限。"
     },
     {
       "id": 2,
       "title": "2887 台新新光金- ETF 每日持股變動摘要(2026-12-22) - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0,
+      "ai_comment": "此標題中性，未提供明確的利多或利空資訊。"
     },
     {
       "id": 3,
-      "title": "2887 台新新光金- 打底+- - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "三大法人買賣超 – 外資買超(3189)景碩、(8046)南電，投信買超(2603)長榮、(2887)台新新光金，法人合計賣超298.43億元 - 永豐金證券",
+      "score": -0.5,
+      "ai_comment": "法人賣超的情況可能對市場情緒造成壓力，短期內可能影響股價表現。"
     },
     {
       "id": 4,
-      "title": "2887 台新新光金- 台新已經很低價了，期待未來配股行情- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2887 台新新光金- 打底+- - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題模糊，無法明確判斷情緒。"
     },
     {
       "id": 5,
-      "title": "《台北股市》外資「周」賣超前十大：台塑、台玻、台新新光金 - 富聯網",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2887 台新新光金- 台新已經很低價了，期待未來配股行情- 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "對於低價的期待可能帶來投資者信心，但仍需觀察實際配股情況。"
     },
     {
       "id": 6,
       "title": "《台北股市》投信「周」買超前十大：台塑、台新新光金、凱基金 - 富聯網",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "投信買超顯示一定的市場信心，對股價有正面影響。"
     },
     {
       "id": 7,
-      "title": "台新新光金秀 AI 創新成果 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《台北股市》外資「周」賣超前十大：台塑、台玻、台新新光金 - 富聯網",
+      "score": -0.5,
+      "ai_comment": "外資賣超可能對市場情緒造成負面影響，需關注後續動向。"
     },
     {
       "id": 8,
-      "title": "台新新光金秀AI創新成果| 金融要聞| 產經 - udn",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台新新光金秀 AI 創新成果 - CMoney",
+      "score": 0.5,
+      "ai_comment": "AI創新成果可能提升公司形象及未來發展潛力，對股價有正面影響。"
     },
     {
       "id": 9,
-      "title": "《台新新光金》12/18 誰在倒貨？【富邦】賣超 21,783 張居冠 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台新新光金秀AI創新成果| 金融要聞| 產經 - udn",
+      "score": 0.5,
+      "ai_comment": "同上，AI創新成果有助於提升市場信心。"
     },
     {
       "id": 10,
-      "title": "2887 台新新光金- 比起盈餘配發率，我更在意股利成長率！ - 股市爆料同學會 - CMoney",
+      "title": "2887 台新新光金 - 台新新光金（2887）獲利排第 5名，股價在 13家金控中排... - 股市爆料同學會 - CMoney",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "獲利表現良好可能吸引投資者注意，對股價有支持作用。"
     },
     {
       "id": 11,
-      "title": "2887 台新新光金- 2026台北國際金融科技展最新金融科技現場直擊！ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《台新新光金》12/18 誰在倒貨？【富邦】賣超 21,783 張居冠 - CMoney",
+      "score": -0.5,
+      "ai_comment": "賣超情況可能引發市場擔憂，對股價形成壓力。"
     },
     {
       "id": 12,
-      "title": "2887 台新新光金 - 台新新光金本週股權變化 =&gt;&gt; &gt;400... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2887 台新新光金- 比起盈餘配發率，我更在意股利成長率！ - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題中性，未提供明確的利多或利空資訊。"
     },
     {
       "id": 13,
-      "title": "2887 台新新光金- 集保戶股權分散表比較(20261211 → 20261218) - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2887 台新新光金- 2026台北國際金融科技展最新金融科技現場直擊！ - 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "參加金融科技展可能提升公司曝光度，對未來發展有正面影響。"
     },
     {
       "id": 14,
-      "title": "台新新光金本週前四天有買的話全數賺錢！ - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2887 台新新光金 - 台新新光金本週股權變化 =&gt;&gt; &gt;400... - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "股權變化的影響需進一步分析，短期內影響不明顯。"
     },
     {
       "id": 15,
-      "title": "2887 台新新光金- ETF 每日持股變動摘要(2026-12-18) - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2887 台新新光金- 集保戶股權分散表比較(20261211 → 20261218) - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題中性，未提供明確的利多或利空資訊。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-22T20:38:02.199722+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-23T01:59:14.860339+00:00"
 }

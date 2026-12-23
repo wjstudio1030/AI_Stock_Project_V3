@@ -1,99 +1,99 @@
 {
   "stock_id": "6669",
-  "overall_sentiment_score": 0.13,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.7,
+  "market_vibe_summary": "整體市場對緯穎的情緒偏向正面，法人持續買超，且多篇報導指出其短期內的漲勢和市場信心。",
   "article_analysis": [
     {
       "id": 1,
       "title": "期貨商論壇／緯穎期 利多護體 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "報導指出利多因素，對股價有正面影響。"
     },
     {
       "id": 2,
       "title": "緯穎期 利多護體 - 經濟日報",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "再次強調利多情緒，增強市場信心。"
     },
     {
       "id": 3,
       "title": "三大法人買賣超 – 外資買超(2891)中信金、(2880)華南金，投信買超(6669)緯穎、(2382)廣達，法人合計賣超191.27億元 - 永豐金證券",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "法人買超顯示市場對緯穎的信心，但整體賣超情況需注意。"
     },
     {
       "id": 4,
       "title": "6669 緯穎- 《緯穎》盤中發出起漲訊號、盤後又入選「主動式ETF加碼」 - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.9,
+      "ai_comment": "盤中起漲訊號及ETF加碼，顯示短期內有強勁的買盤支持。"
     },
     {
       "id": 5,
       "title": "00981A加碼長榮航與緯穎，這波持股調整會延續嗎？-孔明投資長 - CMoney投資網誌",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "雖然提到持股調整，但未明確影響股價，情緒中性。"
     },
     {
       "id": 6,
       "title": "6669 緯穎- 緯穎漲4.69%，投信買4,896張｜12/21夜盤- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "明顯的漲幅和投信買入，顯示市場對其看好。"
     },
     {
       "id": 7,
       "title": "6669 緯穎- 0056,金母繼續加持- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "金母持續加持，對股價有支持作用。"
     },
     {
       "id": 8,
-      "title": "6669 緯穎- 緯穎為什麼不怕鴻海和廣達搶單? - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(6669)緯穎、(2382)廣達，法人合計買超602.88億元 - 永豐金證券",
+      "score": 0.7,
+      "ai_comment": "法人合計買超，顯示市場對緯穎的信心增強。"
     },
     {
       "id": 9,
-      "title": "6669 緯穎 - 真正的熊市中最危險的階段在於...一開始時讓散戶不知不覺地.... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 緯穎為什麼不怕鴻海和廣達搶單? - 股市爆料同學會 - CMoney",
+      "score": 0.6,
+      "ai_comment": "雖然提到競爭，但強調其競爭力，情緒偏正面。"
     },
     {
       "id": 10,
-      "title": "緯穎 短多氣勢轉強 - 中時新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎 - 真正的熊市中最危險的階段在於...一開始時讓散戶不知不覺地.... - 股市爆料同學會 - CMoney",
+      "score": 0.4,
+      "ai_comment": "提到熊市風險，情緒偏向負面，但未直接影響緯穎。"
     },
     {
       "id": 11,
-      "title": "6669 緯穎- 《緯穎》12/18 誰在大買？【元大】買超3,102 張居冠 - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "緯穎 短多氣勢轉強 - 中時新聞網",
+      "score": 0.8,
+      "ai_comment": "短期氣勢轉強，對股價有正面影響。"
     },
     {
       "id": 12,
-      "title": "6669 緯穎- 如何看待2027年的緯穎的營收成果- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 《緯穎》12/18 誰在大買？【元大】買超3,102 張居冠 - 股市爆料同學會 - CMoney",
+      "score": 0.7,
+      "ai_comment": "法人大買，顯示市場信心。"
     },
     {
       "id": 13,
-      "title": "🔥緯穎6669：下週ETF要掃1.6萬張，籌碼面全面翻多 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 如何看待2027年的緯穎的營收成果- 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "對未來營收的探討，情緒中性。"
     },
     {
       "id": 14,
-      "title": "6669 緯穎- 12/18(星期五)土洋對作- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "🔥緯穎6669：下週ETF要掃1.6萬張，籌碼面全面翻多 - CMoney",
+      "score": 0.9,
+      "ai_comment": "強烈的買盤預期，對股價有極大正面影響。"
     },
     {
       "id": 15,
-      "title": "6669 緯穎- 誰能解惑？ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "6669 緯穎- 《緯穎》三大法人買超885 張，AI 盤中同步發出起漲訊號- 股市爆料同學會 - CMoney",
+      "score": 0.8,
+      "ai_comment": "法人買超及起漲訊號，顯示市場信心強勁。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-22T20:38:42.305236+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-23T01:59:48.530505+00:00"
 }

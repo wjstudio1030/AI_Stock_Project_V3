@@ -1,99 +1,99 @@
 {
   "stock_id": "2317",
-  "overall_sentiment_score": 0.0,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.3,
+  "market_vibe_summary": "市場對鴻海的情緒偏向中性，雖然有利多的AI合作消息，但也有關於電動車政策的負面影響及市場流動性問題。",
   "article_analysis": [
     {
       "id": 1,
       "title": "2317 鴻海 - 沒賣電動車別想推油車？交通部限制油車擬提前至2030年！ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "此標題指出政府政策對油車的限制，可能對鴻海未來的電動車發展造成壓力，情緒偏向負面。"
     },
     {
       "id": 2,
       "title": "鴻海、廣宇與川崎重工簽署合作備忘錄，將在台成立AI機器人合資公司-財經焦點情報站 - CMoney投資網誌",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "此消息為鴻海帶來正面影響，顯示其在AI領域的擴展，可能提升市場對其未來成長的預期。"
     },
     {
       "id": 3,
-      "title": "鴻海集團攜手川崎重工 在台成立AI機器人合資公司 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 大摩連二天把籌碼轉手給國內ETF - 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題中性，顯示市場流動性變化，但未必直接影響基本面。"
     },
     {
       "id": 4,
-      "title": "鴻海再擴AI版圖！攜川崎重工打造機器人公司「鎖定智慧工廠」 - TVBS新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海集團攜手川崎重工 在台成立AI機器人合資公司 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "score": 0.5,
+      "ai_comment": "與川崎重工的合作進一步強化鴻海在AI領域的布局，對未來發展持正面看法。"
     },
     {
       "id": 5,
-      "title": "鴻海、廣宇聯手日本重工巨頭！搶攻AI機器人　台方持股過半 - ETtoday財經雲",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海再擴AI版圖！攜川崎重工打造機器人公司「鎖定智慧工廠」 - TVBS新聞",
+      "score": 0.5,
+      "ai_comment": "此標題強調鴻海在AI機器人領域的擴展，對未來成長潛力持正面看法。"
     },
     {
       "id": 6,
-      "title": "2317 鴻海 - 今天的成交量才28,734， 投信卻可買到1萬多張… 每天0... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海、廣宇聯手日本重工巨頭！搶攻AI機器人　台方持股過半 - ETtoday財經雲",
+      "score": 0.5,
+      "ai_comment": "此消息顯示鴻海在AI機器人市場的積極布局，對市場情緒有正面影響。"
     },
     {
       "id": 7,
-      "title": "鴻海估包辦八成以上輝達機櫃增產，OpenAI 買家借錢卻變難 - 鏈新聞 ABMedia",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 今天的成交量才28,734， 投信卻可買到1萬多張… 每天0... - 股市爆料同學會 - CMoney",
+      "score": -0.2,
+      "ai_comment": "成交量低迷可能反映市場對鴻海的關注度下降，情緒偏向負面。"
     },
     {
       "id": 8,
-      "title": "2317 鴻海 - 還好沒聽老師的開盤買..尾盤賣- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海估包辦八成以上輝達機櫃增產，OpenAI 買家借錢卻變難 - 鏈新聞 ABMedia",
+      "score": -0.3,
+      "ai_comment": "輝達的訂單增產可能受到影響，對鴻海的出貨預期造成壓力，情緒偏向負面。"
     },
     {
       "id": 9,
-      "title": "鴻海子公司富鼎斥資13.28億 取得中國阿爾特汽車5%股權 - TVBS新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 還好沒聽老師的開盤買..尾盤賣- 股市爆料同學會 - CMoney",
+      "score": -0.2,
+      "ai_comment": "此標題反映市場對短期操作的不安，情緒偏向負面。"
     },
     {
       "id": 10,
-      "title": "2317 鴻海 - 借券賣出+104（連續2天增517），融資-155 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "美國嚴盯 AI 晶片出貨軌跡！鴻海、廣達、緯創擴大 KYC，股東也得查 - 鏈新聞 ABMedia",
+      "score": -0.4,
+      "ai_comment": "美國對AI晶片的監管可能影響鴻海的出貨，情緒偏向負面。"
     },
     {
       "id": 11,
-      "title": "2317 鴻海 - OpenAI 籌錢難算力擴張恐受阻牽動鴻海、廣達等協力廠出貨- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 借券賣出+104（連續2天增517），融資-155 - 股市爆料同學會 - CMoney",
+      "score": -0.3,
+      "ai_comment": "借券賣出增加顯示市場對鴻海的信心減弱，情緒偏向負面。"
     },
     {
       "id": 12,
-      "title": "2317 鴻海 - 鴻海成立52 年首度進軍CES，秀 AI、機器人、數位健康與電動車- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - OpenAI 籌錢難算力擴張恐受阻牽動鴻海、廣達等協力廠出貨- 股市爆料同學會 - CMoney",
+      "score": -0.4,
+      "ai_comment": "OpenAI的資金問題可能影響鴻海的出貨，情緒偏向負面。"
     },
     {
       "id": 13,
-      "title": "【即時新聞】輝達伺服器傳改只租不賣，大摩點名鴻海機櫃訂單可望受惠！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 鴻海成立52 年首度進軍CES，秀 AI、機器人、數位健康與電動車- 股市爆料同學會 - CMoney",
+      "score": 0.4,
+      "ai_comment": "進軍CES顯示鴻海在新技術上的積極探索，對未來發展持正面看法。"
     },
     {
       "id": 14,
-      "title": "【即時新聞】鴻海(2317)集團資源調整，旗下台揚面臨終止上市挑戰！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2317 鴻海 - 2026/12/21 00403A今日操作明細- 股市爆料同學會 - CMoney",
+      "score": 0,
+      "ai_comment": "此標題中性，未提供明確的情緒指向。"
     },
     {
       "id": 15,
-      "title": "鴻海旗下「老牌衛星廠」明正式下市！近5萬股民不怕變壁紙 最後交易日還有人買 | 蔣季容 | 新聞 - 風傳媒",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "【即時新聞】輝達伺服器傳改只租不賣，大摩點名鴻海機櫃訂單可望受惠！ - CMoney投資網誌",
+      "score": 0.5,
+      "ai_comment": "此消息對鴻海的訂單前景持正面看法，可能提升市場信心。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-22T20:33:01.421654+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-23T01:54:51.954032+00:00"
 }

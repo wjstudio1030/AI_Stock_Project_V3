@@ -5,10 +5,11 @@
   "close": 55.1,
   "foreign_z": 3.44,
   "total_institutional_z": -2.765,
-  "news_sentiment_score": 0.1,
+  "news_sentiment_score": -1.0,
   "triggered": true,
   "alerts": [
-    "三大法人合計賣超達自身近60日極端值（z=-2.76）"
+    "三大法人合計賣超達自身近60日極端值（z=-2.76）",
+    "新聞情緒偏極端負面（-1.00）"
   ],
-  "generated_at": "2026-12-22T20:40:32.923075+00:00"
+  "generated_at": "2026-12-23T02:01:54.981988+00:00"
 }

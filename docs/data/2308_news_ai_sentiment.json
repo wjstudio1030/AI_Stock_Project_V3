@@ -1,6 +1,6 @@
 {
   "stock_id": "2308",
-  "overall_sentiment_score": 0.17,
+  "overall_sentiment_score": 0.2,
   "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
@@ -71,29 +71,29 @@
     },
     {
       "id": 12,
-      "title": "台達電1290元→2500元沒賣！杜金龍苦笑「我變小蜜蜂了嗎？」 揭長抱策略：華城、高力、光寶同搭「電力革命」行情 - 上市櫃 - 旺得富理財網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
-      "id": 13,
       "title": "台達電1290元→2500元沒賣！杜金龍苦笑「我變小蜜蜂了嗎？」 揭長抱策略：華城、高力、光寶同搭「電力革命」行情 - 旺得富理財網",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
-      "id": 14,
-      "title": "【即時新聞】台達電AI伺服器電源模組需求升溫，受惠法人回補啟動修復行情 - CMoney投資網誌",
+      "id": 13,
+      "title": "台達電1290元→2500元沒賣！杜金龍苦笑「我變小蜜蜂了嗎？」 揭長抱策略：華城、高力、光寶同搭「電力革命」行情 - 上市櫃 - 旺得富理財網",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
+      "id": 14,
+      "title": "2308 台達電- 台達電品牌價值10.61億美元、成長幅度37% 雙創歷年最佳- 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+    },
+    {
       "id": 15,
-      "title": "台達電、嘉澤 選逾90天 - UDN",
+      "title": "【即時新聞】台達電AI伺服器電源模組需求升溫，受惠法人回補啟動修復行情 - CMoney投資網誌",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
   "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-22T20:33:21.463736+00:00"
+  "generated_at": "2026-12-23T01:55:12.000787+00:00"
 }
