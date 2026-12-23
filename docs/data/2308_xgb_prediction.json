@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-22"
   },
   "model_trained_through": "2026-12-22",
-  "generated_at": "2026-12-23T15:08:28.044899+00:00",
+  "generated_at": "2026-12-23T20:08:55.862524+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 59.4832,
     "2.技術_KD值(D)": 52.2938,
