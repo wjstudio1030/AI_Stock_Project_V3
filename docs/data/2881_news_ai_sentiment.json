@@ -1,99 +1,99 @@
 {
   "stock_id": "2881",
-  "overall_sentiment_score": -0.1,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.2,
+  "market_vibe_summary": "富邦金近期獲得多項獎項，顯示其品牌形象和社會責任受到肯定，但同時面臨外資賣超的壓力，市場情緒偏向謹慎。",
   "article_analysis": [
     {
       "id": 1,
       "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "獲獎提升品牌形象，對基本面有正面影響，但獎項本身不會直接轉化為股價上漲。"
     },
     {
       "id": 2,
       "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "同上，重複報導強調品牌價值。"
     },
     {
       "id": 3,
-      "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - udn",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - UDN",
+      "score": 0.5,
+      "ai_comment": "同上，持續強調富邦金的社會責任與品牌形象。"
     },
     {
       "id": 4,
-      "title": "富邦金(2881)股價靠近月線附近，這對後續技術位置有何意義? - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - udn",
+      "score": 0.5,
+      "ai_comment": "同上，重複報導，對市場情緒有正面影響。"
     },
     {
       "id": 5,
-      "title": "《外資》買超股：和碩、中華電、富邦金 - 富聯網",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "富邦金(2881)股價靠近月線附近，這對後續技術位置有何意義? - CMoney",
+      "score": 0.2,
+      "ai_comment": "技術分析報導，未來走勢不明，需觀察市場反應。"
     },
     {
       "id": 6,
-      "title": "富邦金（2881）分點進出與投信賣超－熱門話題｜股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《外資》買超股：和碩、中華電、富邦金 - 富聯網",
+      "score": 0.3,
+      "ai_comment": "外資買超顯示一定的市場信心，但需注意整體外資動向。"
     },
     {
       "id": 7,
-      "title": "《富邦金》三大法人賣超 2,746 張，AI 盤中同步發出轉弱訊號 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "富邦金（2881）分點進出與投信賣超－熱門話題｜股市爆料同學會",
+      "score": -0.3,
+      "ai_comment": "投信賣超可能對股價造成壓力，需謹慎觀察。"
     },
     {
       "id": 8,
-      "title": "《富邦金》12/23 誰在倒貨？【永豐金】賣超 7,458 張居冠 - CMoney",
+      "title": "《富邦金》三大法人賣超 2,746 張，AI 盤中同步發出轉弱訊號 - CMoney",
       "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "法人賣超顯示市場信心不足，對股價短期影響偏負面。"
     },
     {
       "id": 9,
-      "title": "永續行動獲肯定！富邦金控旗下基金會及子公司勇奪金鵰影展一金二銀 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《富邦金》12/23 誰在倒貨？【永豐金】賣超 7,458 張居冠 - CMoney",
+      "score": -0.5,
+      "ai_comment": "賣超情況嚴重，可能影響市場情緒。"
     },
     {
       "id": 10,
       "title": "永續行動獲肯定！富邦金控旗下基金會及子公司勇奪金鵰影展一金二銀 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "獲獎提升品牌形象，對基本面有正面影響。"
     },
     {
       "id": 11,
-      "title": "富邦金（2881）低檔反彈看支撐－熱門話題｜股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "永續行動獲肯定！富邦金控旗下基金會及子公司勇奪金鵰影展一金二銀 - CMoney",
+      "score": 0.5,
+      "ai_comment": "同上，重複報導強調品牌價值。"
     },
     {
       "id": 12,
-      "title": "富邦金控力挺臺北馬拉松 601位員工投入賽事志工服務 - 中央社 CNA",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "富邦金（2881）低檔反彈看支撐－熱門話題｜股市爆料同學會",
+      "score": 0.2,
+      "ai_comment": "低檔反彈可能吸引短期投資者，但需注意市場情緒。"
     },
     {
       "id": 13,
-      "title": "《富邦金》12/21 誰在倒貨？【國票-敦北法人】賣超 6,931 張居冠 - CMoney",
-      "score": -0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "富邦金控力挺臺北馬拉松 601位員工投入賽事志工服務 - 中央社 CNA",
+      "score": 0.4,
+      "ai_comment": "企業社會責任的展現有助於提升品牌形象。"
     },
     {
       "id": 14,
-      "title": "〈財經週報-財經焦點〉練金融肌力 富邦金開AI訓練館 - 自由財經",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "《富邦金》12/21 誰在倒貨？【國票-敦北法人】賣超 6,931 張居冠 - CMoney",
+      "score": -0.5,
+      "ai_comment": "持續的賣超情況對股價形成壓力。"
     },
     {
       "id": 15,
-      "title": "富邦金控力挺台北馬拉松 601位員工投入賽事志工服務 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "〈財經週報-財經焦點〉練金融肌力 富邦金開AI訓練館 - 自由財經",
+      "score": 0.3,
+      "ai_comment": "新業務的開展可能對未來成長有正面影響。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-24T15:05:46.956143+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2026-12-24T20:14:23.680727+00:00"
 }
