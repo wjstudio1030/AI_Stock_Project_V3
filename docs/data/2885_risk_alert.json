@@ -1,12 +1,12 @@
 {
   "stock_id": "2885",
   "stock": "2885 元大金",
-  "observation_date": "2026-12-23",
-  "close": 57.6,
-  "foreign_z": -0.599,
-  "total_institutional_z": -0.48,
-  "news_sentiment_score": 0.3,
+  "observation_date": "2026-12-24",
+  "close": 58.1,
+  "foreign_z": -0.315,
+  "total_institutional_z": -0.416,
+  "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-24T02:12:07.159155+00:00"
+  "generated_at": "2026-12-24T15:11:01.336974+00:00"
 }

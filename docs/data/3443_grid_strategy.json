@@ -1,8 +1,8 @@
 {
   "stock": "3443 創意",
   "stock_id": "3443",
-  "date": "2026-12-23",
-  "current_price": 6030.0,
+  "date": "2026-12-24",
+  "current_price": 6445.0,
   "wave_start": {
     "date": "2026-07-29",
     "price": 3295.0
@@ -11,7 +11,7 @@
     "date": "2026-11-13",
     "price": 8610.0
   },
-  "wave_summary": "波段由 3295.00 上升至 8610.00，目前收盤 6030.00。",
+  "wave_summary": "波段由 3295.00 上升至 8610.00，目前收盤 6445.00。",
   "grid_defense_lines": {
     "level_382": "6579.67 元",
     "level_500": "5952.50 元",
@@ -25,7 +25,7 @@
   "hit_level": "level_382",
   "strike_status": "進入 38.2% 第一防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 35.3,
+  "xgb_up_probability": 38.5,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-24T02:10:45.191758+00:00"
+  "generated_at": "2026-12-24T15:09:23.862882+00:00"
 }
