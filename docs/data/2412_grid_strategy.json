@@ -25,7 +25,7 @@
   "hit_level": "none",
   "strike_status": "尚未抵達回吐防線",
   "ai_execution_order": "價格尚未回吐至防線，維持觀望，禁止因短線上漲追價。",
-  "xgb_up_probability": 41.4,
+  "xgb_up_probability": 42.5,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-24T20:17:22.968773+00:00"
+  "generated_at": "2026-12-25T02:05:42.982355+00:00"
 }
