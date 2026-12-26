@@ -1,8 +1,8 @@
 {
   "stock_id": "3037",
-  "accuracy_pct": 51.67,
-  "balanced_accuracy_pct": 54.38,
-  "log_loss": 0.7355,
+  "accuracy_pct": 48.33,
+  "balanced_accuracy_pct": 51.01,
+  "log_loss": 0.7383,
   "holdout_days": 60,
   "train_samples": 1131,
   "total_samples": 1191,
