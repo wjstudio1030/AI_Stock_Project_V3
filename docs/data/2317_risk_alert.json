@@ -1,12 +1,12 @@
 {
   "stock_id": "2317",
   "stock": "2317 鴻海",
-  "observation_date": "2026-12-24",
-  "close": 225.0,
-  "foreign_z": -0.44,
-  "total_institutional_z": 0.492,
+  "observation_date": "2026-12-28",
+  "close": 223.0,
+  "foreign_z": 0.312,
+  "total_institutional_z": 0.048,
   "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-26T02:04:15.360063+00:00"
+  "generated_at": "2026-12-28T18:12:33.326395+00:00"
 }

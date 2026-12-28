@@ -1,31 +1,31 @@
 {
   "stock": "2881 富邦金",
   "stock_id": "2881",
-  "date": "2026-12-24",
-  "current_price": 124.5,
+  "date": "2026-12-28",
+  "current_price": 122.5,
   "wave_start": {
-    "date": "2026-07-03",
-    "price": 121.0
+    "date": "2026-07-06",
+    "price": 121.5
   },
   "wave_peak": {
     "date": "2026-10-27",
     "price": 162.0
   },
-  "wave_summary": "波段由 121.00 上升至 162.00，目前收盤 124.50。",
+  "wave_summary": "波段由 121.50 上升至 162.00，目前收盤 122.50。",
   "grid_defense_lines": {
-    "level_382": "146.34 元",
-    "level_500": "141.50 元",
-    "level_618": "136.66 元"
+    "level_382": "146.53 元",
+    "level_500": "141.75 元",
+    "level_618": "136.97 元"
   },
   "grid_prices": {
-    "level_382_price": 146.34,
-    "level_500_price": 141.5,
-    "level_618_price": 136.66
+    "level_382_price": 146.53,
+    "level_500_price": 141.75,
+    "level_618_price": 136.97
   },
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 58.9,
+  "xgb_up_probability": 32.8,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-26T02:02:21.193656+00:00"
+  "generated_at": "2026-12-28T18:11:28.297431+00:00"
 }

@@ -1,7 +1,7 @@
 {
   "stock": "2330 台積電",
   "stock_id": "2330",
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "current_price": 2120.0,
   "wave_start": {
     "date": "2026-07-29",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 44.5,
+  "xgb_up_probability": 41.9,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-26T02:02:21.126923+00:00"
+  "generated_at": "2026-12-28T18:11:28.226279+00:00"
 }
