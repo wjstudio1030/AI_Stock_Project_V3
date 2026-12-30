@@ -1,99 +1,99 @@
 {
   "stock_id": "2881",
-  "overall_sentiment_score": 0.2,
-  "market_vibe_summary": "整體市場情緒偏向正面，但仍有部分負面消息影響短期表現。",
+  "overall_sentiment_score": 0.03,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "全民權證／富邦金 二檔有錢景 - UDN",
-      "score": 0.5,
-      "ai_comment": "報導提到富邦金的潛力，對未來表現持正面看法，可能吸引投資者注意。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "富邦金 二檔有錢景 - 經濟日報",
-      "score": 0.5,
-      "ai_comment": "與第一篇報導類似，強調富邦金的潛力，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "2881 富邦金- 卸任社會局長仍現身市政會議！傳姚淑文轉任北市府市政顧問- 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "此報導與公司基本面無直接關聯，對股價影響有限。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "2881 富邦金 - 賣中信金3張，57.2元，12.23買55.5元，賣元大金3... - 股市爆料同學會 - CMoney",
-      "score": -0.2,
-      "ai_comment": "報導中提到的賣出行為可能反映出市場對富邦金的短期信心不足。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "2881 富邦金- 開始又有人在罵2881 - 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "負面評論可能影響投資者信心，短期內可能造成股價壓力。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "《富邦金》12/28 誰在倒貨？【群益金鼎】賣超 10,147 張居冠 - CMoney",
       "score": -0.5,
-      "ai_comment": "大量賣超的消息可能引發市場對富邦金的擔憂，短期內情緒偏向負面。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "【即時新聞】央行升息利多發酵，富邦金受惠雙引擎動能獲法人看好！ - CMoney投資網誌",
       "score": 0.5,
-      "ai_comment": "央行升息對富邦金的正面影響，可能提升市場對其未來表現的預期。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - 中央社 CNA",
-      "score": 0.5,
-      "ai_comment": "獲獎消息提升品牌形象，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "富邦金（2881）大盤漲成這樣沒你的事－熱門話題｜股市爆料同學會 - CMoney",
-      "score": -0.3,
-      "ai_comment": "此報導可能暗示富邦金在市場中的表現不佳，對情緒有負面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "富邦金（2881）與國泰金（2882）即將公布營收，對金控族... - 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "即將公布營收的消息中性，需等待結果才能評估影響。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - CMoney",
-      "score": 0.5,
-      "ai_comment": "重複獲獎的消息再次強調品牌形象，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - CMoney",
-      "score": 0.5,
-      "ai_comment": "重複獲獎的消息再次強調品牌形象，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - UDN",
-      "score": 0.5,
-      "ai_comment": "重複獲獎的消息再次強調品牌形象，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
-      "title": "《外資》買超股：和碩、中華電、富邦金 - 富聯網",
-      "score": 0.5,
-      "ai_comment": "外資買超的消息對股價有正面支持，可能提升市場信心。"
+      "title": "連18年獲獎！富邦金控及子公司勇奪運動推手獎11項大獎 - udn",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
-      "title": "富邦金（2881）分點進出與投信賣超－熱門話題｜股市爆料同學會 - CMoney",
-      "score": -0.2,
-      "ai_comment": "投信賣超的消息可能反映出市場對富邦金的信心不足，短期內情緒偏向負面。"
+      "title": "《外資》買超股：和碩、中華電、富邦金 - 富聯網",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-29T21:31:27.593858+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-30T02:24:15.671929+00:00"
 }
