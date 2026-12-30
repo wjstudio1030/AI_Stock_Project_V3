@@ -1,12 +1,12 @@
 {
   "stock_id": "2408",
   "stock": "2408 南亞科",
-  "observation_date": "2026-12-29",
-  "close": 287.5,
-  "foreign_z": 0.828,
-  "total_institutional_z": 0.916,
-  "news_sentiment_score": 0.5,
+  "observation_date": "2026-12-30",
+  "close": 283.5,
+  "foreign_z": -0.018,
+  "total_institutional_z": -0.01,
+  "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-30T02:29:48.142006+00:00"
+  "generated_at": "2026-12-30T15:52:44.251597+00:00"
 }

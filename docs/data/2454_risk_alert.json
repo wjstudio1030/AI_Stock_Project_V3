@@ -1,12 +1,12 @@
 {
   "stock_id": "2454",
   "stock": "2454 聯發科",
-  "observation_date": "2026-12-29",
-  "close": 3675.0,
-  "foreign_z": 1.237,
-  "total_institutional_z": 1.529,
-  "news_sentiment_score": 0.2,
+  "observation_date": "2026-12-30",
+  "close": 3720.0,
+  "foreign_z": 0.602,
+  "total_institutional_z": 0.628,
+  "news_sentiment_score": -0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-30T02:29:48.037190+00:00"
+  "generated_at": "2026-12-30T15:52:44.165519+00:00"
 }

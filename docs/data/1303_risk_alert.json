@@ -1,12 +1,12 @@
 {
   "stock_id": "1303",
   "stock": "1303 南亞",
-  "observation_date": "2026-12-29",
-  "close": 190.0,
-  "foreign_z": 0.317,
-  "total_institutional_z": 0.288,
-  "news_sentiment_score": 0.8,
+  "observation_date": "2026-12-30",
+  "close": 194.0,
+  "foreign_z": 0.619,
+  "total_institutional_z": 0.635,
+  "news_sentiment_score": 0.5,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-30T02:29:48.086172+00:00"
+  "generated_at": "2026-12-30T15:52:44.205190+00:00"
 }

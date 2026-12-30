@@ -1,17 +1,17 @@
 {
   "stock": "2881 富邦金",
   "stock_id": "2881",
-  "date": "2026-12-29",
-  "current_price": 126.5,
+  "date": "2026-12-30",
+  "current_price": 128.0,
   "wave_start": {
-    "date": "2026-07-07",
+    "date": "2026-07-29",
     "price": 123.0
   },
   "wave_peak": {
     "date": "2026-10-27",
     "price": 162.0
   },
-  "wave_summary": "波段由 123.00 上升至 162.00，目前收盤 126.50。",
+  "wave_summary": "波段由 123.00 上升至 162.00，目前收盤 128.00。",
   "grid_defense_lines": {
     "level_382": "147.10 元",
     "level_500": "142.50 元",
@@ -25,7 +25,7 @@
   "hit_level": "level_618",
   "strike_status": "進入 61.8% 最後防線",
   "ai_execution_order": "雖已進入防線，但量化機率未確認，等待止跌訊號，不搶反彈。",
-  "xgb_up_probability": 38.4,
+  "xgb_up_probability": 42.6,
   "calculation_method": "deterministic_fibonacci_retracement",
-  "generated_at": "2026-12-30T02:28:15.948559+00:00"
+  "generated_at": "2026-12-30T15:51:22.486492+00:00"
 }
