@@ -1,99 +1,99 @@
 {
   "stock_id": "2412",
-  "overall_sentiment_score": 1.0,
-  "market_vibe_summary": "整體市場對中華電的情緒偏向正面，法人看好未來營運成長，並給予買進建議，顯示出市場對其未來表現的信心。",
+  "overall_sentiment_score": 0.13,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "2412 中華電- 2027雄嗨趴跨年彩排直擊！ Bii畢書盡、 Janice 閻奕格夢幻聯動- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "此標題主要報導活動，對基本面影響有限，但可提升品牌形象，短期內可能吸引關注。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "電信業備戰跨年夜，中華電5G A+首度進駐跨年場域 [經濟日報] - 富聯網",
-      "score": 0.8,
-      "ai_comment": "中華電進駐跨年活動，顯示其5G技術的應用，對品牌形象及市場期待有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "2412 中華電- 台南歸仁自來水管破路塌3千多戶停水陳亭妃晚間到場要求台水儘速復水- 股市爆料同學會 - CMoney",
-      "score": -0.3,
-      "ai_comment": "此標題涉及基礎設施問題，可能對公司形象造成負面影響，但影響短期基本面有限。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "2027 電信三雄比較：台股大跌，為何能逆勢上攻？中華電信、台灣大哥大、遠傳差在哪？低軌衛星新戰局一次看！ - 永豐金證券",
-      "score": 0.6,
-      "ai_comment": "比較分析中華電與競爭對手，顯示其在市場中的相對優勢，對未來表現持正面看法。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "2412 中華電- 台灣大「撬走」愛爾達，MyVideo TV 搶攻體育轉播市場- 股市爆料同學會 - CMoney",
-      "score": -0.4,
-      "ai_comment": "競爭對手的動作可能影響中華電在體育轉播市場的地位，對市場預期有一定的負面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "【即時新聞】中華電前11月每股純益達5.11元！法人看好AI帶動營運成長 - CMoney投資網誌",
-      "score": 0.9,
-      "ai_comment": "良好的獲利表現及法人看好未來成長，對基本面及市場預期均有正面影響。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "長榮航太、中華電法人青睞- 日報 - 工商時報",
-      "score": 0.7,
-      "ai_comment": "法人青睞中華電，顯示市場對其未來表現的信心，對股價有支持作用。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議 - UDN",
-      "score": 1.0,
-      "ai_comment": "目標價上調及買進建議，顯示市場對中華電未來表現的高度期待，對股價有強烈支持。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議 - CMoney",
-      "score": 1.0,
-      "ai_comment": "重複的正面評價，進一步強化市場對中華電的信心。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議 - 經濟日報",
-      "score": 1.0,
-      "ai_comment": "再次確認市場對中華電的正面預期，對股價形成支撐。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "雖然不是獲利王 本土法人看好電信龍頭中華電信 目標價喊上193元 - 經濟日報",
-      "score": 0.8,
-      "ai_comment": "雖然提到不是獲利王，但法人仍看好其未來表現，顯示出一定的市場信心。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "中華電信強化資安實力 布局PQC 推進AI防禦 - 自由時報",
-      "score": 0.7,
-      "ai_comment": "強化資安實力及AI布局，顯示中華電在技術上的進步，對未來發展有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "大盤崩1400點也不怕　中華電151元創掛牌新天價 - 三立新聞",
-      "score": 0.9,
-      "ai_comment": "在大盤下跌的情況下，中華電仍創新高，顯示出其抗跌性及市場信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "中華電運動轉播成果豐 - UDN",
-      "score": 0.8,
-      "ai_comment": "運動轉播的成功顯示中華電在內容上的優勢，對品牌形象及市場預期有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "中華電運動轉播成果豐 - 經濟日報",
-      "score": 0.8,
-      "ai_comment": "重複的正面評價，進一步強化市場對中華電的信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-30T15:49:30.969288+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-30T20:57:44.642605+00:00"
 }
