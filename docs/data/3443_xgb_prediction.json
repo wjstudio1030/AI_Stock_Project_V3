@@ -2,12 +2,12 @@
   "stock_id": "3443",
   "observation_date": "2026-12-30",
   "close": 6855.0,
-  "up_probability": 42.9,
-  "down_probability": 57.1,
+  "up_probability": 44.9,
+  "down_probability": 55.1,
   "model_validation": {
     "accuracy_pct": 55.0,
     "balanced_accuracy_pct": 57.07,
-    "log_loss": 0.7144,
+    "log_loss": 0.7147,
     "holdout_days": 60,
     "train_samples": 1131,
     "total_samples": 1191,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-29"
   },
   "model_trained_through": "2026-12-29",
-  "generated_at": "2026-12-30T20:53:40.754172+00:00",
+  "generated_at": "2026-12-31T02:04:00.001997+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 60.1357,
     "2.技術_KD值(D)": 56.8883,

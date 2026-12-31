@@ -1,99 +1,99 @@
 {
   "stock_id": "3037",
-  "overall_sentiment_score": 0.7,
-  "market_vibe_summary": "整體市場對欣興的情緒偏向正面，特別是近期股價上漲及需求回暖的報導，顯示出市場對其未來表現的期待。",
+  "overall_sentiment_score": 0.1,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "3037 欣興- 上班沒看盤？1 分鐘看懂《欣興》12/30 發生什麼事- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "該文章提供了簡要的市場資訊，情緒中性，未明顯影響股價預期。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "3037 欣興- 欣興、南電、中探針盤後解析- 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "文章分析多家公司，情緒中性，未對欣興形成明顯的利多或利空。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "3037 欣興- 12/30主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "提供籌碼分析，情緒中性，未對股價預期造成明顯影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "3037 欣興 - 跑起來😉😉，__通通留下來洗碗 - 股市爆料同學會 - CMoney",
-      "score": 0.6,
-      "ai_comment": "該標題帶有輕鬆的語氣，暗示市場情緒較為樂觀，可能吸引投資者注意。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "盤中點火二大權值股台股30日站上39000點 欣興續強收漲3.7% - PChome Online 新聞",
-      "score": 0.8,
-      "ai_comment": "欣興股價上漲3.7%，顯示出強勁的市場需求，對未來表現持正面看法。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "盤中點火二大權值股台股30日站上39000點 欣興續強收漲3.7% - LIFE 生活網",
-      "score": 0.8,
-      "ai_comment": "同樣報導欣興股價上漲，情緒正面，顯示市場對其未來的信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "3037 欣興- 同學問欣興漲停後停利點在哪- 股市爆料同學會 - CMoney",
-      "score": 0.6,
-      "ai_comment": "提到漲停，顯示出市場對欣興的熱情，情緒偏向正面。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "台積電尾盤拉升 全天貢獻大盤約280點、欣興同步走強 - UDN",
-      "score": 0.7,
-      "ai_comment": "欣興與台積電的聯動性強，顯示出市場對其未來的期待，情緒正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "台積電尾盤拉升 全天貢獻大盤約280點、欣興同步走強 - udn",
-      "score": 0.7,
-      "ai_comment": "重複報導，情緒正面，強調欣興的市場表現。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "盤中點火二大權值股台股30日站上39000點 欣興續強收漲3.7% - 理財周刊",
-      "score": 0.8,
-      "ai_comment": "再次強調欣興的漲幅，情緒正面，顯示出市場對其未來的信心。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "3037 欣興- 漲停 - 股市爆料同學會 - CMoney",
-      "score": 0.9,
-      "ai_comment": "漲停的消息顯示出強烈的市場需求，情緒非常正面。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "TWA00 加權指數- 高階載板需求熱！欣興景碩擴產與台燿營運盤點- 股市爆料同學會 - CMoney",
-      "score": 0.7,
-      "ai_comment": "提到高階載板需求，對欣興未來的基本面持正面看法。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "熱門股》ABF載板需求旺 欣興報復性反彈 - 自由時報",
-      "score": 0.8,
-      "ai_comment": "報導欣興的反彈，顯示出市場對其需求的信心，情緒正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
-      "title": "3037 欣興- 型塑了三重底，多方正式展開反撲！ - 股市爆料同學會 - CMoney",
-      "score": 0.7,
-      "ai_comment": "提到多方反撲，顯示出市場對欣興的期待，情緒正面。"
+      "title": "熱門股》ABF載板需求旺 欣興報復性反彈 - 自由財經",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
-      "title": "3037 欣興- 明天準備拉漲停- 股市爆料同學會 - CMoney",
-      "score": 0.8,
-      "ai_comment": "預測漲停，顯示出市場對欣興的強烈期待，情緒非常正面。"
+      "title": "3037 欣興- 型塑了三重底，多方正式展開反撲！ - 股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-30T20:57:24.584659+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-31T02:08:01.500739+00:00"
 }

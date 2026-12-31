@@ -1,99 +1,99 @@
 {
   "stock_id": "3017",
-  "overall_sentiment_score": 0.5,
-  "market_vibe_summary": "市場對奇鋐的情緒偏向中性，近期消息多為正面，但也有部分負面報導影響情緒。",
+  "overall_sentiment_score": 0.13,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "奇鋐:代重要子公司AVC OPTICS CORP.公告改派董事代表人 - 鉅亨網",
-      "score": 0,
-      "ai_comment": "此消息中性，改派董事代表人可能影響公司治理，但不直接影響基本面或市場預期。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "哪些台股最受ETF青睞？台積電、聯發科領跑 主動也愛奇鋐 - Newtalk新聞",
-      "score": 1,
-      "ai_comment": "此報導顯示奇鋐受到ETF青睞，可能提升市場對其未來表現的信心，屬於正面消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "《電週邊》奇鋐越南興安新公司名稱揭曉 - 富聯網",
-      "score": 0,
-      "ai_comment": "新公司名稱揭曉對基本面影響有限，屬於中性消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "3017 奇鋐 - 奇鋐今天盤中觀察： 1.2510附近：接近月線2522，正... - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "盤中觀察屬於技術分析，對基本面影響不大，屬於中性消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "AI晶片液冷2027年底拚全面普及 奇鋐成長靠單價接棒，毛利率成關鍵 - 優分析 UAnalyze",
-      "score": 1,
-      "ai_comment": "報導指出奇鋐在AI晶片液冷市場的成長潛力，對未來基本面有正面影響。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "規格升級 健策、奇鋐權證看旺 - 中時新聞網",
-      "score": 1,
-      "ai_comment": "規格升級的消息對奇鋐的產品競爭力有正面影響，屬於利多消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "規格升級健策、奇鋐權證看旺- 日報 - 工商時報",
-      "score": 1,
-      "ai_comment": "同樣的規格升級消息，進一步強化市場對奇鋐的信心，屬於正面消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "散熱趨勢看旺 雙雄營運正向 奇鋐、雙鴻認購耀眼 | 權證特區 | 證券 - 經濟日報",
-      "score": 1,
-      "ai_comment": "散熱趨勢的正面預期對奇鋐的營運前景有利，屬於正面消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "3017 奇鋐 - 2026/12/28 ➡️ 奇鋐籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "籌碼分析屬於技術面，對基本面影響不大，屬於中性消息。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
-      "title": "輝達首款矽光子產品正式出貨，奇鋐第四季營收有望呈現雙位數季增-財經焦點情報站 - CMoney投資網誌",
-      "score": 1,
-      "ai_comment": "輝達產品出貨的消息對奇鋐的營收預期有正面影響，屬於利多消息。"
+      "title": "奇鋐（3017）外資低接投信停損－熱門話題｜股市爆料同學會 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
-      "title": "奇鋐、雙鴻ASIC產品加速出貨花旗同步上修目標價| 財經 - CTWANT",
-      "score": 1,
-      "ai_comment": "加速出貨及目標價上修的消息對市場預期有正面影響，屬於利多消息。"
+      "title": "輝達首款矽光子產品正式出貨，奇鋐第四季營收有望呈現雙位數季增-財經焦點情報站 - CMoney投資網誌",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
-      "title": "奇鋐、雙鴻ASIC產品加速出貨　花旗同步上修目標價 | 財經 | CTWANT - CTWANT",
-      "score": 1,
-      "ai_comment": "重複報導，進一步強化市場對奇鋐的正面預期。"
+      "title": "奇鋐、雙鴻ASIC產品加速出貨花旗同步上修目標價| 財經 - CTWANT",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
-      "title": "3017 奇鋐- 散熱PCB台廠大進補！AI算力上太空奇鋐雙鴻等台鏈法人看好- 股市爆料同學會 - CMoney",
-      "score": 1,
-      "ai_comment": "法人看好的消息對奇鋐的市場信心有正面影響，屬於利多消息。"
+      "title": "奇鋐、雙鴻ASIC產品加速出貨　花旗同步上修目標價 | 財經 | CTWANT - CTWANT",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
-      "title": "中環出清187張奇鋐慘賠2451萬！被吐槽「大型韭菜」：有錢賠不完真好 - 三立新聞",
-      "score": -1,
-      "ai_comment": "負面報導可能影響市場情緒，對基本面有一定的負面影響。"
+      "title": "3017 奇鋐- 散熱PCB台廠大進補！AI算力上太空奇鋐雙鴻等台鏈法人看好- 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
-      "title": "AI散熱雙雄強勢反攻！奇鋐、健策聯手漲停 成交破107億 - 聚財網",
-      "score": 1,
-      "ai_comment": "漲停及高成交量的消息顯示市場對奇鋐的強烈信心，屬於正面消息。"
+      "title": "奇鋐、雙鴻ASIC產品加速出貨 Q4與明年營運看增 - 鉅亨網",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-30T20:58:19.004568+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-31T02:09:01.660871+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "stock_id": "2412",
-  "overall_sentiment_score": 0.13,
+  "overall_sentiment_score": 0.17,
   "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
@@ -65,35 +65,35 @@
     },
     {
       "id": 11,
-      "title": "雖然不是獲利王 本土法人看好電信龍頭中華電信 目標價喊上193元 - 經濟日報",
+      "title": "【即時新聞】中華電穩居市值1.3兆元電信龍頭，獲本土法人看好營運穩健增長！ - CMoney投資網誌",
       "score": 0.5,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
+      "title": "雖然不是獲利王 本土法人看好電信龍頭中華電信 目標價喊上193元 - 經濟日報",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+    },
+    {
+      "id": 13,
       "title": "中華電信強化資安實力 布局PQC 推進AI防禦 - 自由時報",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "大盤崩1400點也不怕　中華電151元創掛牌新天價 - 三立新聞",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
-      "id": 14,
-      "title": "中華電運動轉播成果豐 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
-    },
-    {
       "id": 15,
-      "title": "中華電運動轉播成果豐 - 經濟日報",
+      "title": "中華電運動轉播成果豐 - UDN",
       "score": 0.0,
       "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
   "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-30T20:57:44.642605+00:00"
+  "generated_at": "2026-12-31T02:08:21.551453+00:00"
 }

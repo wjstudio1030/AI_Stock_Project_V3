@@ -5,9 +5,9 @@
   "up_probability": 65.2,
   "down_probability": 34.8,
   "model_validation": {
-    "accuracy_pct": 45.0,
-    "balanced_accuracy_pct": 45.59,
-    "log_loss": 0.7342,
+    "accuracy_pct": 43.33,
+    "balanced_accuracy_pct": 44.12,
+    "log_loss": 0.7341,
     "holdout_days": 60,
     "train_samples": 1131,
     "total_samples": 1191,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-29"
   },
   "model_trained_through": "2026-12-29",
-  "generated_at": "2026-12-30T20:53:40.391431+00:00",
+  "generated_at": "2026-12-31T02:03:59.680121+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 33.5377,
     "2.技術_KD值(D)": 29.9767,

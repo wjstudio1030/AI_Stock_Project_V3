@@ -1,99 +1,99 @@
 {
   "stock_id": "2408",
-  "overall_sentiment_score": 0.2,
-  "market_vibe_summary": "市場對南亞科的情緒偏向正面，雖然有部分負面報導，但整體仍顯示出對未來的期待，尤其是在法說會前的積極預測。",
+  "overall_sentiment_score": 0.03,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "記憶體股還要熬多久？4投顧曝：最快「這時間」迎轉機 南亞科逆勢喊買 - 三立新聞",
-      "score": 0.5,
-      "ai_comment": "報導提到南亞科有轉機的可能，並且有投顧喊買，這對股價是正面的影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "2408 南亞科- 我原本預估明天漲3% 現在可能改成明天漲5%了😂😂 - 股市爆料同學會 - CMoney",
-      "score": 0.6,
-      "ai_comment": "預測明天漲幅上調，顯示市場對南亞科的信心增強，情緒偏向正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "南亞科:澄清媒體報導 - 鉅亨網",
-      "score": 0,
-      "ai_comment": "澄清報導可能是為了消除市場疑慮，影響中性。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "2408 南亞科 - 記憶體喪鐘已響起準備抓最後一個 - 股市爆料同學會 - CMoney",
-      "score": -0.5,
-      "ai_comment": "此標題帶有負面情緒，暗示市場對記憶體股的悲觀預期，對南亞科不利。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "【即時新聞】南亞科(2408)法說前遭調節，這「2 檔概念股」獲大戶逆勢卡位！ - CMoney投資網誌",
-      "score": -0.3,
-      "ai_comment": "提到法說前的調節，可能暗示短期內的賣壓，情緒偏向負面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "《熱門族群》DRAM報價續漲支撐股價 南亞科明年1月13日法說聚焦 - 富聯網",
-      "score": 0.5,
-      "ai_comment": "報導提到DRAM報價上漲，對南亞科未來股價有支撐，情緒正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "南亞科、群聯、威剛…記憶體股還要熬多久？4投顧拆解最新報價：最快「這時間」迎轉機- 上市櫃 - 旺得富理財網",
-      "score": 0.4,
-      "ai_comment": "提到轉機的可能性，對南亞科的未來展望持正面態度。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "【即時新聞】南亞科(2408)宣布法說，記憶體這3檔爆量拉回還能追？ - CMoney投資網誌",
-      "score": 0.3,
-      "ai_comment": "法說會的召開可能引起市場關注，情緒偏向正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "2408 南亞科 - 買272 決定還是出場不留單了 明天開始放假 祝大家賺飽飽 - 股市爆料同學會 - CMoney",
-      "score": -0.4,
-      "ai_comment": "投資者選擇出場，顯示對短期股價的擔憂，情緒偏向負面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "【即時新聞】南亞科DDR4需求續強，長期供貨合約覆蓋率達7成！ - CMoney投資網誌",
-      "score": 0.5,
-      "ai_comment": "需求強勁的消息對南亞科未來基本面有利，情緒正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "南亞科今年成績單啵棒擴廠錢已定案明年EPS戰百元有希望1／13法說開講- 日報 - 工商時報",
-      "score": 0.6,
-      "ai_comment": "對未來EPS的正面預期，顯示出市場對南亞科的信心，情緒偏向正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "2408 南亞科 - 2026/12/29 ➡️ 南亞科籌碼【謹供參考｜部分資訊未... - 股市爆料同學會 - CMoney",
-      "score": 0,
-      "ai_comment": "中性報導，未提供明確的情緒指向。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
-      "title": "南亞科12月跌逾3成！他喊「貪婪多」目標300元 網爭論200元以下接刀 - CMoney",
-      "score": -0.3,
-      "ai_comment": "雖然有目標價的喊出，但跌幅顯示出市場的擔憂，情緒偏向負面。"
+      "title": "《南亞科》12/29 誰在大買？【台灣摩根士丹利】買超 2,373 張居冠 - CMoney",
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
-      "title": "記憶體臉色泛綠！DRAM雙雄走勢分歧「南亞科守平盤」 群聯逆勢漲逾2%、宜鼎卻摔4% - Yahoo股市",
-      "score": -0.4,
-      "ai_comment": "市場對南亞科的表現不佳，情緒偏向負面。"
+      "title": "南亞科12月跌逾3成！他喊「貪婪多」目標300元 網爭論200元以下接刀 - CMoney",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
-      "title": "2330 台積電 - 2408南亞科營收增365%擴產是機會？ - 股市爆料同學會 - CMoney",
-      "score": 0.4,
-      "ai_comment": "營收增長的消息對南亞科未來展望持正面態度。"
+      "title": "記憶體臉色泛綠！DRAM雙雄走勢分歧「南亞科守平盤」 群聯逆勢漲逾2%、宜鼎卻摔4% - Yahoo股市",
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-30T20:57:07.661242+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-31T02:07:41.444785+00:00"
 }
