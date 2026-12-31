@@ -1,12 +1,12 @@
 {
   "stock_id": "3443",
   "stock": "3443 創意",
-  "observation_date": "2026-12-30",
-  "close": 6855.0,
-  "foreign_z": -0.592,
-  "total_institutional_z": -0.575,
-  "news_sentiment_score": 0.0,
+  "observation_date": "2026-12-31",
+  "close": 6810.0,
+  "foreign_z": -0.34,
+  "total_institutional_z": -0.687,
+  "news_sentiment_score": 0.2,
   "triggered": false,
   "alerts": [],
-  "generated_at": "2026-12-31T02:12:23.589379+00:00"
+  "generated_at": "2026-12-31T15:47:08.554683+00:00"
 }
