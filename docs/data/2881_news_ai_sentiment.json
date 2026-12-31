@@ -1,99 +1,99 @@
 {
   "stock_id": "2881",
-  "overall_sentiment_score": 0.3,
-  "market_vibe_summary": "市場對富邦金的情緒偏向中性，雖然有法人買超的消息，但也有負面報導提到其市場地位的挑戰。",
+  "overall_sentiment_score": 0.0,
+  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
   "article_analysis": [
     {
       "id": 1,
       "title": "三大法人買賣超 – 外資買超(2603)長榮、(2379)瑞昱，投信買超(8299)群聯、(2881)富邦金，法人合計賣超214.15億元 - 永豐金證券",
-      "score": 0.2,
-      "ai_comment": "法人買超顯示出一定的市場信心，但整體賣超金額較大，可能影響短期情緒。"
+      "score": 0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 2,
       "title": "富邦金:公告本公司受邀參加Goldman Sachs Asia Financials Corporate Day - 鉅亨網",
-      "score": 0.5,
-      "ai_comment": "參加大型金融活動可能提升公司曝光度，對未來發展有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 3,
       "title": "富邦金:富邦金控代富邦期貨公告115年現金增資收足股款暨增資基準日 - 鉅亨網",
-      "score": 0.4,
-      "ai_comment": "現金增資有助於資本結構改善，對未來發展有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 4,
       "title": "富邦金:富邦金控代富邦證券(香港)有限公司公告董事辭任 - 鉅亨網",
-      "score": -0.3,
-      "ai_comment": "董事辭任可能引發市場對公司治理的擔憂，短期內可能影響股價。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 5,
       "title": "2881 富邦金 - 股票扣掉負債，從2026.1.2的1億407.1萬，到今天的... - 股市爆料同學會 - CMoney",
-      "score": 0.3,
-      "ai_comment": "對於公司財務狀況的分析有助於投資者了解其基本面，情緒偏正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 6,
       "title": "【2026金控總體檢2】富邦金2兆帝國曇花一現！元大、台新新光金竄起改寫排名 - Yahoo股市",
-      "score": -0.4,
-      "ai_comment": "提到其他競爭對手的崛起，可能對富邦金的市場地位造成壓力，情緒偏負面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 7,
       "title": "2881 富邦金 - 下跌買就對了 目標價180元 預估明年股利有機會配9元 - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "目標價上調及股利預期提升，對投資者信心有正面影響。"
+      "score": -0.5,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 8,
       "title": "今日封關8成會漲？投顧跨年抱股名單一次看「3檔AI正規軍勇奪最高票」富邦金、南亞等低基期防禦股也入列- 上市櫃 - 旺得富理財網",
-      "score": 0.4,
-      "ai_comment": "被列為防禦股，顯示市場對其穩定性的認可，情緒偏正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 9,
       "title": "2881 富邦金- 企業資金需求大爆發全年發債衝破兆元創下歷史新高- 股市爆料同學會 - CMoney",
-      "score": 0.3,
-      "ai_comment": "企業資金需求上升可能對金融業務有利，情緒偏正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 10,
       "title": "《富邦金》收盤站上月線 - CMoney",
-      "score": 0.4,
-      "ai_comment": "收盤站上月線顯示出短期技術面強勁，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 11,
       "title": "元月紅包行情台幣易升值，選富邦金、國泰金，不如先看電子股，年後再看金融股 - 玩股網",
-      "score": -0.2,
-      "ai_comment": "對金融股的看法偏向保守，可能影響短期情緒。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 12,
       "title": "全民權證／富邦金 二檔有錢景 - UDN",
-      "score": 0.5,
-      "ai_comment": "正面報導可能提升市場對富邦金的興趣，情緒偏正面。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 13,
       "title": "富邦金 二檔有錢景 - 經濟日報",
-      "score": 0.5,
-      "ai_comment": "再次強調富邦金的潛力，對市場情緒有正面影響。"
+      "score": 0.0,
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 14,
       "title": "2881 富邦金- 卸任社會局長仍現身市政會議！傳姚淑文轉任北市府市政顧問- 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "此消息與公司基本面關聯不大，情緒中性。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     },
     {
       "id": 15,
       "title": "2881 富邦金 - 賣中信金3張，57.2元，12.23買55.5元，賣元大金3... - 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "此為個人交易行為，對市場情緒影響有限。"
+      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
     }
   ],
-  "analysis_method": "openai_structured_output",
-  "generated_at": "2026-12-31T15:42:22.889085+00:00"
+  "analysis_method": "keyword_fallback_api_error",
+  "generated_at": "2026-12-31T21:04:06.953010+00:00"
 }

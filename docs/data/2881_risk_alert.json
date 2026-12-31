@@ -5,10 +5,10 @@
   "close": 127.0,
   "foreign_z": -4.324,
   "total_institutional_z": -0.906,
-  "news_sentiment_score": 0.3,
+  "news_sentiment_score": 0.0,
   "triggered": true,
   "alerts": [
     "外資賣超達自身近60日極端值（z=-4.32）"
   ],
-  "generated_at": "2026-12-31T15:47:06.973383+00:00"
+  "generated_at": "2026-12-31T21:08:50.010700+00:00"
 }
