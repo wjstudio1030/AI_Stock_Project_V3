@@ -1,99 +1,99 @@
 {
   "stock_id": "3037",
-  "overall_sentiment_score": 0.03,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.8,
+  "market_vibe_summary": "市場對欣興的未來展望非常正面，尤其是受惠於高階ABF載板的需求，預期獲利將顯著增長。",
   "article_analysis": [
     {
       "id": 1,
-      "title": "【即時新聞】欣興受惠高階ABF載板商機，2026年市值暴增6692億元！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "台股2027怎麼買？台積電、聯發科、欣興、穩懋…哪些能抱股過年？老手盤點10檔目標價一表看 - 今周刊",
+      "score": 0.7,
+      "ai_comment": "文章提到欣興作為長期持有的標的，顯示市場對其未來表現的信心。"
     },
     {
       "id": 2,
-      "title": "【即時新聞】欣興受惠AI載板長約！預付款建廠保獲利，法人估2027年獲利增七成 - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "【即時新聞】欣興受惠高階ABF載板商機，2026年市值暴增6692億元！ - CMoney投資網誌",
+      "score": 0.9,
+      "ai_comment": "報導指出欣興因高階ABF載板商機市值大幅增長，對未來基本面有強烈的正面影響。"
     },
     {
       "id": 3,
-      "title": "3037 欣興- 上班沒看盤？1 分鐘看懂《欣興》12/31 發生什麼事- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "【即時新聞】欣興受惠AI載板長約！預付款建廠保獲利，法人估2027年獲利增七成 - CMoney投資網誌",
+      "score": 0.9,
+      "ai_comment": "法人預測欣興2027年獲利增長七成，顯示出強勁的市場需求和公司獲利能力。"
     },
     {
       "id": 4,
-      "title": "欣興、景碩、南電 2026年市值增近兆元 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興- 上班沒看盤？1 分鐘看懂《欣興》12/31 發生什麼事- 股市爆料同學會 - CMoney",
+      "score": 0.6,
+      "ai_comment": "此報導提供了欣興近期的市場動態，雖然信息較為中性，但仍顯示出市場的關注度。"
     },
     {
       "id": 5,
-      "title": "欣興、景碩、南電 2026年市值增近兆元 - udn",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "欣興、景碩、南電 2026年市值增近兆元 - UDN",
+      "score": 0.8,
+      "ai_comment": "報導指出欣興與其他公司市值大幅增長，顯示出整體市場對於這些公司的信心。"
     },
     {
       "id": 6,
-      "title": "欣興、景碩、南電 2026年市值增近兆元 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "欣興、景碩、南電 2026年市值增近兆元 - udn",
+      "score": 0.8,
+      "ai_comment": "同上，強調欣興在市場中的重要性及增長潛力。"
     },
     {
       "id": 7,
-      "title": "欣興、景碩、南電 2026年市值增近兆元 - 經濟日報",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興- 上班沒看盤？1 分鐘看懂《欣興》12/30 發生什麼事- 股市爆料同學會 - CMoney",
+      "score": 0.6,
+      "ai_comment": "提供了欣興的市場動態，信息中性，未對情緒造成明顯影響。"
     },
     {
       "id": 8,
-      "title": "【即時新聞】欣興受惠AI高階載板需求，全年股價狂飆185%，市值暴增6692億元！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興- 欣興、南電、中探針盤後解析- 股市爆料同學會 - CMoney",
+      "score": 0.6,
+      "ai_comment": "分析盤後情況，未顯示出明顯的情緒變化。"
     },
     {
       "id": 9,
-      "title": "3037 欣興- 12/31主動式ETF籌碼週報（金流版） - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興- 12/30主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "提供籌碼日報，信息較為中性，未對情緒造成明顯影響。"
     },
     {
       "id": 10,
-      "title": "台股封關 載板龍頭欣興2026年市值暴衝居冠、三雄合計增近兆元 - UDN",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興 - 跑起來😉😉，__通通留下來洗碗 - 股市爆料同學會 - CMoney",
+      "score": 0.7,
+      "ai_comment": "此標題帶有輕鬆的語氣，顯示出市場對欣興的樂觀情緒。"
     },
     {
       "id": 11,
-      "title": "3037 欣興- 上班沒看盤？1 分鐘看懂《欣興》12/30 發生什麼事- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興- 漲停 - 股市爆料同學會 - CMoney",
+      "score": 0.9,
+      "ai_comment": "漲停的消息顯示出市場對欣興的強烈買盤，情緒非常正面。"
     },
     {
       "id": 12,
-      "title": "3037 欣興- 欣興、南電、中探針盤後解析- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "TWA00 加權指數- 高階載板需求熱！欣興景碩擴產與台燿營運盤點- 股市爆料同學會 - CMoney",
+      "score": 0.8,
+      "ai_comment": "高階載板需求的熱度對欣興的基本面有正面影響，顯示出市場的期待。"
     },
     {
       "id": 13,
-      "title": "3037 欣興- 12/30主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "熱門股》ABF載板需求旺 欣興報復性反彈 - 自由時報",
+      "score": 0.8,
+      "ai_comment": "報導指出欣興因ABF載板需求旺盛而反彈，顯示出市場的正面情緒。"
     },
     {
       "id": 14,
-      "title": "3037 欣興 - 跑起來😉😉，__通通留下來洗碗 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "熱門股》ABF載板需求旺 欣興報復性反彈 - 自由財經",
+      "score": 0.8,
+      "ai_comment": "同上，強調欣興在市場中的反彈情況，情緒正面。"
     },
     {
       "id": 15,
-      "title": "3037 欣興- 漲停 - 股市爆料同學會 - CMoney",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "3037 欣興- 型塑了三重底，多方正式展開反撲！ - 股市爆料同學會 - CMoney",
+      "score": 0.7,
+      "ai_comment": "此報導指出欣興的技術面回升，顯示出市場的信心。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2027-01-01T16:04:17.833920+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2027-01-01T21:30:47.320268+00:00"
 }

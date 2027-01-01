@@ -1,99 +1,99 @@
 {
   "stock_id": "2317",
-  "overall_sentiment_score": 0.13,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.2,
+  "market_vibe_summary": "市場對鴻海的短期情緒偏向中性，雖然有法人買超的正面消息，但股價表現不佳及市場波動性增加，可能影響投資者信心。",
   "article_analysis": [
     {
       "id": 1,
       "title": "鴻海股價224.5元遇夜盤跌509點！1月4日開紅盤守得住220嗎？ - vocus.cc",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "股價下跌的消息可能引發市場對鴻海未來表現的擔憂，短期內情緒偏向負面。"
     },
     {
       "id": 2,
       "title": "【即時新聞】鴻海受惠AI伺服器需求與雙財報績優，獲法人重砸逾20億元卡位！ - CMoney投資網誌",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "法人重砸資金顯示對鴻海未來的信心，這對短期基本面是利多消息。"
     },
     {
       "id": 3,
       "title": "鴻海外資2026買超21.6萬張！三大法人買35萬張股價卻跌2.6%，2027補漲嗎？ - vocus.cc",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.0,
+      "ai_comment": "雖然法人買超，但股價下跌顯示市場對未來的疑慮，情緒中性。"
     },
     {
       "id": 4,
       "title": "三大法人買賣超 – 外資買超(2454)聯發科、(2317)鴻海，投信買超(8299)群聯、(3653)健策，法人合計買超378.42億元 - 永豐金證券",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "法人買超的數據顯示出對鴻海的支持，對短期基本面有正面影響。"
     },
     {
       "id": 5,
       "title": "2317 鴻海 - 新年快樂- 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "標題無實質內容，情緒中性。"
     },
     {
       "id": 6,
       "title": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？ - vocus.cc",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "提到AI伺服器需求的增長，對未來業務發展是利多消息。"
     },
     {
       "id": 7,
       "title": "鴻海2026全年外資買超21萬張 三大法人同步青睞 - 自由財經",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "外資買超的消息對短期基本面有正面影響，顯示市場信心。"
     },
     {
       "id": 8,
       "title": "鴻海2026全年外資買超21萬張 三大法人同步青睞 - 自由時報",
       "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "同上，法人青睞顯示出對鴻海的支持，情緒偏向正面。"
     },
     {
       "id": 9,
       "title": "鴻海（2317）-10月營收破1.3兆，伺服器月減是會計口徑而非需求｜豐雲學堂 2026 年 12 月 - 永豐金證券",
       "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "雖然營收表現良好，但提到的月減可能引發市場疑慮，情緒中性。"
     },
     {
       "id": 10,
-      "title": "2317 鴻海 - 鴻海三大法人買賣、融資融券、及借券賣出(2026/12/31... - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "2026 EPS 估 19 元、年增 40%，鴻海(2317... - 股市爆料同學會 - CMoney",
+      "score": 0.5,
+      "ai_comment": "EPS增長的預期是正面消息，對未來基本面有利。"
     },
     {
       "id": 11,
-      "title": "鴻海股價224.5元封關全年跌2.6%！台股漲34.1%它卻落後，2027補漲嗎？ - vocus.cc",
+      "title": "2317 鴻海 - 鴻海三大法人買賣、融資融券、及借券賣出(2026/12/31... - 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "標題無實質內容，情緒中性。"
     },
     {
       "id": 12,
-      "title": "2317 鴻海 - 全年鴻海以小跌7.5元封關- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "title": "鴻海股價224.5元封關全年跌2.6%！台股漲34.1%它卻落後，2027補漲嗎？ - vocus.cc",
+      "score": -0.5,
+      "ai_comment": "股價表現落後於大盤，可能引發市場對未來的擔憂，情緒偏向負面。"
     },
     {
       "id": 13,
       "title": "2317 鴻海 - 2027新年快樂！ - 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "標題無實質內容，情緒中性。"
     },
     {
       "id": 14,
       "title": "2317 鴻海 - 0056 +1,280，00929 -1,578 - 股市爆料同學會 - CMoney",
       "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "ai_comment": "標題無實質內容，情緒中性。"
     },
     {
       "id": 15,
       "title": "2317 鴻海 - 這些近期炒短線用的鴻海，1月份會出掉- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "提到短線炒作可能引發市場對鴻海的負面情緒，情緒偏向負面。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2027-01-01T16:01:29.120973+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2027-01-01T21:28:48.559621+00:00"
 }
