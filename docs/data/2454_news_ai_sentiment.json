@@ -1,99 +1,99 @@
 {
   "stock_id": "2454",
-  "overall_sentiment_score": 0.07,
-  "market_vibe_summary": "OpenAI API 暫時無法使用，以下為關鍵字法備援，不能視為深度語意分析。",
+  "overall_sentiment_score": 0.3,
+  "market_vibe_summary": "市場對聯發科的情緒偏向正面，尤其是擴充研發和AI需求的報導，但也有負面消息影響短期情緒。",
   "article_analysis": [
     {
       "id": 1,
       "title": "2454 聯發科 - 還在的，明年一起繼續加油！！ - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "這篇文章表達了對聯發科未來的支持，情緒偏正面，但缺乏具體數據支持。"
     },
     {
       "id": 2,
       "title": "聯發科砸8.88億元擴充銅鑼研發資料中心 台達電、擎邦等7家合作廠商曝光 - Yahoo股市",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "擴充研發中心的消息顯示聯發科在技術上的積極投入，對未來成長有正面影響。"
     },
     {
       "id": 3,
       "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍 - Yahoo股市",
-      "score": 0.5,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.8,
+      "ai_comment": "AI需求的爆發對聯發科是利多消息，顯示市場對其產品的需求強勁。"
     },
     {
       "id": 4,
       "title": "2026台股市值三強出爐！台積電增15.56兆　抱一張聯發科賺231萬 - ETtoday財經雲",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "聯發科在市值排名中的表現良好，反映出市場對其未來的信心。"
     },
     {
       "id": 5,
       "title": "台股封關日難翻紅！終場挫240點、台積電先跌1.15% 台達電、聯發科逆勢撐場 - FTNN 新聞網",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.4,
+      "ai_comment": "雖然整體市場表現不佳，但聯發科逆勢撐場，顯示出其相對抗跌的能力。"
     },
     {
       "id": 6,
       "title": "台股封關！台積電、聯發科、欣興、穩懋…哪些能抱股過年？老手盤點10檔目標價一表看 - 今周刊",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "文章提供了對聯發科的目標價分析，情緒中性，未來表現仍需觀察。"
     },
     {
       "id": 7,
       "title": "甲骨文等巨頭拚AI自研晶片！世芯-KY、聯發科今抗跌走揚 - TVBS",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.6,
+      "ai_comment": "聯發科在AI晶片市場的競爭中表現良好，顯示出其技術優勢。"
     },
     {
       "id": 8,
       "title": "2454 聯發科 - 今日重點關注資安和ASIC族群 - 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "關注資安和ASIC族群的報導，顯示市場對聯發科的多元化發展有期待。"
     },
     {
       "id": 9,
       "title": "2454 聯發科 - 4000看得到- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "對於股價的預測表達了樂觀情緒，但缺乏具體依據。"
     },
     {
       "id": 10,
       "title": "2545 皇翔- 皇翔賣聯發科、國巨慘賠3.7億！財經達人酸：年度最大韭菜- 股市爆料同學會 - CMoney",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "負面消息關於皇翔的賣出行為，可能影響市場對聯發科的信心。"
     },
     {
       "id": 11,
       "title": "皇翔賣聯發科、國巨慘賠3.7億！財經達人酸：年度最大韭菜 - ETtoday財經雲",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.4,
+      "ai_comment": "同樣的負面消息，可能造成市場對聯發科的短期情緒影響。"
     },
     {
       "id": 12,
       "title": "台股封關前量縮震盪！台積電、聯發科、欣興、穩懋…哪些能抱股過年？老手盤點10檔目標價一表看 - 今周刊",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.5,
+      "ai_comment": "文章中性，提供了對聯發科的目標價分析，未來表現仍需觀察。"
     },
     {
       "id": 13,
       "title": "最牛一輪／聯發科強勢 中信64勇 - 經濟日報",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": 0.7,
+      "ai_comment": "強勢的表現顯示市場對聯發科的信心，情緒偏正面。"
     },
     {
       "id": 14,
       "title": "皇翔投資失利連環爆！狂賣聯發科再賠近億 專家：年度最大韭菜獎？ - Yahoo新聞",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "負面消息可能影響市場情緒，尤其是對聯發科的信心。"
     },
     {
       "id": 15,
       "title": "皇翔投資失利連環爆！狂賣聯發科再賠近億 - 鏡週刊Mirror Media",
-      "score": 0.0,
-      "ai_comment": "OpenAI API 暫時無法使用；使用關鍵字備援"
+      "score": -0.5,
+      "ai_comment": "同樣的負面消息，可能造成市場對聯發科的短期情緒影響。"
     }
   ],
-  "analysis_method": "keyword_fallback_api_error",
-  "generated_at": "2026-12-31T21:02:40.151859+00:00"
+  "analysis_method": "openai_structured_output",
+  "generated_at": "2027-01-01T02:21:49.953833+00:00"
 }

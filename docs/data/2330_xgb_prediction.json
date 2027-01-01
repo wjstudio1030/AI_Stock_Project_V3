@@ -2,8 +2,8 @@
   "stock_id": "2330",
   "observation_date": "2026-12-31",
   "close": 2150.0,
-  "up_probability": 55.0,
-  "down_probability": 45.0,
+  "up_probability": 54.8,
+  "down_probability": 45.2,
   "model_validation": {
     "accuracy_pct": 50.0,
     "balanced_accuracy_pct": 52.88,
@@ -16,7 +16,7 @@
     "holdout_end": "2026-12-30"
   },
   "model_trained_through": "2026-12-30",
-  "generated_at": "2026-12-31T21:01:59.149718+00:00",
+  "generated_at": "2027-01-01T02:21:16.486226+00:00",
   "feature_snapshot": {
     "1.技術_KD值(K)": 69.5321,
     "2.技術_KD值(D)": 66.2958,
